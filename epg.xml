@@ -340,6 +340,26 @@
     <display-name lang="en">PLAY SPORTS BUNDESLIGA 521</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
   </channel>
+  <channel id="ch0000000000100002721">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 522</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 522</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
+  </channel>
+  <channel id="ch0000000000100002722">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 523</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 523</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
+  </channel>
+  <channel id="ch0000000000100002742">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 526</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 526</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
+  </channel>
+  <channel id="ch0000000000100002751">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 527</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 527</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
+  </channel>
   <channel id="ch0000000000100002401">
     <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 551</display-name>
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
@@ -409,6 +429,101 @@
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 652</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
+  </channel>
+  <channel id="ch0000000000100002091">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
+  </channel>
+  <channel id="ch0000000000100002094">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
+  <channel id="ch0000000000100002095">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 657</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 657</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
+  <channel id="ch0000000000100002096">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 658</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 658</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
+  <channel id="ch0000000000100002097">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 659</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 659</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
+  <channel id="ch0000000000100002311">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 661</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 661</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002312">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 662</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 662</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002313">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 663</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 663</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002314">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 664</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 664</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002321">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 665</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 665</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002322">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 666</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 666</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002323">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 667</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 667</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002324">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 668</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 668</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002341">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 670</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 670</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002325">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 671</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 671</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002326">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 672</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 672</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002327">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 673</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 673</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002328">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 674</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 674</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
+  </channel>
+  <channel id="ch0000000000100002329">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 675</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 675</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093614088604.png"/>
   </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
@@ -43328,6 +43443,216 @@
     <title lang="en">RERUN: Khonkaen Mordindang FC vs Khonkaen FC</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002091" start="20261128000000 +0700" stop="20261128193000 +0700">
+    <title lang="th">เริ่มเวลา 19:30 ลำพูน วอริเออร์ พบ ชลบุรี (T1 - สัปดาห์ที่ 10)</title>
+    <title lang="en">Kick Off 19:30 Lamphun Warriors vs Chonburi (T1 - Matchday 10)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261128193000 +0700" stop="20261128213000 +0700">
+    <title lang="th">LIVE: ลำพูน วอริเออร์ พบ ชลบุรี (T1 - สัปดาห์ที่ 10)</title>
+    <title lang="en">LIVE: Lamphun Warriors vs Chonburi (T1 - Matchday 10)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261128213000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261129000000 +0700" stop="20261129183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 อยุธยา พบ ระยอง (T1 - สัปดาห์ที่ 10)</title>
+    <title lang="en">Kick Off 18:30 Ayutthaya vs Rayong (T1 - Matchday 10)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261129183000 +0700" stop="20261129203000 +0700">
+    <title lang="th">LIVE: อยุธยา พบ ระยอง (T1 - สัปดาห์ที่ 10)</title>
+    <title lang="en">LIVE: Ayutthaya vs Rayong (T1 - Matchday 10)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261129203000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261128000000 +0700" stop="20261128180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 ชัยนาท ฮอร์นบิล พบ จันทบุรี (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 18:00 Chainat Hornbill vs Chanthaburi (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261128180000 +0700" stop="20261128200000 +0700">
+    <title lang="th">LIVE: ชัยนาท ฮอร์นบิล พบ จันทบุรี (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Chainat Hornbill vs Chanthaburi (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261128200000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261129000000 +0700" stop="20261129180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 นครราชสีมา มาสด้า พบ อุตรดิตถ์ (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 18:00 Nakhon Ratchasima Mazda vs Uttaradit (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261129180000 +0700" stop="20261129200000 +0700">
+    <title lang="th">LIVE: นครราชสีมา มาสด้า พบ อุตรดิตถ์ (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Nakhon Ratchasima Mazda vs Uttaradit (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261129200000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261130000000 +0700" stop="20261130190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 สงขลา พบ เมืองทอง (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 19:00 Songkhla vs Muangthong (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261130190000 +0700" stop="20261130210000 +0700">
+    <title lang="th">LIVE: สงขลา พบ เมืองทอง (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Songkhla vs Muangthong (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261130210000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261128000000 +0700" stop="20261128183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 ขอนแก่น ยูไนเต็ด พบ เกษตรศาสตร์ (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 18:30 Khonkaen United vs Kasetsart (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261128183000 +0700" stop="20261128203000 +0700">
+    <title lang="th">LIVE: ขอนแก่น ยูไนเต็ด พบ เกษตรศาสตร์ (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Khonkaen United vs Kasetsart (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261128203000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261129000000 +0700" stop="20261129180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 แพร่ พบ มหาสารคาม ซีซี (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 18:00 Phrae vs Mahasarakham CC (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261129180000 +0700" stop="20261129200000 +0700">
+    <title lang="th">LIVE: แพร่ พบ มหาสารคาม ซีซี (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Phrae vs Mahasarakham CC (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261129200000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261128000000 +0700" stop="20261128190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 โปลิศ เทโร พบ นครปฐม (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 19:00 Police Tero vs Nakhon Pathom (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261128190000 +0700" stop="20261128210000 +0700">
+    <title lang="th">LIVE: โปลิศ เทโร พบ นครปฐม (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Police Tero vs Nakhon Pathom (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261128210000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261129000000 +0700" stop="20261129183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 เมืองเลย พบ พีที สตูล (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 18:30 Muang Loei vs PT Satun (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261129183000 +0700" stop="20261129203000 +0700">
+    <title lang="th">LIVE: เมืองเลย พบ พีที สตูล (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Muang Loei vs PT Satun (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261129203000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261128000000 +0700" stop="20261128193000 +0700">
+    <title lang="th">เริ่มเวลา 19:30 พลังกาญจน์ พบ เชียงใหม่ ยูไนเต็ด (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 19:30 Kanchanaburi Power vs Chiangmai United (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261128193000 +0700" stop="20261128213000 +0700">
+    <title lang="th">LIVE: พลังกาญจน์ พบ เชียงใหม่ ยูไนเต็ด (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Kanchanaburi Power vs Chiangmai United (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261128213000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261129000000 +0700" stop="20261129190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 พัทยา พบ หนองบัว พิชญ (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 19:00 Pattaya vs Nongbua Pitchaya (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261129190000 +0700" stop="20261129210000 +0700">
+    <title lang="th">LIVE: พัทยา พบ หนองบัว พิชญ (T2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Pattaya vs Nongbua Pitchaya (T2 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261129210000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
   <programme channel="ch0000000000100002171" start="20261127233000 +0700" stop="20261128000000 +0700">
     <title>UCL Highlights: Sabah FK (H) 26/27</title>
     <desc>Highlights of the UEFA Champions League game against Sabah FK.</desc>
@@ -44583,6 +44908,556 @@
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (8 กันยายน 2026) - คู่ที่ 7</title>
     <title lang="en">RERUN: Rajadamnern Knockout (8 SEP 2026) - Match 7</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 ม. การกีฬาแห่งชาติ ว. ลำปาง พบ กำแพงเพชร (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Thailand National Sports University vs Kamphengphet (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: ม. การกีฬาแห่งชาติ ว. ลำปาง พบ กำแพงเพชร (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Thailand National Sports University vs Kamphengphet (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 ชาติตระการ พบ ปากน้ำโพ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Chattrakan vs Paknampho (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: ชาติตระการ พบ ปากน้ำโพ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Chattrakan vs Paknampho (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002311" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 นอร์ทเทิร์น นครแม่สอด พบ เชียงราย ทีเอสซี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Northern Nakhonmaesot vs Chiangrai TSC (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: นอร์ทเทิร์น นครแม่สอด พบ เชียงราย ทีเอสซี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Northern Nakhonmaesot vs Chiangrai TSC (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 อีสาน ไฟท์เตอร์ พบ อุดร-บ้านจั่น (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Esan Fighter vs Udon Banjan (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: อีสาน ไฟท์เตอร์ พบ อุดร-บ้านจั่น (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Esan Fighter vs Udon Banjan (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002312" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 อุดร พบ โคราช (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Udon vs Korat (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: อุดร พบ โคราช (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Udon vs Korat (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 สุรินทร์ พบ ม. การจัดการและเทคโนโลยีอีสเทิร์น (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Surin vs UMT (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: สุรินทร์ พบ ม. การจัดการและเทคโนโลยีอีสเทิร์น (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Surin vs UMT (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002313" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 นาวิกโยธิน พบ เอ็มเอ็นเค เอสซี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Marines vs MNK SC (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: นาวิกโยธิน พบ เอ็มเอ็นเค เอสซี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Marines vs MNK SC (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 สโมสรฟุตบอลราชนาวี พบ สโมสรฟุตบอลกองเรือรบ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Navy vs Fleet (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: สโมสรฟุตบอลราชนาวี พบ สโมสรฟุตบอลกองเรือรบ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Navy vs Fleet (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002314" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 ฟูเทร่า พบ ม. เกษมบัณฑิต (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Futera vs Kasembundit University (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: ฟูเทร่า พบ ม. เกษมบัณฑิต (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Futera vs Kasembundit University (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 จามจุรี พบ ทหารอากาศ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Chamchuri vs Royal Thai Air Force (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: จามจุรี พบ ทหารอากาศ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Chamchuri vs Royal Thai Air Force (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002321" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 ลพบุรี โพม่า พบ บางกะปิ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Lopburi Poma vs Bangkapi (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: ลพบุรี โพม่า พบ บางกะปิ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Lopburi Poma vs Bangkapi (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 สิงห์บุรี วอร์ริเออร์ พบ อยุธยา พีเค (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Singburi Warriors vs Ayutthaya PK (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: สิงห์บุรี วอร์ริเออร์ พบ อยุธยา พีเค (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Singburi Warriors vs Ayutthaya PK (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002322" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 พราม แบงค็อก พบ อ่างทอง (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Prime Bangkok vs Angthong (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: พราม แบงค็อก พบ อ่างทอง (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Prime Bangkok vs Angthong (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 ม. นอร์ทกรุงเทพ พบ ม. ปทุมธานี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 North Bangkok University vs Pathumthani University (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: ม. นอร์ทกรุงเทพ พบ ม. ปทุมธานี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: North Bangkok University vs Pathumthani University (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002323" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 หัวหิน พบ สมุทรสงคราม (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Huahin vs Samutsongkhram (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: หัวหิน พบ สมุทรสงคราม (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Huahin vs Samutsongkhram (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261129000000 +0700" stop="20261129153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 อัสสัมชัญ พบ สมุทรสาคร (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Assumption vs Samutsakhon (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261129153000 +0700" stop="20261129173000 +0700">
+    <title lang="th">LIVE: อัสสัมชัญ พบ สมุทรสาคร (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Assumption vs Samutsakhon (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261129173000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002324" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 อุบล ครัวนภัส พบ ยโสธร (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Ubon Kruanapat vs Yasothon (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: อุบล ครัวนภัส พบ ยโสธร (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Ubon Kruanapat vs Yasothon (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261129000000 +0700" stop="20261129170000 +0700">
+    <title lang="th">เริ่มเวลา 17:00 บูรพา พบ ปลวกแดง (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 17:00 Burapha vs Pluankdaeng (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261129170000 +0700" stop="20261129190000 +0700">
+    <title lang="th">LIVE: บูรพา พบ ปลวกแดง (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Burapha vs Pluankdaeng (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261129190000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002325" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261128000000 +0700" stop="20261128163000 +0700">
+    <title lang="th">เริ่มเวลา 16:30 คัสตอม พบ แปดริ้ว (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 16:30 Customs vs Padriew (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261128163000 +0700" stop="20261128183000 +0700">
+    <title lang="th">LIVE: คัสตอม พบ แปดริ้ว (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Customs vs Padriew (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261128183000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261129000000 +0700" stop="20261129180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 แม่โจ้ พบ พิษณุโลก (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 18:00 Maejo vs Phitsanulok (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261129180000 +0700" stop="20261129200000 +0700">
+    <title lang="th">LIVE: แม่โจ้ พบ พิษณุโลก (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Maejo vs Phitsanulok (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261129200000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002326" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261128000000 +0700" stop="20261128180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 เชียงใหม่ เอฟซี พบ พิจิตร 2025 (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 18:00 Chiangmai FC vs Phichit 2025 (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261128180000 +0700" stop="20261128200000 +0700">
+    <title lang="th">LIVE: เชียงใหม่ เอฟซี พบ พิจิตร 2025 (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Chiangmai FC vs Phichit 2025 (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261128200000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261129000000 +0700" stop="20261129180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 ฉะเชิงเทรา ไฮเทค พบ บีเอฟบี พัทยา (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 18:00 Chachoengsao Hi-Tek vs BFB Pattaya (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261129180000 +0700" stop="20261129200000 +0700">
+    <title lang="th">LIVE: ฉะเชิงเทรา ไฮเทค พบ บีเอฟบี พัทยา (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Chachoengsao Hi-Tek vs BFB Pattaya (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261129200000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002327" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261128000000 +0700" stop="20261128180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 ร้อยเอ็ด พีบี พบ วิทยาลัยพิชญบัณฑิต (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 18:00 Roi-Et PB vs Pitchaya Bundit College (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261128180000 +0700" stop="20261128200000 +0700">
+    <title lang="th">LIVE: ร้อยเอ็ด พีบี พบ วิทยาลัยพิชญบัณฑิต (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Roi-Et PB vs Pitchaya Bundit College (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261128200000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261129000000 +0700" stop="20261129180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 ทัพหลวง พบ เพชรบุรี พีบีอาร์ยู (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 18:00 Thapluang vs Phetchaburi PBRU (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261129180000 +0700" stop="20261129200000 +0700">
+    <title lang="th">LIVE: ทัพหลวง พบ เพชรบุรี พีบีอาร์ยู (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Thapluang vs Phetchaburi PBRU (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261129200000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002328" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002329" start="20261128000000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002329" start="20261129000000 +0700" stop="20261129183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 บางกอก พบ วีอาร์เอ็น เมืองนนท์ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 18:30 Bangkok FC vs VRN Muangnon (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002329" start="20261129183000 +0700" stop="20261129203000 +0700">
+    <title lang="th">LIVE: บางกอก พบ วีอาร์เอ็น เมืองนนท์ (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Bangkok FC vs VRN Muangnon (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002329" start="20261129203000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002329" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002329" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261128000000 +0700" stop="20261128153000 +0700">
+    <title lang="th">เริ่มเวลา 15:30 ทหารบก พบ ธนบุรี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 15:30 Royal Thai Army vs Thonburi (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261128153000 +0700" stop="20261128173000 +0700">
+    <title lang="th">LIVE: ทหารบก พบ ธนบุรี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Royal Thai Army vs Thonburi (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261128173000 +0700" stop="20261128235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261129000000 +0700" stop="20261129170000 +0700">
+    <title lang="th">เริ่มเวลา 17:00 ขอนแก่นมอดินแดง พบ ขอนแก่น เอฟซี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">Kick Off 17:00 Khonkaen Mordindang vs Khonkaen FC (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261129170000 +0700" stop="20261129190000 +0700">
+    <title lang="th">LIVE: ขอนแก่นมอดินแดง พบ ขอนแก่น เอฟซี (T3 - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Khonkaen Mordindang vs Khonkaen FC (T3 - Matchday 11)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261129190000 +0700" stop="20261129235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261130000000 +0700" stop="20261130235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002341" start="20261201000000 +0700" stop="20261201235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
   </programme>
   <programme channel="ch0000000000100002401" start="20261127233000 +0700" stop="20261128000000 +0700">
     <title lang="th">รีรัน: High Tops: Best of October/November</title>
@@ -47798,6 +48673,126 @@
     <title lang="th">Bundesliga Highlight Show 2025-26 สัปดาห์ที่ 25</title>
     <title lang="en">Bundesliga Highlight Show 2025-26 Matchday 25</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261127000000 +0700" stop="20261128000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261128000000 +0700" stop="20261128213000 +0700">
+    <title lang="th">เริ่มเวลา 21:30 น. ฮัมบูร์ก พบ บาเยิร์น มิวนิค</title>
+    <title lang="en">Kick Off 9.30PM: Hamburger SV vs FC Bayern Munich</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261128213000 +0700" stop="20261128233000 +0700">
+    <title lang="th">LIVE: ฮัมบูร์ก พบ บาเยิร์น มิวนิค (บุนเดสลีกา - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Hamburger SV vs FC Bayern Munich (Bundesliga - Matchday 11)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261128233000 +0700" stop="20261129233000 +0700">
+    <title lang="th">เริ่มเวลา 23:30 น. ฮอฟเฟนไฮม์ พบ เอาก์สบวร์ก</title>
+    <title lang="en">Kick Off 11.30PM: TSG 1899 Hoffenheim vs FC Augsburg</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261129233000 +0700" stop="20261130013000 +0700">
+    <title lang="th">LIVE: ฮอฟเฟนไฮม์ พบ เอาก์สบวร์ก (บุนเดสลีกา - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: TSG 1899 Hoffenheim vs FC Augsburg (Bundesliga - Matchday 11)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261130013000 +0700" stop="20261201000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261127000000 +0700" stop="20261128000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261128000000 +0700" stop="20261128213000 +0700">
+    <title lang="th">เริ่มเวลา 21:30 น. โคโลญจน์ พบ เอลเวอร์สแบร์ก</title>
+    <title lang="en">Kick Off 9.30PM: 1. FC Koeln vs SV Elversberg</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261128213000 +0700" stop="20261128233000 +0700">
+    <title lang="th">LIVE: โคโลญจน์ พบ เอลเวอร์สแบร์ก (บุนเดสลีกา - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: 1. FC Koeln vs SV Elversberg (Bundesliga - Matchday 11)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261128233000 +0700" stop="20261129000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261129000000 +0700" stop="20261130000000 +0700">
+    <title lang="th">เริ่มเวลา 01:30 น. โบรุสเซีย ดอร์ทมุนด์ พบ ไบเออร์ เลเวอร์คูเซ่น</title>
+    <title lang="en">Kick Off 01.30AM: Borussia Dortmund vs Bayer 04 Leverkusen</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261130000000 +0700" stop="20261130013000 +0700">
+    <title lang="th">เริ่มเวลา 01:30 น. โบรุสเซีย ดอร์ทมุนด์ พบ ไบเออร์ เลเวอร์คูเซ่น</title>
+    <title lang="en">Kick Off 01.30AM: Borussia Dortmund vs Bayer 04 Leverkusen</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261130013000 +0700" stop="20261201000000 +0700">
+    <title lang="th">LIVE: โบรุสเซีย ดอร์ทมุนด์ พบ ไบเออร์ เลเวอร์คูเซ่น (บุนเดสลีกา - สัปดาห์ที่ 11)</title>
+    <title lang="en">LIVE: Borussia Dortmund vs Bayer 04 Leverkusen (Bundesliga - Matchday 11)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261201000000 +0700" stop="20261202000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261127180000 +0700" stop="20261128003000 +0700">
+    <title lang="th">เริ่มเวลา 00:30 น. ไฮเดนไฮม์ พบ เนิร์นแบร์ก</title>
+    <title lang="en">Kick Off 12.30AM: 1. FC Heidenheim vs 1. FC Nuernberg</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261128003000 +0700" stop="20261128023000 +0700">
+    <title lang="th">LIVE: ไฮเดนไฮม์ พบ เนิร์นแบร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: 1. FC Heidenheim vs 1. FC Nuernberg (Bundesliga 2 - Matchday 13)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261128023000 +0700" stop="20261128190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 น. แฮร์ธา เบอร์ลิน พบ คาร์ลสรูห์</title>
+    <title lang="en">Kick Off 7PM: Hertha BSC vs Karlsruher SC</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261128190000 +0700" stop="20261128210000 +0700">
+    <title lang="th">LIVE: แฮร์ธา เบอร์ลิน พบ คาร์ลสรูห์ (บุนเดสลีกา 2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Hertha BSC vs Karlsruher SC (Bundesliga 2 - Matchday 13)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261128210000 +0700" stop="20261129000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261129000000 +0700" stop="20261129193000 +0700">
+    <title lang="th">เริ่มเวลา 19:30 น. มักเดบวร์ก พบ เอเนอร์กี ค็อตบุส</title>
+    <title lang="en">Kick Off 7.30PM: 1. FC Magdeburg vs Energie Cottbus</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261129193000 +0700" stop="20261129213000 +0700">
+    <title lang="th">LIVE: มักเดบวร์ก พบ เอเนอร์กี ค็อตบุส (บุนเดสลีกา 2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: 1. FC Magdeburg vs Energie Cottbus (Bundesliga 2 - Matchday 13)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261129213000 +0700" stop="20261130000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261130000000 +0700" stop="20261201000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261201000000 +0700" stop="20261202000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100002901" start="20261128000000 +0700" stop="20261128235959 +0700">
     <title lang="th">เริ่ม 01:00 30/11/2026 WTGL บอสตัน พบ นิวยอร์ก</title>
