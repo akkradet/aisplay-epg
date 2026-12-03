@@ -90,6 +90,7 @@ Add either of these URL links directly to your IPTV player (such as Tivimate, IP
 | `ch0000000000100002401` | 551 | PLAY SPORTS BASKETBALL 551 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116104324088609.png" height="30" alt="PLAY SPORTS BASKETBALL 551"> |
 | `ch0000000000100002191` | 556 | PLAY SPORTS NFL 556 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png" height="30" alt="PLAY SPORTS NFL 556"> |
 | `ch0000000000100002511` | 561 | PLAY SPORTS PGA Tour 561 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png" height="30" alt="PLAY SPORTS PGA Tour 561"> |
+| `ch0000000000100002523` | 564 | PLAY SPORTS PGA Tour 564 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png" height="30" alt="PLAY SPORTS PGA Tour 564"> |
 | `ch0000000000100002525` | 566 | PLAY SPORTS LPGA Tour 566 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105738088662.png" height="30" alt="PLAY SPORTS LPGA Tour 566"> |
 | `ch0000000000100002528` | 569 | PLAY SPORTS DP World Tour 569 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116110237088663.png" height="30" alt="PLAY SPORTS DP World Tour 569"> |
 | `ch0000000000100002529` | 570 | PLAY SPORTS DP World Tour 570 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116110237088663.png" height="30" alt="PLAY SPORTS DP World Tour 570"> |
@@ -105,3 +106,4 @@ Add either of these URL links directly to your IPTV player (such as Tivimate, IP
 | `ch0000000000100001298` | 801 | LunthungTV | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133652006513.png" height="30" alt="LunthungTV"> |
 | `ch0000000000100001311` | 802 | MVTV | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133835006517.png" height="30" alt="MVTV"> |
 | `ch0000000000100002901` | 901 | WTGL 901 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261102084840086158.png" height="30" alt="WTGL 901"> |
+| `ch0000000000100002961` | 902 | Pathum Thani Long Boat Racing | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261203090215091681.png" height="30" alt="Pathum Thani Long Boat Racing"> |
