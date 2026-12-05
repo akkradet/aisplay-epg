@@ -365,11 +365,6 @@
     <display-name lang="en">PLAY SPORTS BUNDESLIGA 526</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
   </channel>
-  <channel id="ch0000000000100002751">
-    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 527</display-name>
-    <display-name lang="en">PLAY SPORTS BUNDESLIGA 527</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
-  </channel>
   <channel id="ch0000000000100002401">
     <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 551</display-name>
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
@@ -440,31 +435,6 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 651</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
   </channel>
-  <channel id="ch0000000000100002052">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 652</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
-  </channel>
-  <channel id="ch0000000000100002091">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
-  </channel>
-  <channel id="ch0000000000100002094">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002095">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 657</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 657</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002096">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 658</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 658</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
   <channel id="ch0000000000100002097">
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 659</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 659</display-name>
@@ -489,11 +459,6 @@
     <display-name lang="th">ดับเบิลยูทีจีแอล 901</display-name>
     <display-name lang="en">WTGL 901</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261102084840086158.png"/>
-  </channel>
-  <channel id="ch0000000000100002961">
-    <display-name lang="th">ศึกเรือยาวชิงถ้วยพระราชทาน อบจ.ปทุมธานี ประจำปี 2569</display-name>
-    <display-name lang="en">Pathum Thani Long Boat Racing</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261203090215091681.png"/>
   </channel>
   <programme channel="ch0000000000100001021" start="20261203232500 +0700" stop="20261204021500 +0700">
     <title>Mission: Impossible – The Final Reckoning</title>
@@ -43667,391 +43632,6 @@
     <title lang="en">RERUN: Mahasarakham CC vs Police Tero FC</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002052" start="20261203220000 +0700" stop="20261204000000 +0700">
-    <title lang="th">รีรัน: ชัยนาท ฮอร์นบิล พบ การท่าเรือ เอฟซี</title>
-    <title lang="en">RERUN: Chainat Hornbill FC vs Port FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204000000 +0700" stop="20261204020000 +0700">
-    <title lang="th">รีรัน: ม. เกษมบัณฑิต เอฟซี พบ พราม แบงค็อก</title>
-    <title lang="en">RERUN: Kasembundit University FC vs Prime Bangkok</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204020000 +0700" stop="20261204040000 +0700">
-    <title lang="th">รีรัน: ทหารอากาศ เอฟซี พบ สิงห์บุรี วอร์ริเออร์</title>
-    <title lang="en">RERUN: Royal Thai Air Force FC vs Singburi Warriors</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204040000 +0700" stop="20261204060000 +0700">
-    <title lang="th">รีรัน: ยโสธร เอฟซี พบ ม. การจัดการ และเทคโนโลยีอีสเทิร์น</title>
-    <title lang="en">RERUN: Yasothon FC vs The Eastern University of Management and Technology</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204060000 +0700" stop="20261204080000 +0700">
-    <title lang="th">รีรัน: อุดร-บ้านจั่น ยูไนเต็ด พบ สุรินทร์ ซิตี้</title>
-    <title lang="en">RERUN: Udon Banjan United vs Surin City</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204080000 +0700" stop="20261204100000 +0700">
-    <title lang="th">รีรัน: ปลวกแดง ยูไนเต็ด พบ บูรพา ยูไนเต็ด</title>
-    <title lang="en">RERUN: Pluankdaeng United vs Burapha United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204100000 +0700" stop="20261204120000 +0700">
-    <title lang="th">รีรัน: ธนบุรี ยูไนเต็ด พบ อัสสัมชัญ ยูไนเต็ด</title>
-    <title lang="en">RERUN: Thonburi United vs Assumption United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204120000 +0700" stop="20261204140000 +0700">
-    <title lang="th">รีรัน: สมุทรสงคราม ซิตี้ พบ สโมสรฟุตบอลราชประชา</title>
-    <title lang="en">RERUN: Samutsongkhram City vs Rajphacha</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204140000 +0700" stop="20261204160000 +0700">
-    <title lang="th">รีรัน: ฟุตบอลหญิงจังหวัดชลบุรี พบ รร. กีฬาจังหวัดชลบุรี</title>
-    <title lang="en">RERUN: Chonburi Women FC vs Chonburi Sports School</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204160000 +0700" stop="20261204180000 +0700">
-    <title lang="th">รีรัน: ม. นอร์ทกรุงเทพ พบ ม. ปทุมธานี</title>
-    <title lang="en">RERUN: North Bangkok University vs Pathumthani University</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204180000 +0700" stop="20261204200000 +0700">
-    <title lang="th">รีรัน: อัสสัมชัญ ยูไนเต็ด พบ สมุทรสาคร ซิตี้</title>
-    <title lang="en">RERUN: Assumption United vs Samutsakhon City</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204200000 +0700" stop="20261204220000 +0700">
-    <title lang="th">รีรัน: สิงห์ เชียงราย ซิตี้ พบ เขลางค์ ยูไนเต็ด</title>
-    <title lang="en">RERUN: Singha Chiangrai City vs Khelang United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261204220000 +0700" stop="20261205000000 +0700">
-    <title lang="th">รีรัน: ชัยนาท ฮอร์นบิล พบ การท่าเรือ เอฟซี</title>
-    <title lang="en">RERUN: Chainat Hornbill FC vs Port FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205000000 +0700" stop="20261205020000 +0700">
-    <title lang="th">รีรัน: คัสตอม ยูไนเต็ด พบ แปดริ้ว ซิตี้</title>
-    <title lang="en">RERUN: Customs United vs Padriew City</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205020000 +0700" stop="20261205040000 +0700">
-    <title lang="th">รีรัน: เชียงใหม่ เอฟซี พบ พิจิตร ยูไนเต็ด 2025</title>
-    <title lang="en">RERUN: Chiangmai FC vs Pichit United 2025</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205040000 +0700" stop="20261205060000 +0700">
-    <title lang="th">รีรัน: ร้อยเอ็ด พีบี ยูไนเต็ด พบ วิทยาลัยพิชญบัณฑิต</title>
-    <title lang="en">RERUN: Roi-Et PB United vs Pitchaya Bundit College</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205060000 +0700" stop="20261205080000 +0700">
-    <title lang="th">รีรัน: ชาติตระการ ซิตี้ พบ ปากน้ำโพ เอฟซี</title>
-    <title lang="en">RERUN: Chattrakan City vs Paknampho FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205080000 +0700" stop="20261205100000 +0700">
-    <title lang="th">รีรัน: อีสาน ไฟท์เตอร์ เอฟซี พบ อุดร-บ้านจั่น ยูไนเต็ด</title>
-    <title lang="en">RERUN: Esan Fighter FC vs Udon Banjan United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205100000 +0700" stop="20261205120000 +0700">
-    <title lang="th">รีรัน: นครสวรรค์ เอฟซี พบ บีอาร์ยู บุรีราษฎร์ อะคาเดมี</title>
-    <title lang="en">RERUN: Nakhon Sawan FC vs BRU Burirat Academy</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205120000 +0700" stop="20261205140000 +0700">
-    <title lang="th">รีรัน: สุรินทร์ ซิตี้ พบ ม. การจัดการและเทคโนโลยีอีสเทิร์น</title>
-    <title lang="en">RERUN: Surin City vs The Eastern University of Management and Technology</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205140000 +0700" stop="20261205160000 +0700">
-    <title lang="th">รีรัน: ระยอง เอฟซี พบ สุโขทัย เอฟซี</title>
-    <title lang="en">RERUN: Rayong FC vs Sukhothai FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205160000 +0700" stop="20261205170000 +0700">
-    <title lang="th">เซฟประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 11</title>
-    <title lang="en">Saves of the Week Thai League - Matchday 11</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205170000 +0700" stop="20261205173000 +0700">
-    <title lang="th">รวมช็อตยิงเท้าขวาสุดทรงพลัง ไทยลีก - กันยายน 26/27</title>
-    <title lang="en">RIGHT FOOT CANNON Thai League - September 26/27</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205173000 +0700" stop="20261205200000 +0700">
-    <title lang="th">LIVE: ชลบุรี เอฟซี พบ ราษีไศล ยูไนเต็ด</title>
-    <title lang="en">LIVE: Chonburi FC vs Rasisalai United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205200000 +0700" stop="20261205220000 +0700">
-    <title lang="th">รีรัน: สโมสรฟุตบอลราชนาวี พบ สโมสรฟุตบอลกองเรือรบ</title>
-    <title lang="en">RERUN: Navy FC vs Fleet United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261205220000 +0700" stop="20261206000000 +0700">
-    <title lang="th">รีรัน: จามจุรี ยูไนเต็ด พบ ทหารอากาศ เอฟซี</title>
-    <title lang="en">RERUN: Chamchuri United vs Royal Thai Air Force FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206000000 +0700" stop="20261206020000 +0700">
-    <title lang="th">รีรัน: ระนอง พีเจ ยูไนเต็ด พบ ชุมพร ยูไนเต็ด</title>
-    <title lang="en">RERUN: Ranong PJ United vs Chumphon United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206020000 +0700" stop="20261206040000 +0700">
-    <title lang="th">รีรัน: อยุธยา พีเค เอฟซี พบ บางกะปิ เอฟซี</title>
-    <title lang="en">RERUN: Ayutthaya PK FC vs Bangkapi FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206040000 +0700" stop="20261206060000 +0700">
-    <title lang="th">รีรัน: ทหารอากาศ เอฟซี พบ ฟูเทร่า ยูไนเต็ด</title>
-    <title lang="en">RERUN: Royal Thai Air Force FC vs Futera United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206060000 +0700" stop="20261206080000 +0700">
-    <title lang="th">รีรัน: ม. ปทุมธานี พบ จามจุรี ยูไนเต็ด</title>
-    <title lang="en">RERUN: Pathumthani University vs Chamchuri United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206080000 +0700" stop="20261206100000 +0700">
-    <title lang="th">รีรัน: บางกอก เอฟซี พบ สมุทรสาคร ซิตี้</title>
-    <title lang="en">RERUN: Bangkok FC vs Samutsakhon City</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206100000 +0700" stop="20261206120000 +0700">
-    <title lang="th">รีรัน: บีจีซี บัณฑิตเอเซีย พบ รร. กีฬาจังหวัดชลบุรี</title>
-    <title lang="en">RERUN: BGC College of Asian Scholars vs Chonburi Sports School</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206120000 +0700" stop="20261206140000 +0700">
-    <title lang="th">รีรัน: พีเอสยู สุราษฎร์ธานี ซิตี้ พบ สมุย ยูไนเต็ด</title>
-    <title lang="en">RERUN: PSU Suratthani City vs Samui United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206140000 +0700" stop="20261206160000 +0700">
-    <title lang="th">รีรัน: ศรีสะเกษ ยูไนเต็ด พบ ลำพูน วอริเออร์</title>
-    <title lang="en">RERUN: Sisaket United vs Lamphun Warriors</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206160000 +0700" stop="20261206170000 +0700">
-    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 10</title>
-    <title lang="en">Highlight of the Week Thai League - Matchday 10</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206170000 +0700" stop="20261206173000 +0700">
-    <title lang="th">ลูกยิงประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 10</title>
-    <title lang="en">Goals of the Week Thai League - Matchday 10</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206173000 +0700" stop="20261206200000 +0700">
-    <title lang="th">LIVE: สิงห์ เชียงราย ยูไนเต็ด พบ อยุธยา ยูไนเต็ด</title>
-    <title lang="en">LIVE: Singha Chiangrai United vs Ayutthaya United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206200000 +0700" stop="20261206220000 +0700">
-    <title lang="th">รีรัน: หัวหิน ซิตี้ พบ อัสสัมชัญ ยูไนเต็ด</title>
-    <title lang="en">RERUN: Huahin City vs Assumption United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261206220000 +0700" stop="20261207000000 +0700">
-    <title lang="th">รีรัน: ยะลา ซิตี้ พบ นรา เอฟซี</title>
-    <title lang="en">RERUN: Yala City vs Nara FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207000000 +0700" stop="20261207020000 +0700">
-    <title lang="th">รีรัน: บูรพา ยูไนเต็ด พบ ปลวกแดง ยูไนเต็ด</title>
-    <title lang="en">RERUN: Burapha United vs Pluankdaeng United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207020000 +0700" stop="20261207040000 +0700">
-    <title lang="th">รีรัน: แม่โจ้ ยูไนเต็ด พบ พิษณุโลก เอฟซี</title>
-    <title lang="en">RERUN: Maejo United vs Phitsanulok FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207040000 +0700" stop="20261207060000 +0700">
-    <title lang="th">รีรัน: ฉะเชิงเทรา ไฮเทค เอฟซี พบ บีเอฟบี พัทยา ซิตี้</title>
-    <title lang="en">RERUN: Chachoengsao Hi-Tek FC vs BFB Pattaya City</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207060000 +0700" stop="20261207080000 +0700">
-    <title lang="th">รีรัน: ทัพหลวง ยูไนเต็ด พบ เพชรบุรี พีบีอาร์ยู เอฟซี</title>
-    <title lang="en">RERUN: Thapluang United vs Phetchaburi PBRU FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207080000 +0700" stop="20261207100000 +0700">
-    <title lang="th">รีรัน: บางกอก เอฟซี พบ วีอาร์เอ็น เมืองนนท์ เอฟซี</title>
-    <title lang="en">RERUN: Bangkok FC vs VRN Muangnon FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207100000 +0700" stop="20261207120000 +0700">
-    <title lang="th">รีรัน: พลังกาญจน์ เอฟซี U21 พบ ทรู แบงค็อก ยูไนเต็ด U21</title>
-    <title lang="en">RERUN: Kanchanaburi Power FC U21 vs True Bangkok United U21</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207120000 +0700" stop="20261207140000 +0700">
-    <title lang="th">รีรัน: ขอนแก่นมอดินแดง ฟุตบอลคลับ พบ ขอนแก่น เอฟซี</title>
-    <title lang="en">RERUN: Khonkaen Mordindang FC vs Khonkaen FC</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207140000 +0700" stop="20261207160000 +0700">
-    <title lang="th">รีรัน: หนองบัว พิชญ เอฟซี U21 พบ พัทยา ยูไนเต็ด U21</title>
-    <title lang="en">RERUN: Nongbua Pitchaya FC U21 vs Pattaya United U21</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207160000 +0700" stop="20261207180000 +0700">
-    <title lang="th">รีรัน: สิงห์ เชียงราย ซิตี้ พบ เขลางค์ ยูไนเต็ด</title>
-    <title lang="en">RERUN: Singha Chiangrai City vs Khelang United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207180000 +0700" stop="20261207200000 +0700">
-    <title lang="th">รีรัน: ม. นอร์ทกรุงเทพ พบ ม. ปทุมธานี</title>
-    <title lang="en">RERUN: North Bangkok University vs Pathumthani University</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207200000 +0700" stop="20261207220000 +0700">
-    <title lang="th">รีรัน: อัสสัมชัญ ยูไนเต็ด พบ สมุทรสาคร ซิตี้</title>
-    <title lang="en">RERUN: Assumption United vs Samutsakhon City</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002052" start="20261207220000 +0700" stop="20261208000000 +0700">
-    <title lang="th">รีรัน: บูรพา ยูไนเต็ด พบ ปลวกแดง ยูไนเต็ด</title>
-    <title lang="en">RERUN: Burapha United vs Pluankdaeng United</title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261204000000 +0700" stop="20261204190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 นครปฐม พบ สงขลา (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 19:00 Nakhon Pathom vs Songkhla (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261204190000 +0700" stop="20261204210000 +0700">
-    <title lang="th">LIVE: นครปฐม พบ สงขลา (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Nakhon Pathom vs Songkhla (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261204210000 +0700" stop="20261204235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261205000000 +0700" stop="20261205180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 จันทบุรี พบ เมืองเลย (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:00 Chanthaburi vs Muang Loei (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261205180000 +0700" stop="20261205200000 +0700">
-    <title lang="th">LIVE: จันทบุรี พบ เมืองเลย (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Chanthaburi vs Muang Loei (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261205200000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261206000000 +0700" stop="20261206180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 พีที สตูล พบ พัทยา (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:00 PT Satun vs Pattaya (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261206180000 +0700" stop="20261206200000 +0700">
-    <title lang="th">LIVE: พีที สตูล พบ พัทยา (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: PT Satun vs Pattaya (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261206200000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261204000000 +0700" stop="20261204235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261205000000 +0700" stop="20261205183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 มหาสารคาม ซีซี พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:30 Mahasarakham CC vs Police Tero (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261205183000 +0700" stop="20261205203000 +0700">
-    <title lang="th">LIVE: มหาสารคาม ซีซี พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Mahasarakham CC vs Police Tero (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261205203000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261206000000 +0700" stop="20261206180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 เมืองทอง พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:00 Muangthong vs Khonkaen United (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261206180000 +0700" stop="20261206200000 +0700">
-    <title lang="th">LIVE: เมืองทอง พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Muangthong vs Khonkaen United (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261206200000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261204000000 +0700" stop="20261204235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261205000000 +0700" stop="20261205190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 อุตรดิตถ์ พบ แพร่ (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 19:00 Uttaradit vs Phrae (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261205190000 +0700" stop="20261205210000 +0700">
-    <title lang="th">LIVE: อุตรดิตถ์ พบ แพร่ (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Uttaradit vs Phrae (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261205210000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261206000000 +0700" stop="20261206183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 หนองบัว พิชญ พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:30 Nongbua Pitchaya vs Nakhon Ratchasima Mazda (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261206183000 +0700" stop="20261206203000 +0700">
-    <title lang="th">LIVE: หนองบัว พิชญ พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Nongbua Pitchaya vs Nakhon Ratchasima Mazda (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261206203000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
   <programme channel="ch0000000000100002097" start="20261204000000 +0700" stop="20261204235959 +0700">
     <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
     <title lang="en">No Broadcast</title>
@@ -48759,6 +48339,70 @@
     <title lang="en">Bundesliga Highlight Show 2025-26 Matchday 5</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002721" start="20261204000000 +0700" stop="20261204235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261205000000 +0700" stop="20261205213000 +0700">
+    <title lang="th">เริ่มเวลา 21:30 เลเวอร์คูเซ่น พบ มึนเชนกลัดบัค (บุนเดสลีกา - สัปดาห์ที่ 12)</title>
+    <title lang="en">Kick Off 21:30 Leverkusen vs Gladbach (Bundesliga - Matchday 12)</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261205213000 +0700" stop="20261205233000 +0700">
+    <title lang="th">LIVE: เลเวอร์คูเซ่น พบ มึนเชนกลัดบัค (บุนเดสลีกา - สัปดาห์ที่ 12)</title>
+    <title lang="en">LIVE: Leverkusen vs Gladbach (Bundesliga - Matchday 12)</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261205233000 +0700" stop="20261205235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261206000000 +0700" stop="20261206233000 +0700">
+    <title lang="th">เริ่มเวลา 23:30 เอลเวอร์สแบร์ก พบ สตุ๊ตการ์ท (บุนเดสลีกา - สัปดาห์ที่ 12)</title>
+    <title lang="en">Kick Off 23:30 Elversberg vs Stuttgart (Bundesliga - Matchday 12)</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261206233000 +0700" stop="20261207013000 +0700">
+    <title lang="th">LIVE: เอลเวอร์สแบร์ก พบ สตุ๊ตการ์ท (บุนเดสลีกา - สัปดาห์ที่ 12)</title>
+    <title lang="en">LIVE: Elversberg vs Stuttgart (Bundesliga - Matchday 12)</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002721" start="20261207013000 +0700" stop="20261207235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261205000000 +0700" stop="20261205213000 +0700">
+    <title lang="th">เริ่มเวลา 21:30 ไฟรบวร์ก พบ ฮอฟเฟนไฮม์ (บุนเดสลีกา - สัปดาห์ที่ 12)</title>
+    <title lang="en">Kick Off 21:30 Freiburg vs Hoffenheim (Bundesliga - Matchday 12)</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261205213000 +0700" stop="20261205233000 +0700">
+    <title lang="th">LIVE: ไฟรบวร์ก พบ ฮอฟเฟนไฮม์ (บุนเดสลีกา - สัปดาห์ที่ 12)</title>
+    <title lang="en">LIVE: Freiburg vs Hoffenheim (Bundesliga - Matchday 12)</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261205233000 +0700" stop="20261205235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002722" start="20261206000000 +0700" stop="20261206235959 +0700">
+    <title>No Broadcast</title>
+    <category>Sport</category>
+  </programme>
   <programme channel="ch0000000000100002731" start="20261203000000 +0700" stop="20261204000000 +0700">
     <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
     <title lang="en">No Broadcast</title>
@@ -48879,51 +48523,6 @@
     <title lang="en">No Broadcast</title>
     <category>Sports</category>
   </programme>
-  <programme channel="ch0000000000100002751" start="20261203000000 +0700" stop="20261204000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261204000000 +0700" stop="20261205000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261205000000 +0700" stop="20261205190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 น. เนิร์นแบร์ก พบ โบคุม (บุนเดสลีกา 2 - สัปดาห์ที่ 13)</title>
-    <title lang="en">Kick Off 19:00 1. FC Nuernberg vs VfL Bochum (Bundesliga 2 - Matchday 10)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261205190000 +0700" stop="20261205210000 +0700">
-    <title lang="th">LIVE: โฮลสไตน์ คีล พบ ไกเซอร์สเลาเทิร์น (บุนเดสลีกา 2 - สัปดาห์ที่ 14</title>
-    <title lang="en">LIVE: 1. FC Nuernberg vs VfL Bochum (Bundesliga 2 - Matchday 14)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261205210000 +0700" stop="20261206000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261206000000 +0700" stop="20261206193000 +0700">
-    <title lang="th">เริ่มเวลา 19:30 น. ซังต์ เพาลี พบ ไฮเดนไฮม์ (บุนเดสลีกา 2 - สัปดาห์ที่ 13)</title>
-    <title lang="en">Kick Off 19:30 FC St. Pauli vs 1. FC Heidenheim (Bundesliga 2 - Matchday 10)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261206193000 +0700" stop="20261206213000 +0700">
-    <title lang="th">LIVE: ซังต์ เพาลี พบ ไฮเดนไฮม์ (บุนเดสลีกา 2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: FC St. Pauli vs 1. FC Heidenheim (Bundesliga 2 - Matchday 14)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261206213000 +0700" stop="20261207000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261207000000 +0700" stop="20261208000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
   <programme channel="ch0000000000100002901" start="20261204000000 +0700" stop="20261204235959 +0700">
     <title lang="th">เริ่ม 08:30 07/12/2026 WTGL แอตแลนตา พบ ลอสแอนเจลิส</title>
     <title lang="en">Upcoming at 08:30AM on 07/12/2026 WTGL Atlanta vs Los Angeles</title>
@@ -48959,35 +48558,5 @@
     <title lang="en">Upcoming at 08:00AM on 09/12/2026 WTGL New York vs Atlanta</title>
     <category lang="th">กีฬา</category>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002961" start="20261204000000 +0700" stop="20261204080000 +0700">
-    <title lang="th">เริ่ม 08:00 ศึกเรือยาวชิงถ้วยพระราชทาน อบจ.ปทุมธานี ประจำปี 2569</title>
-    <title lang="en">Upcoming at 08:00AM Pathum Thani Long Boat Racing</title>
-    <category>กีฬา</category>
-  </programme>
-  <programme channel="ch0000000000100002961" start="20261204080000 +0700" stop="20261204163000 +0700">
-    <title lang="th">LIVE ศึกเรือยาวชิงถ้วยพระราชทาน อบจ.ปทุมธานี ประจำปี 2569</title>
-    <title lang="en">LIVE: Pathum Thani Long Boat Racing</title>
-    <category>กีฬา</category>
-  </programme>
-  <programme channel="ch0000000000100002961" start="20261204163000 +0700" stop="20261204235959 +0700">
-    <title lang="th">เริ่ม 08:00 05/12/2026 ศึกเรือยาวชิงถ้วยพระราชทาน อบจ.ปทุมธานี ประจำปี 2569</title>
-    <title lang="en">Upcoming at 08:00 AM on 05/12/2026 Pathum Thani Long Boat Racing</title>
-    <category>กีฬา</category>
-  </programme>
-  <programme channel="ch0000000000100002961" start="20261205000000 +0700" stop="20261205080000 +0700">
-    <title lang="th">เริ่ม 08:00 ศึกเรือยาวชิงถ้วยพระราชทาน อบจ.ปทุมธานี ประจำปี 2569</title>
-    <title lang="en">Upcoming at 08:00AM Pathum Thani Long Boat Racing</title>
-    <category>กีฬา</category>
-  </programme>
-  <programme channel="ch0000000000100002961" start="20261205080000 +0700" stop="20261205163000 +0700">
-    <title lang="th">LIVE ศึกเรือยาวชิงถ้วยพระราชทาน อบจ.ปทุมธานี ประจำปี 2569</title>
-    <title lang="en">LIVE: Pathum Thani Long Boat Racing</title>
-    <category>กีฬา</category>
-  </programme>
-  <programme channel="ch0000000000100002961" start="20261205163000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>กีฬา</category>
   </programme>
 </tv>
