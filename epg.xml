@@ -340,6 +340,36 @@
     <display-name lang="en">PLAY SPORTS BUNDESLIGA 521</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
   </channel>
+  <channel id="ch0000000000100002721">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 522</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 522</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
+  </channel>
+  <channel id="ch0000000000100002722">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 523</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 523</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
+  </channel>
+  <channel id="ch0000000000100002731">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 524</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 524</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
+  </channel>
+  <channel id="ch0000000000100002741">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 525</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 525</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
+  </channel>
+  <channel id="ch0000000000100002742">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 526</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 526</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
+  </channel>
+  <channel id="ch0000000000100002751">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 527</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 527</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
+  </channel>
   <channel id="ch0000000000100002401">
     <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 551</display-name>
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
@@ -415,9 +445,29 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
   </channel>
+  <channel id="ch0000000000100002091">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
+  </channel>
   <channel id="ch0000000000100002094">
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
+  <channel id="ch0000000000100002095">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 657</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 657</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
+  <channel id="ch0000000000100002096">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 658</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 658</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
+  <channel id="ch0000000000100002097">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 659</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 659</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
   </channel>
   <channel id="ch0000000000100001281">
@@ -43922,6 +43972,126 @@
     <title lang="en">No Broadcast</title>
     <category>Football</category>
   </programme>
+  <programme channel="ch0000000000100002095" start="20261204000000 +0700" stop="20261204235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261205000000 +0700" stop="20261205183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 มหาสารคาม ซีซี พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">Kick Off 18:30 Mahasarakham CC vs Police Tero (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261205183000 +0700" stop="20261205203000 +0700">
+    <title lang="th">LIVE: มหาสารคาม ซีซี พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Mahasarakham CC vs Police Tero (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261205203000 +0700" stop="20261205235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261206000000 +0700" stop="20261206180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 เมืองทอง พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">Kick Off 18:00 Muangthong vs Khonkaen United (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261206180000 +0700" stop="20261206200000 +0700">
+    <title lang="th">LIVE: เมืองทอง พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Muangthong vs Khonkaen United (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261206200000 +0700" stop="20261206235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261207000000 +0700" stop="20261207235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261204000000 +0700" stop="20261204235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261205000000 +0700" stop="20261205190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 อุตรดิตถ์ พบ แพร่ (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">Kick Off 19:00 Uttaradit vs Phrae (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261205190000 +0700" stop="20261205210000 +0700">
+    <title lang="th">LIVE: อุตรดิตถ์ พบ แพร่ (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Uttaradit vs Phrae (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261205210000 +0700" stop="20261205235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261206000000 +0700" stop="20261206183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 หนองบัว พิชญ พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">Kick Off 18:30 Nongbua Pitchaya vs Nakhon Ratchasima Mazda (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261206183000 +0700" stop="20261206203000 +0700">
+    <title lang="th">LIVE: หนองบัว พิชญ พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Nongbua Pitchaya vs Nakhon Ratchasima Mazda (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261206203000 +0700" stop="20261206235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002096" start="20261207000000 +0700" stop="20261207235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261204000000 +0700" stop="20261204235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261205000000 +0700" stop="20261205193000 +0700">
+    <title lang="th">เริ่มเวลา 19:30 เกษตรศาสตร์ พบ พลังกาญจน์ (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">Kick Off 19:30 Kasetsart vs Kanchanaburi Power (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261205193000 +0700" stop="20261205213000 +0700">
+    <title lang="th">LIVE: เกษตรศาสตร์ พบ พลังกาญจน์ (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Kasetsart vs Kanchanaburi Power (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261205213000 +0700" stop="20261205235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261206000000 +0700" stop="20261206190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 เชียงใหม่ ยูไนเต็ด พบ ชัยนาท ฮอร์นบิล (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">Kick Off 19:00 Chiangmai United vs Chainat Hornbill (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261206190000 +0700" stop="20261206210000 +0700">
+    <title lang="th">LIVE: เชียงใหม่ ยูไนเต็ด พบ ชัยนาท ฮอร์นบิล (T2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Chiangmai United vs Chainat Hornbill (T2 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261206210000 +0700" stop="20261206235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002097" start="20261207000000 +0700" stop="20261207235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
   <programme channel="ch0000000000100002171" start="20261203233000 +0700" stop="20261204000000 +0700">
     <title>U19s Highlights: Sporting v United</title>
     <desc>Highlights of the U19s UEFA Youth League match against Sporting CP.</desc>
@@ -48588,6 +48758,171 @@
     <title lang="th">Bundesliga Highlight Show 2025-26 สัปดาห์ที่ 5</title>
     <title lang="en">Bundesliga Highlight Show 2025-26 Matchday 5</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002731" start="20261203000000 +0700" stop="20261204000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002731" start="20261204000000 +0700" stop="20261205000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002731" start="20261205000000 +0700" stop="20261205213000 +0700">
+    <title lang="th">เริ่มเวลา 21:30 น. เอาก์สบวร์ก พบ โคโลญจน์</title>
+    <title lang="en">Kick Off 9.30PM: FC Augsburg vs 1. FC Koeln (Bundesliga - Matchday 12)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002731" start="20261205213000 +0700" stop="20261205233000 +0700">
+    <title lang="th">LIVE: เอาก์สบวร์ก พบ โคโลญจน์ (บุนเดสลีกา - สัปดาห์ที่ 12)</title>
+    <title lang="en">LIVE: FC Augsburg vs 1. FC Koeln (Bundesliga - Matchday 12)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002731" start="20261205233000 +0700" stop="20261206000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002731" start="20261206000000 +0700" stop="20261207000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002731" start="20261207000000 +0700" stop="20261208000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002741" start="20261203000000 +0700" stop="20261204000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002741" start="20261204000000 +0700" stop="20261205000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002741" start="20261205000000 +0700" stop="20261205213000 +0700">
+    <title lang="th">เริ่มเวลา 21:30 น. อูนิโอน เบอร์ลิน พบ ฮัมบูร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 12)</title>
+    <title lang="en">Kick Off 9.30PM: 1. FC Union Berlin vs Hamburger SV (Bundesliga - Matchday 12)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002741" start="20261205213000 +0700" stop="20261205233000 +0700">
+    <title lang="th">LIVE: อูนิโอน เบอร์ลิน พบ ฮัมบูร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 12</title>
+    <title lang="en">LIVE: 1. FC Union Berlin vs Hamburger SV (Bundesliga - Matchday 12)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002741" start="20261205233000 +0700" stop="20261206000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002741" start="20261206000000 +0700" stop="20261207000000 +0700">
+    <title lang="th">เริ่มเวลา 21:30 น. โคโลญจน์ พบ ไฟรบวร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 15)</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002741" start="20261207000000 +0700" stop="20261208000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261203000000 +0700" stop="20261204000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261204000000 +0700" stop="20261205000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261205000000 +0700" stop="20261205190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 น. ไกเซอร์สเลาเทิร์น พบ กรอยเทอร์ เฟือร์ธ</title>
+    <title lang="en">Kick Off 7PM: 1. FC Kaiserslautern vs SpVgg Greuther Furth</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261205190000 +0700" stop="20261205210000 +0700">
+    <title lang="th">LIVE: ไกเซอร์สเลาเทิร์น พบ กรอยเทอร์ เฟือร์ธ (บุนเดสลีกา 2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: 1. FC Kaiserslautern vs SpVgg Greuther Furth (Bundesliga 2 - Matchday 14)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261205210000 +0700" stop="20261206023000 +0700">
+    <title lang="th">เริ่มเวลา 02:30 น. ฮันโนเวอร์ 96 พบ แฮร์ธา เบอร์ลิน</title>
+    <title lang="en">Kick Off 2.30AM: Hannover 96 vs Hertha BSC</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261206023000 +0700" stop="20261206043000 +0700">
+    <title lang="th">LIVE: ฮันโนเวอร์ 96 พบ แฮร์ธา เบอร์ลิน (บุนเดสลีกา 2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Hannover 96 vs Hertha BSC (Bundesliga 2 - Matchday 14)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261206043000 +0700" stop="20261206193000 +0700">
+    <title lang="th">เริ่มเวลา 19:30 น. โวล์ฟสบวร์ก พบ มักเดบวร์ก</title>
+    <title lang="en">Kick Off 7.30PM: VfL Wolfsburg vs 1. FC Magdeburg</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261206193000 +0700" stop="20261206213000 +0700">
+    <title lang="th">LIVE: โวล์ฟสบวร์ก พบ มักเดบวร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: VfL Wolfsburg vs 1. FC Magdeburg (Bundesliga 2 - Matchday 14)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261206213000 +0700" stop="20261207000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261207000000 +0700" stop="20261208000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261203000000 +0700" stop="20261204000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261204000000 +0700" stop="20261205000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261205000000 +0700" stop="20261205190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 น. เนิร์นแบร์ก พบ โบคุม (บุนเดสลีกา 2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 19:00 1. FC Nuernberg vs VfL Bochum (Bundesliga 2 - Matchday 10)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261205190000 +0700" stop="20261205210000 +0700">
+    <title lang="th">LIVE: โฮลสไตน์ คีล พบ ไกเซอร์สเลาเทิร์น (บุนเดสลีกา 2 - สัปดาห์ที่ 14</title>
+    <title lang="en">LIVE: 1. FC Nuernberg vs VfL Bochum (Bundesliga 2 - Matchday 14)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261205210000 +0700" stop="20261206000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261206000000 +0700" stop="20261206193000 +0700">
+    <title lang="th">เริ่มเวลา 19:30 น. ซังต์ เพาลี พบ ไฮเดนไฮม์ (บุนเดสลีกา 2 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 19:30 FC St. Pauli vs 1. FC Heidenheim (Bundesliga 2 - Matchday 10)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261206193000 +0700" stop="20261206213000 +0700">
+    <title lang="th">LIVE: ซังต์ เพาลี พบ ไฮเดนไฮม์ (บุนเดสลีกา 2 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: FC St. Pauli vs 1. FC Heidenheim (Bundesliga 2 - Matchday 14)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261206213000 +0700" stop="20261207000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002751" start="20261207000000 +0700" stop="20261208000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100002901" start="20261204000000 +0700" stop="20261204235959 +0700">
     <title lang="th">เริ่ม 08:30 07/12/2026 WTGL แอตแลนตา พบ ลอสแอนเจลิส</title>
