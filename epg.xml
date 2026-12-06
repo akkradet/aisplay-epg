@@ -440,31 +440,6 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
   </channel>
-  <channel id="ch0000000000100002091">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
-  </channel>
-  <channel id="ch0000000000100002094">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002095">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 657</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 657</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002096">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 658</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 658</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002097">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 659</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 659</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
     <display-name lang="en">ETV</display-name>
@@ -22350,12 +22325,883 @@
     <title>Out Of Cycle: Escobar’s Hitman Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261207040000 +0700" stop="20261207235959 +0700">
-    <title>Documentary</title>
+  <programme channel="ch0000000000100001190" start="20261207040000 +0700" stop="20261207041100 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 1</title>
+    <desc>Latest news update.</desc>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261208000000 +0700" stop="20261208235959 +0700">
-    <title>Documentary</title>
+  <programme channel="ch0000000000100001190" start="20261207041100 +0700" stop="20261207043000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207043000 +0700" stop="20261207044300 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207044300 +0700" stop="20261207050000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207050000 +0700" stop="20261207051200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207051200 +0700" stop="20261207053000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207053000 +0700" stop="20261207054200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207054200 +0700" stop="20261207060000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207060000 +0700" stop="20261207061300 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207061300 +0700" stop="20261207063000 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 2</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207063000 +0700" stop="20261207064300 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 3</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207064300 +0700" stop="20261207070000 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207070000 +0700" stop="20261207071200 +0700">
+    <title>Wars and Disasters: Rescuing Sofia Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207071200 +0700" stop="20261207073000 +0700">
+    <title>Wars and Disasters: Rescuing Sofia Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207073000 +0700" stop="20261207074400 +0700">
+    <title>Saving Our Planet: Green Citadels. Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207074400 +0700" stop="20261207080000 +0700">
+    <title>Saving Our Planet: Green Citadels. Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207080000 +0700" stop="20261207081300 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207081300 +0700" stop="20261207083000 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 2</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207083000 +0700" stop="20261207084400 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207084400 +0700" stop="20261207090000 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207090000 +0700" stop="20261207091100 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207091100 +0700" stop="20261207093000 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207093000 +0700" stop="20261207094300 +0700">
+    <title>People's Problems: Bordered Out Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207094300 +0700" stop="20261207100000 +0700">
+    <title>People's Problems: Bordered Out Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207100000 +0700" stop="20261207101100 +0700">
+    <title>People's Problems: Bordered Out Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207101100 +0700" stop="20261207103000 +0700">
+    <title>People's Problems: Bordered Out Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207103000 +0700" stop="20261207104300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207104300 +0700" stop="20261207110000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207110000 +0700" stop="20261207111300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207111300 +0700" stop="20261207113000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207113000 +0700" stop="20261207114200 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207114200 +0700" stop="20261207120000 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 2</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207120000 +0700" stop="20261207121400 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207121400 +0700" stop="20261207123000 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207123000 +0700" stop="20261207124300 +0700">
+    <title>Meeting With Nature: Black Holes Of Yamal Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207124300 +0700" stop="20261207130000 +0700">
+    <title>Meeting With Nature: Black Holes Of Yamal Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207130000 +0700" stop="20261207131100 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207131100 +0700" stop="20261207133000 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207133000 +0700" stop="20261207134100 +0700">
+    <title>Wars and Disasters: Hero Wives Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207134100 +0700" stop="20261207140000 +0700">
+    <title>Wars and Disasters: Hero Wives Part 2</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207140000 +0700" stop="20261207141200 +0700">
+    <title>Outer Space: I Need More Space Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207141200 +0700" stop="20261207143000 +0700">
+    <title>Outer Space: I Need More Space Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207143000 +0700" stop="20261207144100 +0700">
+    <title>Outer Space: I Need More Space Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207144100 +0700" stop="20261207150000 +0700">
+    <title>Outer Space: I Need More Space Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207150000 +0700" stop="20261207151200 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207151200 +0700" stop="20261207153000 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207153000 +0700" stop="20261207154200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207154200 +0700" stop="20261207160000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 2</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207160000 +0700" stop="20261207161200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207161200 +0700" stop="20261207163000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207163000 +0700" stop="20261207164300 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207164300 +0700" stop="20261207170000 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207170000 +0700" stop="20261207171100 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207171100 +0700" stop="20261207173000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207173000 +0700" stop="20261207174300 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207174300 +0700" stop="20261207180000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 4</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207180000 +0700" stop="20261207181300 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207181300 +0700" stop="20261207183000 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207183000 +0700" stop="20261207184300 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 3</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207184300 +0700" stop="20261207190000 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207190000 +0700" stop="20261207191200 +0700">
+    <title>Wars and Disasters: Rescuing Sofia Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207191200 +0700" stop="20261207193000 +0700">
+    <title>Wars and Disasters: Rescuing Sofia Part 2</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207193000 +0700" stop="20261207194400 +0700">
+    <title>Saving Our Planet: Green Citadels. Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207194400 +0700" stop="20261207200000 +0700">
+    <title>Saving Our Planet: Green Citadels. Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207200000 +0700" stop="20261207201400 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207201400 +0700" stop="20261207203000 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207203000 +0700" stop="20261207204100 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207204100 +0700" stop="20261207210000 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 4</title>
+    <desc>Going Underground brings our viewers the news they won’t get on other networks. We examine both underground and mainstream issues from a fresh and alternative perspective. With Afshin Rattansi.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207210000 +0700" stop="20261207211300 +0700">
+    <title>People's Problems: Bordered Out Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207211300 +0700" stop="20261207213000 +0700">
+    <title>People's Problems: Bordered Out Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207213000 +0700" stop="20261207214100 +0700">
+    <title>People's Problems: Bordered Out Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207214100 +0700" stop="20261207220000 +0700">
+    <title>People's Problems: Bordered Out Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207220000 +0700" stop="20261207221300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207221300 +0700" stop="20261207223000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207223000 +0700" stop="20261207224300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207224300 +0700" stop="20261207230000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207230000 +0700" stop="20261207231200 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207231200 +0700" stop="20261207233000 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 2</title>
+    <desc>Far from just another interview show - this is conversation shaped by experience. Because foreign policy is not just theory. It must be lived. Hosted by India’s former External Affairs Minister and one of the country’s most respected legal minds, Salman Khurshid, the show offers a rare window into how the world is understood by those who have helped shape it. The seasoned statesman draws on decades of diplomacy, law, and international negotiations as host. Don't miss the conversation.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207233000 +0700" stop="20261207234400 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261207234400 +0700" stop="20261208000000 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208000000 +0700" stop="20261208001300 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208001300 +0700" stop="20261208003000 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208003000 +0700" stop="20261208004100 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208004100 +0700" stop="20261208010000 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208010000 +0700" stop="20261208011100 +0700">
+    <title>Wars and Disasters: Hero Wives Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208011100 +0700" stop="20261208013000 +0700">
+    <title>Wars and Disasters: Hero Wives Part 2</title>
+    <desc>Far from just another interview show - this is conversation shaped by experience. Because foreign policy is not just theory. It must be lived. Hosted by India’s former External Affairs Minister and one of the country’s most respected legal minds, Salman Khurshid, the show offers a rare window into how the world is understood by those who have helped shape it. The seasoned statesman draws on decades of diplomacy, law, and international negotiations as host. Don't miss the conversation.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208013000 +0700" stop="20261208014200 +0700">
+    <title>Outer Space: I Need More Space Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208014200 +0700" stop="20261208020000 +0700">
+    <title>Outer Space: I Need More Space Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208020000 +0700" stop="20261208021100 +0700">
+    <title>Outer Space: I Need More Space Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208021100 +0700" stop="20261208023000 +0700">
+    <title>Outer Space: I Need More Space Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208023000 +0700" stop="20261208024200 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208024200 +0700" stop="20261208030000 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208030000 +0700" stop="20261208031500 +0700">
+    <title>Wars and Disasters: The Warrior Was Alone Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208031500 +0700" stop="20261208033000 +0700">
+    <title>Wars and Disasters: The Warrior Was Alone Part 2</title>
+    <desc>Far from just another interview show - this is conversation shaped by experience. Because foreign policy is not just theory. It must be lived. Hosted by India’s former External Affairs Minister and one of the country’s most respected legal minds, Salman Khurshid, the show offers a rare window into how the world is understood by those who have helped shape it. The seasoned statesman draws on decades of diplomacy, law, and international negotiations as host. Don't miss the conversation.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208033000 +0700" stop="20261208034300 +0700">
+    <title>Wars and Disasters: The Warrior Was Alone Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208034300 +0700" stop="20261208040000 +0700">
+    <title>Wars and Disasters: The Warrior Was Alone Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208040000 +0700" stop="20261208041300 +0700">
+    <title>People's Problems: Bordered Out Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208041300 +0700" stop="20261208043000 +0700">
+    <title>People's Problems: Bordered Out Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208043000 +0700" stop="20261208044100 +0700">
+    <title>People's Problems: Bordered Out Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208044100 +0700" stop="20261208050000 +0700">
+    <title>People's Problems: Bordered Out Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208050000 +0700" stop="20261208051300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208051300 +0700" stop="20261208053000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 2</title>
+    <desc>Far from just another interview show - this is conversation shaped by experience. Because foreign policy is not just theory. It must be lived. Hosted by India’s former External Affairs Minister and one of the country’s most respected legal minds, Salman Khurshid, the show offers a rare window into how the world is understood by those who have helped shape it. The seasoned statesman draws on decades of diplomacy, law, and international negotiations as host. Don't miss the conversation.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208053000 +0700" stop="20261208054300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208054300 +0700" stop="20261208060000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208060000 +0700" stop="20261208061200 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 1</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208061200 +0700" stop="20261208063000 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208063000 +0700" stop="20261208064400 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208064400 +0700" stop="20261208070000 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208070000 +0700" stop="20261208071300 +0700">
+    <title>Meeting With Nature: Black Holes Of Yamal Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208071300 +0700" stop="20261208073000 +0700">
+    <title>Meeting With Nature: Black Holes Of Yamal Part 2</title>
+    <desc>Far from just another interview show - this is conversation shaped by experience. Because foreign policy is not just theory. It must be lived. Hosted by India’s former External Affairs Minister and one of the country’s most respected legal minds, Salman Khurshid, the show offers a rare window into how the world is understood by those who have helped shape it. The seasoned statesman draws on decades of diplomacy, law, and international negotiations as host. Don't miss the conversation.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208073000 +0700" stop="20261208074100 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 1</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208074100 +0700" stop="20261208080000 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208080000 +0700" stop="20261208081300 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208081300 +0700" stop="20261208083000 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208083000 +0700" stop="20261208084100 +0700">
+    <title>Wars and Disasters: Hero Wives Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208084100 +0700" stop="20261208090000 +0700">
+    <title>Wars and Disasters: Hero Wives Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208090000 +0700" stop="20261208091200 +0700">
+    <title>Outer Space: I Need More Space Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208091200 +0700" stop="20261208093000 +0700">
+    <title>Outer Space: I Need More Space Part 2</title>
+    <desc>Far from just another interview show - this is conversation shaped by experience. Because foreign policy is not just theory. It must be lived. Hosted by India’s former External Affairs Minister and one of the country’s most respected legal minds, Salman Khurshid, the show offers a rare window into how the world is understood by those who have helped shape it. The seasoned statesman draws on decades of diplomacy, law, and international negotiations as host. Don't miss the conversation.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208093000 +0700" stop="20261208094100 +0700">
+    <title>Outer Space: I Need More Space Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208094100 +0700" stop="20261208100000 +0700">
+    <title>Outer Space: I Need More Space Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208100000 +0700" stop="20261208101200 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208101200 +0700" stop="20261208103000 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208103000 +0700" stop="20261208104200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208104200 +0700" stop="20261208110000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208110000 +0700" stop="20261208111200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208111200 +0700" stop="20261208113000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208113000 +0700" stop="20261208114100 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208114100 +0700" stop="20261208120000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208120000 +0700" stop="20261208121300 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208121300 +0700" stop="20261208123000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208123000 +0700" stop="20261208124300 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208124300 +0700" stop="20261208130000 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208130000 +0700" stop="20261208131300 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208131300 +0700" stop="20261208133000 +0700">
+    <title>My Life, My Way: Mum, I'm Sa Sailor! Part 4</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208133000 +0700" stop="20261208134200 +0700">
+    <title>Wars and Disasters: Rescuing Sofia Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208134200 +0700" stop="20261208140000 +0700">
+    <title>Wars and Disasters: Rescuing Sofia Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208140000 +0700" stop="20261208141400 +0700">
+    <title>Saving Our Planet: Green Citadels. Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208141400 +0700" stop="20261208143000 +0700">
+    <title>Saving Our Planet: Green Citadels. Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208143000 +0700" stop="20261208144300 +0700">
+    <title>People's Problems: Bordered Out Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208144300 +0700" stop="20261208150000 +0700">
+    <title>People's Problems: Bordered Out Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208150000 +0700" stop="20261208151100 +0700">
+    <title>People's Problems: Bordered Out Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208151100 +0700" stop="20261208153000 +0700">
+    <title>People's Problems: Bordered Out Part 4</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208153000 +0700" stop="20261208154400 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208154400 +0700" stop="20261208160000 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208160000 +0700" stop="20261208161100 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208161100 +0700" stop="20261208163000 +0700">
+    <title>Wars and Disasters: War Correspondents-3 Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208163000 +0700" stop="20261208164300 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208164300 +0700" stop="20261208170000 +0700">
+    <title>People's Problems: Ceuta: The Price Of Hope Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208170000 +0700" stop="20261208171300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208171300 +0700" stop="20261208173000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208173000 +0700" stop="20261208174300 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208174300 +0700" stop="20261208180000 +0700">
+    <title>Wars and Disasters: Frontline Diary Of An American Officer Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208180000 +0700" stop="20261208181200 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208181200 +0700" stop="20261208183000 +0700">
+    <title>Historical Files: The Unknown Cold War. Abduction Of Europe...And The World Part 2</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208183000 +0700" stop="20261208184400 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208184400 +0700" stop="20261208190000 +0700">
+    <title>Wars and Disasters: I'm Hero, Mum! Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208190000 +0700" stop="20261208191100 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 1</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208191100 +0700" stop="20261208193000 +0700">
+    <title>Picture Of Health: Giving Life A Chance Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208193000 +0700" stop="20261208194100 +0700">
+    <title>Wars and Disasters: Hero Wives Part 1</title>
+    <desc>This TV debate club presents hot-topic discussions on politics, business, newsmakers, global trends, present-day conflicts, dangers and challenges of the modern world.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208194100 +0700" stop="20261208200000 +0700">
+    <title>Wars and Disasters: Hero Wives Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208200000 +0700" stop="20261208201200 +0700">
+    <title>Outer Space: I Need More Space Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208201200 +0700" stop="20261208203000 +0700">
+    <title>Outer Space: I Need More Space Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208203000 +0700" stop="20261208204100 +0700">
+    <title>Outer Space: I Need More Space Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208204100 +0700" stop="20261208210000 +0700">
+    <title>Outer Space: I Need More Space Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208210000 +0700" stop="20261208211200 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208211200 +0700" stop="20261208213000 +0700">
+    <title>Art Lounge: Rwanda Pirouette Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208213000 +0700" stop="20261208214200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208214200 +0700" stop="20261208220000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208220000 +0700" stop="20261208221200 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208221200 +0700" stop="20261208223000 +0700">
+    <title>Wars and Disasters: Sisters Of Mercy Part 4</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208223000 +0700" stop="20261208224100 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208224100 +0700" stop="20261208230000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 2</title>
+    <desc>Featuring different aspects of life (ranging from news-related events and politics to heritage, culture, traditions, cuisine, wildlife and travel).</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208230000 +0700" stop="20261208231300 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 3</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208231300 +0700" stop="20261208233000 +0700">
+    <title>Historical Files: Africa. We Need Freedom Part 4</title>
+    <desc>Two civilizational powers. The world’s largest democracy, India, and the world’s largest nation, Russia - moving like chess pieces across an ever-changing global board.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208233000 +0700" stop="20261208234500 +0700">
+    <title>Wars and Disasters: The Warrior Was Alone Part 1</title>
+    <desc>Latest news update.</desc>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261208234500 +0700" stop="20261209000000 +0700">
+    <title>Wars and Disasters: The Warrior Was Alone Part 2</title>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001191" start="20261204233600 +0700" stop="20261205002400 +0700">
@@ -43161,216 +44007,6 @@
     <title lang="th">รีรัน: สโมสรฟุตบอลราชนาวี พบ สโมสรฟุตบอลกองเรือรบ</title>
     <title lang="en">RERUN: Navy FC vs Fleet United</title>
     <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261205000000 +0700" stop="20261205183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 ศรีสะเกษ พบ ลำพูน วอริเออร์ (T1 - สัปดาห์ที่ 11)</title>
-    <title lang="en">Kick Off 18:30 Sisaket vs Lamphun Warriors (T1 - Matchday 11)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261205183000 +0700" stop="20261205203000 +0700">
-    <title lang="th">LIVE: ศรีสะเกษ พบ ลำพูน วอริเออร์ (T1 - สัปดาห์ที่ 11)</title>
-    <title lang="en">LIVE: Sisaket vs Lamphun Warriors (T1 - Matchday 11)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261205203000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261206000000 +0700" stop="20261206183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 ราชบุรี พบ อุทัยธานี (T1 - สัปดาห์ที่ 11)</title>
-    <title lang="en">Kick Off 18:30 Ratchaburi vs Uthai Thani (T1 - Matchday 11)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261206183000 +0700" stop="20261206203000 +0700">
-    <title lang="th">LIVE: ราชบุรี พบ อุทัยธานี (T1 - สัปดาห์ที่ 11)</title>
-    <title lang="en">LIVE: Ratchaburi vs Uthai Thani (T1 - Matchday 11)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261206203000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261208000000 +0700" stop="20261208180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 ขอนแก่น เอฟซี พบ สุโขทัย (Muangthai Cup - สัปดาห์ที่ )</title>
-    <title lang="en">Kick Off 18:00 Khonkaen FC vs Sukhothai (Muangthai Cup - Matchday )</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261208180000 +0700" stop="20261208200000 +0700">
-    <title lang="th">LIVE: ขอนแก่น เอฟซี พบ สุโขทัย (Muangthai Cup - สัปดาห์ที่ )</title>
-    <title lang="en">LIVE: Khonkaen FC vs Sukhothai (Muangthai Cup - Matchday )</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261208200000 +0700" stop="20261208235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261205000000 +0700" stop="20261205180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 จันทบุรี พบ เมืองเลย (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:00 Chanthaburi vs Muang Loei (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261205180000 +0700" stop="20261205200000 +0700">
-    <title lang="th">LIVE: จันทบุรี พบ เมืองเลย (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Chanthaburi vs Muang Loei (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261205200000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261206000000 +0700" stop="20261206180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 พีที สตูล พบ พัทยา (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:00 PT Satun vs Pattaya (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261206180000 +0700" stop="20261206200000 +0700">
-    <title lang="th">LIVE: พีที สตูล พบ พัทยา (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: PT Satun vs Pattaya (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261206200000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261208000000 +0700" stop="20261208235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261205000000 +0700" stop="20261205183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 มหาสารคาม ซีซี พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:30 Mahasarakham CC vs Police Tero (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261205183000 +0700" stop="20261205203000 +0700">
-    <title lang="th">LIVE: มหาสารคาม ซีซี พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Mahasarakham CC vs Police Tero (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261205203000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261206000000 +0700" stop="20261206180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 เมืองทอง พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:00 Muangthong vs Khonkaen United (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261206180000 +0700" stop="20261206200000 +0700">
-    <title lang="th">LIVE: เมืองทอง พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Muangthong vs Khonkaen United (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261206200000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261208000000 +0700" stop="20261208235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261205000000 +0700" stop="20261205190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 อุตรดิตถ์ พบ แพร่ (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 19:00 Uttaradit vs Phrae (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261205190000 +0700" stop="20261205210000 +0700">
-    <title lang="th">LIVE: อุตรดิตถ์ พบ แพร่ (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Uttaradit vs Phrae (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261205210000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261206000000 +0700" stop="20261206183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 หนองบัว พิชญ พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 18:30 Nongbua Pitchaya vs Nakhon Ratchasima Mazda (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261206183000 +0700" stop="20261206203000 +0700">
-    <title lang="th">LIVE: หนองบัว พิชญ พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Nongbua Pitchaya vs Nakhon Ratchasima Mazda (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261206203000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261208000000 +0700" stop="20261208235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261205000000 +0700" stop="20261205193000 +0700">
-    <title lang="th">เริ่มเวลา 19:30 เกษตรศาสตร์ พบ พลังกาญจน์ (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 19:30 Kasetsart vs Kanchanaburi Power (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261205193000 +0700" stop="20261205213000 +0700">
-    <title lang="th">LIVE: เกษตรศาสตร์ พบ พลังกาญจน์ (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Kasetsart vs Kanchanaburi Power (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261205213000 +0700" stop="20261205235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261206000000 +0700" stop="20261206190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 เชียงใหม่ ยูไนเต็ด พบ ชัยนาท ฮอร์นบิล (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">Kick Off 19:00 Chiangmai United vs Chainat Hornbill (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261206190000 +0700" stop="20261206210000 +0700">
-    <title lang="th">LIVE: เชียงใหม่ ยูไนเต็ด พบ ชัยนาท ฮอร์นบิล (T2 - สัปดาห์ที่ 14)</title>
-    <title lang="en">LIVE: Chiangmai United vs Chainat Hornbill (T2 - Matchday 14)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261206210000 +0700" stop="20261206235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261207000000 +0700" stop="20261207235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261208000000 +0700" stop="20261208235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
   </programme>
   <programme channel="ch0000000000100002171" start="20261204233000 +0700" stop="20261205000000 +0700">
     <title>PL: United v Coventry City 00/01</title>
