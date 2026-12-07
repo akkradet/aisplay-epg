@@ -350,24 +350,9 @@
     <display-name lang="en">PLAY SPORTS NFL 556</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
   </channel>
-  <channel id="ch0000000000100002251">
-    <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 557</display-name>
-    <display-name lang="en">PLAY SPORTS NFL 557</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
-  </channel>
-  <channel id="ch0000000000100002252">
-    <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 558</display-name>
-    <display-name lang="en">PLAY SPORTS NFL 558</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
-  </channel>
   <channel id="ch0000000000100002511">
     <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 561</display-name>
     <display-name lang="en">PLAY SPORTS PGA Tour 561</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
-  </channel>
-  <channel id="ch0000000000100002523">
-    <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 564</display-name>
-    <display-name lang="en">PLAY SPORTS PGA Tour 564</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
   </channel>
   <channel id="ch0000000000100002525">
@@ -44438,76 +44423,6 @@
     <title lang="en">RERUN: Dallas Cowboys at Seattle Seahawks</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002251" start="20261205000000 +0700" stop="20261206000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261206000000 +0700" stop="20261207000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261207000000 +0700" stop="20261207010000 +0700">
-    <title lang="th">เริ่มเวลา 01:00 น.ซานฟรานซิสโก โฟร์ตี้ไนเนอร์ส พบ นิวยอร์ก ไจแอนท์ส</title>
-    <title lang="en">Start 1AM: San Francisco 49ers vs New York Giants</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261207010000 +0700" stop="20261207040000 +0700">
-    <title lang="th">LIVE: ซานฟรานซิสโก โฟร์ตี้ไนเนอร์ส พบ นิวยอร์ก ไจแอนท์ส</title>
-    <title lang="en">LIVE: San Francisco 49ers vs New York Giants</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261207040000 +0700" stop="20261208000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261208000000 +0700" stop="20261209000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261209000000 +0700" stop="20261210000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261205000000 +0700" stop="20261206000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261206000000 +0700" stop="20261207000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261207000000 +0700" stop="20261207042500 +0700">
-    <title lang="th">เริ่มเวลา 04:25 น. บัฟฟาโล บิลส์ พบ นิวอิงแลนด์ แพทริออตส์</title>
-    <title lang="en">Start 4.25AM: Buffalo Bills vs New England Patriots</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261207042500 +0700" stop="20261207072500 +0700">
-    <title lang="th">LIVE: บัฟฟาโล บิลส์ พบ นิวอิงแลนด์ แพทริออตส์</title>
-    <title lang="en">LIVE: Buffalo Bills vs New England Patriots</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261207072500 +0700" stop="20261208000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261208000000 +0700" stop="20261209000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261209000000 +0700" stop="20261210000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
   <programme channel="ch0000000000100002261" start="20261205230000 +0700" stop="20261206010000 +0700">
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (16 พฤศจิกายน 2026)</title>
     <title lang="en">RERUN: Rajadamnern Knockout (16 NOV 2026)</title>
@@ -45416,46 +45331,6 @@
     <title lang="th">จอห์น เดียร์ คลาสสิก ไฮไลต์ รอบสุดท้าย</title>
     <title lang="en">John Deere Classic Highlights Final</title>
     <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261205040000 +0700" stop="20261206000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261206000000 +0700" stop="20261206193000 +0700">
-    <title lang="th">เริ่มเวลา 19.30 น. สเก็ตเชอร์ส เวิลด์ แชมเปียนส์ คัพ วันที่ 3 รอบสุดท้าย - ช่วงที่ 1</title>
-    <title lang="en">UPCOMING at 7.30PM: Skechers World Champions Cup Supporting Shriners Children Day 3 Round Final - Session 1</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261206193000 +0700" stop="20261206230000 +0700">
-    <title lang="th">LIVE: สเก็ตเชอร์ส เวิลด์ แชมเปียนส์ คัพ วันที่ 3 รอบสุดท้าย - ช่วงที่ 1</title>
-    <title lang="en">LIVE: Skechers World Champions Cup Supporting Shriners Children Day 3 Round Final - Session 1</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261206230000 +0700" stop="20261207000000 +0700">
-    <title lang="th">เริ่มเวลา 12.00 น. สเก็ตเชอร์ส เวิลด์ แชมเปียนส์ คัพ วันที่ 4 รอบสุดท้าย - ช่วงที่ 2</title>
-    <title lang="en">UPCOMING at 12AM: Skechers World Champions Cup Supporting Shriners Children Day 3 Round Final - Session 2</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261207000000 +0700" stop="20261207040000 +0700">
-    <title lang="th">LIVE: สเก็ตเชอร์ส เวิลด์ แชมเปียนส์ คัพ วันที่ 4 รอบสุดท้าย - ช่วงที่ 2</title>
-    <title lang="en">LIVE: Skechers World Champions Cup Supporting Shriners Children Day 3 Round Final - Session 2</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261207040000 +0700" stop="20261208000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261208000000 +0700" stop="20261209000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261209000000 +0700" stop="20261210000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100002525" start="20261205214000 +0700" stop="20261206003000 +0700">
     <title lang="th">รีรัน: ซีเอ็มอี กรุ๊ป ทัวร์ แชมเปียนชิพ รอบสุดท้าย</title>
