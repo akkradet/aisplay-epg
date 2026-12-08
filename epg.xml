@@ -405,6 +405,16 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
   </channel>
+  <channel id="ch0000000000100002091">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092449018922.png"/>
+  </channel>
+  <channel id="ch0000000000100002092">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 654</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 654</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
+  </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
     <display-name lang="en">ETV</display-name>
@@ -26488,8 +26498,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261209044500 +0700" stop="20261209050000 +0700">
-    <title>Connecting Africa: December 2026 173B</title>
-    <desc>We profile the people, projects and companies revolutionizing African business and bringing the continent together.</desc>
+    <title>Connecting Africa: Securing Africa's Energy and Food Security</title>
+    <desc>Can Africa produce and refine more of its own oil and make more of the fertilizer its farmers need?</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261209050000 +0700" stop="20261209053000 +0700">
@@ -26607,8 +26617,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261209224500 +0700" stop="20261209230000 +0700">
-    <title>Marketplace Middle East: Episode 59</title>
-    <desc>The latest business headlines, events and developments in and around the Middle East.</desc>
+    <title>Marketplace Middle East: Jordan's Investment Landscape; Ziina's Success</title>
+    <desc>Much of Jordan's EU partnership relies on private European firms, and 69.7% of their investment capital sits in the engineering, electrical, and IT.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261209230000 +0700" stop="20261210000000 +0700">
@@ -30206,8 +30216,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261207153000 +0700" stop="20261207160000 +0700">
-    <title>Talk to Al Jazeera</title>
-    <desc>One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title>Talk to Al Jazeera: Abbas Araghchi</title>
+    <desc>Iran's Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261207160000 +0700" stop="20261207163000 +0700">
     <title>News Live</title>
@@ -30235,8 +30245,8 @@
     <desc>The shortage in the world drinking water supplies have led to suffering for millions and business opportunities for corporations.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261207200000 +0700" stop="20261207210000 +0700">
-    <title>NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261207210000 +0700" stop="20261207213000 +0700">
     <title>News Live</title>
@@ -30248,8 +30258,8 @@
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261207220000 +0700" stop="20261207230000 +0700">
-    <title>NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261207230000 +0700" stop="20261207233000 +0700">
     <title>News Live</title>
@@ -30257,11 +30267,11 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261207233000 +0700" stop="20261208000000 +0700">
     <title>UpFront</title>
-    <desc>Frank, blunt and inquisitive, UpFront cuts through the headlines to get to the heart of the matter with influential guests and newsmakers.</desc>
+    <desc>Marc Lamont Hill discusses the impact of the Iran war on Iranian society and the wider region with Iranian-American scholar Hamid Dabashi.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208000000 +0700" stop="20261208003000 +0700">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208003000 +0700" stop="20261208010000 +0700">
     <title>Inside Story</title>
@@ -30331,8 +30341,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208113000 +0700" stop="20261208120000 +0700">
-    <title>Talk to Al Jazeera</title>
-    <desc>One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title>Talk to Al Jazeera: Abbas Araghchi</title>
+    <desc>Iran's Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208120000 +0700" stop="20261208123000 +0700">
     <title>News Live</title>
@@ -30349,7 +30359,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261208133000 +0700" stop="20261208140000 +0700">
     <title>UpFront</title>
-    <desc>Frank, blunt and inquisitive, UpFront cuts through the headlines to get to the heart of the matter with influential guests and newsmakers.</desc>
+    <desc>Marc Lamont Hill discusses the impact of the Iran war on Iranian society and the wider region with Iranian-American scholar Hamid Dabashi.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208140000 +0700" stop="20261208150000 +0700">
     <title>Newshour</title>
@@ -30391,8 +30401,8 @@
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208200000 +0700" stop="20261208210000 +0700">
-    <title>NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208210000 +0700" stop="20261208213000 +0700">
     <title>News Live</title>
@@ -30404,8 +30414,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208220000 +0700" stop="20261208230000 +0700">
-    <title>NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261208230000 +0700" stop="20261208233000 +0700">
     <title>News Live</title>
@@ -30416,8 +30426,8 @@
     <desc>What's the impact of the International Court of Justice's ruling that finds Myanmar guilty of committing genocide against the Rohingya?</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209000000 +0700" stop="20261209003000 +0700">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209003000 +0700" stop="20261209010000 +0700">
     <title>Inside Story</title>
@@ -30438,7 +30448,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261209030000 +0700" stop="20261209040000 +0700">
     <title>Al Jazeera World: The 1980s in The Arab World P1</title>
-    <desc>A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc>A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209040000 +0700" stop="20261209050000 +0700">
     <title>Newshour</title>
@@ -30542,7 +30552,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261209190000 +0700" stop="20261209200000 +0700">
     <title>Al Jazeera World: The 1980s in The Arab World P1</title>
-    <desc>A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc>A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209200000 +0700" stop="20261209210000 +0700">
     <title>NEWSHOUR: The World Now</title>
@@ -30553,8 +30563,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209213000 +0700" stop="20261209220000 +0700">
-    <title>Talk to Al Jazeera</title>
-    <desc>One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title>Talk to Al Jazeera: Abbas Araghchi</title>
+    <desc>Iran's Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209220000 +0700" stop="20261209230000 +0700">
     <title>NEWSHOUR: The Wider Story</title>
@@ -30623,7 +30633,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261210080000 +0700" stop="20261210090000 +0700">
     <title>Al Jazeera World: The 1980s in The Arab World P1</title>
-    <desc>A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc>A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261210090000 +0700" stop="20261210100000 +0700">
     <title>Newshour</title>
@@ -32394,8 +32404,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001355" start="20261207000000 +0700" stop="20261207010000 +0700">
-    <title>HOT TOPICS</title>
-    <desc>Don't miss the latest highlights and interviews from Taiwan and around the world.</desc>
+    <title>Jensen Huang's Return: Trump's Strong Endorsement</title>
+    <desc>After stepping down amid controversy, Jensen Huang returned as Nvidia CEO following President Donald Trump’s strong backing and intervention with the company’s board. Amid Washington’s political storm and the U.S.-China race for AI supremacy, how will the AI leader reclaim his place and lead Nvidia into its next chapter?</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001355" start="20261207010000 +0700" stop="20261207020000 +0700">
@@ -32839,7 +32849,7 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001355" start="20261210170000 +0700" stop="20261210180000 +0700">
-    <title>-2045</title>
+    <title>-11/9/2025-</title>
     <desc>A round-up of the day's local, international and entertainment news and sports reports.</desc>
     <category>News</category>
   </programme>
@@ -32969,17 +32979,1352 @@
   <programme channel="ch0000000000100001357" start="20261207054600 +0700" stop="20261207060000 +0700">
     <title>Arts24</title>
   </programme>
-  <programme channel="ch0000000000100001357" start="20261207060000 +0700" stop="20261207235959 +0700">
-    <title>France24</title>
+  <programme channel="ch0000000000100001357" start="20261207060000 +0700" stop="20261207061500 +0700">
+    <title>LIVE: News</title>
   </programme>
-  <programme channel="ch0000000000100001357" start="20261208000000 +0700" stop="20261208235959 +0700">
-    <title>France24</title>
+  <programme channel="ch0000000000100001357" start="20261207061500 +0700" stop="20261207062100 +0700">
+    <title>Entre Nous</title>
   </programme>
-  <programme channel="ch0000000000100001357" start="20261209000000 +0700" stop="20261209235959 +0700">
-    <title>France24</title>
+  <programme channel="ch0000000000100001357" start="20261207062100 +0700" stop="20261207063000 +0700">
+    <title>Tech24</title>
   </programme>
-  <programme channel="ch0000000000100001357" start="20261210000000 +0700" stop="20261210235959 +0700">
-    <title>France24</title>
+  <programme channel="ch0000000000100001357" start="20261207063000 +0700" stop="20261207064500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207064500 +0700" stop="20261207070000 +0700">
+    <title>People And Profit</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207070000 +0700" stop="20261207071500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207071500 +0700" stop="20261207073000 +0700">
+    <title>Reporters</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207073000 +0700" stop="20261207074500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207074500 +0700" stop="20261207080000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207080000 +0700" stop="20261207081500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207081500 +0700" stop="20261207083000 +0700">
+    <title>The 51 Percent</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207083000 +0700" stop="20261207084500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207084500 +0700" stop="20261207090000 +0700">
+    <title>France In Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207090000 +0700" stop="20261207091500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207091500 +0700" stop="20261207093000 +0700">
+    <title>Talking Europe</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207093000 +0700" stop="20261207094500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207094500 +0700" stop="20261207100000 +0700">
+    <title>Talking Europe</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207100000 +0700" stop="20261207101000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207101000 +0700" stop="20261207103000 +0700">
+    <title>Revisited</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207103000 +0700" stop="20261207104000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207104000 +0700" stop="20261207110000 +0700">
+    <title>Paris Des Arts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207110000 +0700" stop="20261207111500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207111500 +0700" stop="20261207113000 +0700">
+    <title>Across Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207113000 +0700" stop="20261207114500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207114500 +0700" stop="20261207120000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207120000 +0700" stop="20261207122000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207122000 +0700" stop="20261207123000 +0700">
+    <title>LIVE: Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207123000 +0700" stop="20261207125000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207125000 +0700" stop="20261207125100 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207125100 +0700" stop="20261207130000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207130000 +0700" stop="20261207132000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207132000 +0700" stop="20261207133000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207133000 +0700" stop="20261207134500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207134500 +0700" stop="20261207135100 +0700">
+    <title>LIVE: Global Grid</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207135100 +0700" stop="20261207140000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207140000 +0700" stop="20261207142000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207142000 +0700" stop="20261207143000 +0700">
+    <title>Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207143000 +0700" stop="20261207144500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207144500 +0700" stop="20261207145000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207145000 +0700" stop="20261207145700 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207145700 +0700" stop="20261207150000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207150000 +0700" stop="20261207151500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207151500 +0700" stop="20261207152100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207152100 +0700" stop="20261207153000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207153000 +0700" stop="20261207154000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207154000 +0700" stop="20261207154500 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207154500 +0700" stop="20261207155000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207155000 +0700" stop="20261207160000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207160000 +0700" stop="20261207161500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207161500 +0700" stop="20261207163000 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207163000 +0700" stop="20261207164500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207164500 +0700" stop="20261207165000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207165000 +0700" stop="20261207170000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207170000 +0700" stop="20261207171500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207171500 +0700" stop="20261207171600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207171600 +0700" stop="20261207173000 +0700">
+    <title>Talking Europe</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207173000 +0700" stop="20261207174500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207174500 +0700" stop="20261207174600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207174600 +0700" stop="20261207175800 +0700">
+    <title>Access Asia</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207175800 +0700" stop="20261207180000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207180000 +0700" stop="20261207181500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207181500 +0700" stop="20261207181600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207181600 +0700" stop="20261207183000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207183000 +0700" stop="20261207184500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207184500 +0700" stop="20261207184600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207184600 +0700" stop="20261207185100 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207185100 +0700" stop="20261207190000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207190000 +0700" stop="20261207192200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207192200 +0700" stop="20261207193000 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207193000 +0700" stop="20261207194000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207194000 +0700" stop="20261207194500 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207194500 +0700" stop="20261207195100 +0700">
+    <title>LIVE: Down To Earth</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207195100 +0700" stop="20261207200000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207200000 +0700" stop="20261207201500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207201500 +0700" stop="20261207203000 +0700">
+    <title>LIVE: Culture</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207203000 +0700" stop="20261207204500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207204500 +0700" stop="20261207205700 +0700">
+    <title>Scoop</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207205700 +0700" stop="20261207210000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207210000 +0700" stop="20261207214200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207214200 +0700" stop="20261207215400 +0700">
+    <title>France In Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207215400 +0700" stop="20261207220000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207220000 +0700" stop="20261207223000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207223000 +0700" stop="20261207224000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207224000 +0700" stop="20261207230000 +0700">
+    <title>Revisited</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207230000 +0700" stop="20261207231500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207231500 +0700" stop="20261207231600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207231600 +0700" stop="20261207233000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207233000 +0700" stop="20261207234500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207234500 +0700" stop="20261207234600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207234600 +0700" stop="20261207235200 +0700">
+    <title>French Connections</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207235200 +0700" stop="20261207235800 +0700">
+    <title>Fashion</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261207235800 +0700" stop="20261208000000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208000000 +0700" stop="20261208001500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208001500 +0700" stop="20261208003000 +0700">
+    <title>LIVE: Spotlight</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208003000 +0700" stop="20261208004500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208004500 +0700" stop="20261208005100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208005100 +0700" stop="20261208010000 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208010000 +0700" stop="20261208011000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208011000 +0700" stop="20261208015300 +0700">
+    <title>LIVE: The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208015300 +0700" stop="20261208020000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208020000 +0700" stop="20261208022000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208022000 +0700" stop="20261208023000 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208023000 +0700" stop="20261208024500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208024500 +0700" stop="20261208025100 +0700">
+    <title>LIVE: Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208025100 +0700" stop="20261208030000 +0700">
+    <title>LIVE: Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208030000 +0700" stop="20261208032000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208032000 +0700" stop="20261208033000 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208033000 +0700" stop="20261208034000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208034000 +0700" stop="20261208040000 +0700">
+    <title>LIVE: Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208040000 +0700" stop="20261208041500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208041500 +0700" stop="20261208042100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208042100 +0700" stop="20261208043000 +0700">
+    <title>LIVE: Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208043000 +0700" stop="20261208043200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208043200 +0700" stop="20261208044400 +0700">
+    <title>LIVE: A Propos</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208044400 +0700" stop="20261208050000 +0700">
+    <title>LIVE: Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208050000 +0700" stop="20261208051500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208051500 +0700" stop="20261208053000 +0700">
+    <title>Business + Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208053000 +0700" stop="20261208054500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208054500 +0700" stop="20261208055100 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208055100 +0700" stop="20261208060000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208060000 +0700" stop="20261208061000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208061000 +0700" stop="20261208065300 +0700">
+    <title>The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208065300 +0700" stop="20261208070000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208070000 +0700" stop="20261208071500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208071500 +0700" stop="20261208072000 +0700">
+    <title>Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208072000 +0700" stop="20261208073000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208073000 +0700" stop="20261208074500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208074500 +0700" stop="20261208080000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208080000 +0700" stop="20261208081500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208081500 +0700" stop="20261208083000 +0700">
+    <title>A Propos</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208083000 +0700" stop="20261208084500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208084500 +0700" stop="20261208090000 +0700">
+    <title>Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208090000 +0700" stop="20261208091000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208091000 +0700" stop="20261208095300 +0700">
+    <title>The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208095300 +0700" stop="20261208100000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208100000 +0700" stop="20261208101500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208101500 +0700" stop="20261208103000 +0700">
+    <title>Access Asia</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208103000 +0700" stop="20261208104500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208104500 +0700" stop="20261208110000 +0700">
+    <title>The 51 Percent</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208110000 +0700" stop="20261208111500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208111500 +0700" stop="20261208113000 +0700">
+    <title>Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208113000 +0700" stop="20261208114500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208114500 +0700" stop="20261208120000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208120000 +0700" stop="20261208122000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208122000 +0700" stop="20261208123000 +0700">
+    <title>LIVE: Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208123000 +0700" stop="20261208125000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208125000 +0700" stop="20261208125100 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208125100 +0700" stop="20261208130000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208130000 +0700" stop="20261208132000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208132000 +0700" stop="20261208133000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208133000 +0700" stop="20261208134500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208134500 +0700" stop="20261208135100 +0700">
+    <title>LIVE: Global Grid</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208135100 +0700" stop="20261208140000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208140000 +0700" stop="20261208142000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208142000 +0700" stop="20261208143000 +0700">
+    <title>Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208143000 +0700" stop="20261208144500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208144500 +0700" stop="20261208145000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208145000 +0700" stop="20261208145700 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208145700 +0700" stop="20261208150000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208150000 +0700" stop="20261208151500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208151500 +0700" stop="20261208152100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208152100 +0700" stop="20261208153000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208153000 +0700" stop="20261208154000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208154000 +0700" stop="20261208154500 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208154500 +0700" stop="20261208155000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208155000 +0700" stop="20261208160000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208160000 +0700" stop="20261208161500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208161500 +0700" stop="20261208163000 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208163000 +0700" stop="20261208164500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208164500 +0700" stop="20261208165000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208165000 +0700" stop="20261208170000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208170000 +0700" stop="20261208171500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208171500 +0700" stop="20261208171600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208171600 +0700" stop="20261208173000 +0700">
+    <title>Talking Europe</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208173000 +0700" stop="20261208174500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208174500 +0700" stop="20261208174600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208174600 +0700" stop="20261208175200 +0700">
+    <title>The Observers</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208175200 +0700" stop="20261208175700 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208175700 +0700" stop="20261208180000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208180000 +0700" stop="20261208181500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208181500 +0700" stop="20261208181600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208181600 +0700" stop="20261208183000 +0700">
+    <title>LIVE: Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208183000 +0700" stop="20261208184500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208184500 +0700" stop="20261208184600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208184600 +0700" stop="20261208185100 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208185100 +0700" stop="20261208190000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208190000 +0700" stop="20261208192200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208192200 +0700" stop="20261208193000 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208193000 +0700" stop="20261208194000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208194000 +0700" stop="20261208194500 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208194500 +0700" stop="20261208195100 +0700">
+    <title>LIVE: Entre Nous</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208195100 +0700" stop="20261208200000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208200000 +0700" stop="20261208201500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208201500 +0700" stop="20261208203000 +0700">
+    <title>LIVE: Culture</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208203000 +0700" stop="20261208204500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208204500 +0700" stop="20261208205700 +0700">
+    <title>France In Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208205700 +0700" stop="20261208210000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208210000 +0700" stop="20261208214200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208214200 +0700" stop="20261208215400 +0700">
+    <title>Talking Europe</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208215400 +0700" stop="20261208220000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208220000 +0700" stop="20261208223000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208223000 +0700" stop="20261208224500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208224500 +0700" stop="20261208230000 +0700">
+    <title>Reporters</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208230000 +0700" stop="20261208231500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208231500 +0700" stop="20261208231600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208231600 +0700" stop="20261208233000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208233000 +0700" stop="20261208234500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208234500 +0700" stop="20261208234600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208234600 +0700" stop="20261208235800 +0700">
+    <title>The 51 Percent</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261208235800 +0700" stop="20261209000000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209000000 +0700" stop="20261209001500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209001500 +0700" stop="20261209003000 +0700">
+    <title>LIVE: Spotlight</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209003000 +0700" stop="20261209004500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209004500 +0700" stop="20261209005100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209005100 +0700" stop="20261209010000 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209010000 +0700" stop="20261209011000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209011000 +0700" stop="20261209015300 +0700">
+    <title>LIVE: The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209015300 +0700" stop="20261209020000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209020000 +0700" stop="20261209022000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209022000 +0700" stop="20261209023000 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209023000 +0700" stop="20261209024500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209024500 +0700" stop="20261209025100 +0700">
+    <title>LIVE: Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209025100 +0700" stop="20261209030000 +0700">
+    <title>LIVE: Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209030000 +0700" stop="20261209032000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209032000 +0700" stop="20261209033000 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209033000 +0700" stop="20261209034000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209034000 +0700" stop="20261209040000 +0700">
+    <title>LIVE: Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209040000 +0700" stop="20261209041500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209041500 +0700" stop="20261209042100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209042100 +0700" stop="20261209043000 +0700">
+    <title>LIVE: Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209043000 +0700" stop="20261209043200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209043200 +0700" stop="20261209044400 +0700">
+    <title>LIVE: A Propos</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209044400 +0700" stop="20261209050000 +0700">
+    <title>LIVE: Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209050000 +0700" stop="20261209051500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209051500 +0700" stop="20261209053000 +0700">
+    <title>Business + Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209053000 +0700" stop="20261209054500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209054500 +0700" stop="20261209055100 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209055100 +0700" stop="20261209060000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209060000 +0700" stop="20261209061000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209061000 +0700" stop="20261209065300 +0700">
+    <title>The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209065300 +0700" stop="20261209070000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209070000 +0700" stop="20261209071500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209071500 +0700" stop="20261209072000 +0700">
+    <title>Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209072000 +0700" stop="20261209073000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209073000 +0700" stop="20261209074500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209074500 +0700" stop="20261209080000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209080000 +0700" stop="20261209081500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209081500 +0700" stop="20261209083000 +0700">
+    <title>A Propos</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209083000 +0700" stop="20261209084500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209084500 +0700" stop="20261209090000 +0700">
+    <title>Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209090000 +0700" stop="20261209091000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209091000 +0700" stop="20261209095300 +0700">
+    <title>The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209095300 +0700" stop="20261209100000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209100000 +0700" stop="20261209101500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209101500 +0700" stop="20261209103000 +0700">
+    <title>France In Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209103000 +0700" stop="20261209104500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209104500 +0700" stop="20261209110000 +0700">
+    <title>Reporters</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209110000 +0700" stop="20261209111500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209111500 +0700" stop="20261209113000 +0700">
+    <title>Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209113000 +0700" stop="20261209114500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209114500 +0700" stop="20261209120000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209120000 +0700" stop="20261209122000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209122000 +0700" stop="20261209123000 +0700">
+    <title>LIVE: Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209123000 +0700" stop="20261209125000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209125000 +0700" stop="20261209125100 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209125100 +0700" stop="20261209130000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209130000 +0700" stop="20261209132000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209132000 +0700" stop="20261209133000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209133000 +0700" stop="20261209134500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209134500 +0700" stop="20261209135100 +0700">
+    <title>LIVE: Global Grid</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209135100 +0700" stop="20261209140000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209140000 +0700" stop="20261209142000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209142000 +0700" stop="20261209143000 +0700">
+    <title>Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209143000 +0700" stop="20261209144500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209144500 +0700" stop="20261209145000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209145000 +0700" stop="20261209145700 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209145700 +0700" stop="20261209150000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209150000 +0700" stop="20261209151500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209151500 +0700" stop="20261209152100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209152100 +0700" stop="20261209153000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209153000 +0700" stop="20261209154000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209154000 +0700" stop="20261209154500 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209154500 +0700" stop="20261209155000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209155000 +0700" stop="20261209160000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209160000 +0700" stop="20261209161500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209161500 +0700" stop="20261209163000 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209163000 +0700" stop="20261209164500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209164500 +0700" stop="20261209165000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209165000 +0700" stop="20261209170000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209170000 +0700" stop="20261209171000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209171000 +0700" stop="20261209171100 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209171100 +0700" stop="20261209172600 +0700">
+    <title>Paris Des Arts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209172600 +0700" stop="20261209173000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209173000 +0700" stop="20261209174000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209174000 +0700" stop="20261209174100 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209174100 +0700" stop="20261209175800 +0700">
+    <title>Revisited</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209175800 +0700" stop="20261209180000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209180000 +0700" stop="20261209181500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209181500 +0700" stop="20261209181600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209181600 +0700" stop="20261209183000 +0700">
+    <title>LIVE: Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209183000 +0700" stop="20261209184500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209184500 +0700" stop="20261209184600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209184600 +0700" stop="20261209185100 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209185100 +0700" stop="20261209190000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209190000 +0700" stop="20261209192200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209192200 +0700" stop="20261209193000 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209193000 +0700" stop="20261209194000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209194000 +0700" stop="20261209194500 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209194500 +0700" stop="20261209195100 +0700">
+    <title>LIVE: Entre Nous</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209195100 +0700" stop="20261209200000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209200000 +0700" stop="20261209201500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209201500 +0700" stop="20261209203000 +0700">
+    <title>LIVE: Culture</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209203000 +0700" stop="20261209204500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209204500 +0700" stop="20261209205700 +0700">
+    <title>The 51 Percent</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209205700 +0700" stop="20261209210000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209210000 +0700" stop="20261209214200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209214200 +0700" stop="20261209215400 +0700">
+    <title>Talking Europe</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209215400 +0700" stop="20261209220000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209220000 +0700" stop="20261209223000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209223000 +0700" stop="20261209224500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209224500 +0700" stop="20261209230000 +0700">
+    <title>France In Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209230000 +0700" stop="20261209231500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209231500 +0700" stop="20261209231600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209231600 +0700" stop="20261209233000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209233000 +0700" stop="20261209234500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209234500 +0700" stop="20261209234600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209234600 +0700" stop="20261209235100 +0700">
+    <title>Tech24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209235100 +0700" stop="20261209235600 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261209235600 +0700" stop="20261210000000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210000000 +0700" stop="20261210001500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210001500 +0700" stop="20261210003000 +0700">
+    <title>LIVE: Spotlight</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210003000 +0700" stop="20261210004500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210004500 +0700" stop="20261210005100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210005100 +0700" stop="20261210010000 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210010000 +0700" stop="20261210011000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210011000 +0700" stop="20261210015300 +0700">
+    <title>LIVE: The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210015300 +0700" stop="20261210020000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210020000 +0700" stop="20261210022000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210022000 +0700" stop="20261210023000 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210023000 +0700" stop="20261210024500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210024500 +0700" stop="20261210025100 +0700">
+    <title>LIVE: Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210025100 +0700" stop="20261210030000 +0700">
+    <title>LIVE: Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210030000 +0700" stop="20261210032000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210032000 +0700" stop="20261210033000 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210033000 +0700" stop="20261210034000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210034000 +0700" stop="20261210040000 +0700">
+    <title>LIVE: Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210040000 +0700" stop="20261210041500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210041500 +0700" stop="20261210042100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210042100 +0700" stop="20261210043000 +0700">
+    <title>LIVE: Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210043000 +0700" stop="20261210043200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210043200 +0700" stop="20261210044400 +0700">
+    <title>LIVE: A Propos</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210044400 +0700" stop="20261210050000 +0700">
+    <title>LIVE: Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210050000 +0700" stop="20261210051500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210051500 +0700" stop="20261210053000 +0700">
+    <title>Business + Truth Or Fake</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210053000 +0700" stop="20261210054500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210054500 +0700" stop="20261210055100 +0700">
+    <title>LIVE: Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210055100 +0700" stop="20261210060000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210060000 +0700" stop="20261210061000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210061000 +0700" stop="20261210065300 +0700">
+    <title>The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210065300 +0700" stop="20261210070000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210070000 +0700" stop="20261210071500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210071500 +0700" stop="20261210072000 +0700">
+    <title>Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210072000 +0700" stop="20261210073000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210073000 +0700" stop="20261210074500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210074500 +0700" stop="20261210080000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210080000 +0700" stop="20261210081500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210081500 +0700" stop="20261210083000 +0700">
+    <title>A Propos</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210083000 +0700" stop="20261210084500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210084500 +0700" stop="20261210090000 +0700">
+    <title>Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210090000 +0700" stop="20261210091000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210091000 +0700" stop="20261210095300 +0700">
+    <title>The Debate</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210095300 +0700" stop="20261210100000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210100000 +0700" stop="20261210101000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210101000 +0700" stop="20261210101500 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210101500 +0700" stop="20261210103000 +0700">
+    <title>Talking Europe</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210103000 +0700" stop="20261210104000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210104000 +0700" stop="20261210110000 +0700">
+    <title>Revisited</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210110000 +0700" stop="20261210111500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210111500 +0700" stop="20261210113000 +0700">
+    <title>Eye On Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210113000 +0700" stop="20261210114500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210114500 +0700" stop="20261210120000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210120000 +0700" stop="20261210122000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210122000 +0700" stop="20261210123000 +0700">
+    <title>LIVE: Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210123000 +0700" stop="20261210125000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210125000 +0700" stop="20261210125100 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210125100 +0700" stop="20261210130000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210130000 +0700" stop="20261210132000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210132000 +0700" stop="20261210133000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210133000 +0700" stop="20261210134500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210134500 +0700" stop="20261210135100 +0700">
+    <title>LIVE: Global Grid</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210135100 +0700" stop="20261210140000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210140000 +0700" stop="20261210142000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210142000 +0700" stop="20261210143000 +0700">
+    <title>Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210143000 +0700" stop="20261210144500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210144500 +0700" stop="20261210145000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210145000 +0700" stop="20261210145700 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210145700 +0700" stop="20261210150000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210150000 +0700" stop="20261210151500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210151500 +0700" stop="20261210152100 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210152100 +0700" stop="20261210153000 +0700">
+    <title>LIVE: Press Review</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210153000 +0700" stop="20261210154000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210154000 +0700" stop="20261210154500 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210154500 +0700" stop="20261210155000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210155000 +0700" stop="20261210160000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210160000 +0700" stop="20261210161500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210161500 +0700" stop="20261210163000 +0700">
+    <title>LIVE: Perspective</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210163000 +0700" stop="20261210164500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210164500 +0700" stop="20261210165000 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210165000 +0700" stop="20261210170000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210170000 +0700" stop="20261210171500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210171500 +0700" stop="20261210171600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210171600 +0700" stop="20261210173000 +0700">
+    <title>France In Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210173000 +0700" stop="20261210174500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210174500 +0700" stop="20261210174600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210174600 +0700" stop="20261210175800 +0700">
+    <title>Reporters</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210175800 +0700" stop="20261210180000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210180000 +0700" stop="20261210181500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210181500 +0700" stop="20261210181600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210181600 +0700" stop="20261210183000 +0700">
+    <title>LIVE: Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210183000 +0700" stop="20261210184500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210184500 +0700" stop="20261210184600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210184600 +0700" stop="20261210185100 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210185100 +0700" stop="20261210190000 +0700">
+    <title>Sports</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210190000 +0700" stop="20261210192200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210192200 +0700" stop="20261210193000 +0700">
+    <title>LIVE: Business</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210193000 +0700" stop="20261210194000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210194000 +0700" stop="20261210194500 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210194500 +0700" stop="20261210195100 +0700">
+    <title>LIVE: Entre Nous</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210195100 +0700" stop="20261210200000 +0700">
+    <title>French Connections</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210200000 +0700" stop="20261210201500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210201500 +0700" stop="20261210203000 +0700">
+    <title>LIVE: Culture</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210203000 +0700" stop="20261210204500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210204500 +0700" stop="20261210205000 +0700">
+    <title>Tech24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210205000 +0700" stop="20261210205700 +0700">
+    <title>Focus</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210205700 +0700" stop="20261210210000 +0700">
+    <title>LIVE: Headlines</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210210000 +0700" stop="20261210214200 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210214200 +0700" stop="20261210215400 +0700">
+    <title>LIVE: Across Africa</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210215400 +0700" stop="20261210220000 +0700">
+    <title>Short Cuts</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210220000 +0700" stop="20261210223000 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210223000 +0700" stop="20261210224500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210224500 +0700" stop="20261210230000 +0700">
+    <title>People And Profit</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210230000 +0700" stop="20261210231500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210231500 +0700" stop="20261210231600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210231600 +0700" stop="20261210233000 +0700">
+    <title>Arts24</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210233000 +0700" stop="20261210234500 +0700">
+    <title>LIVE: News</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210234500 +0700" stop="20261210234600 +0700">
+    <title>LIVE: Introduction</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210234600 +0700" stop="20261210235200 +0700">
+    <title>French Connections</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210235200 +0700" stop="20261210235800 +0700">
+    <title>The Observers</title>
+  </programme>
+  <programme channel="ch0000000000100001357" start="20261210235800 +0700" stop="20261211000000 +0700">
+    <title>LIVE: Headlines</title>
   </programme>
   <programme channel="ch0000000000100001358" start="20261206230000 +0700" stop="20261207000000 +0700">
     <title>Gugak The Music Of Korea Ep.149</title>
@@ -34054,6 +35399,114 @@
     <desc>เรื่องดีมีสุข</desc>
   </programme>
   <programme channel="ch0000000000100001360" start="20261208231500 +0700" stop="20261209000000 +0700">
+    <title>อัศจรรย์บันลือโลก</title>
+    <desc>อัศจรรย์บันลือโลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209000000 +0700" stop="20261209002500 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209002500 +0700" stop="20261209060000 +0700">
+    <title>หนุมาน สงครามมหาเทพ</title>
+    <desc>หนุมาน สงครามมหาเทพ</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209060000 +0700" stop="20261209061000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209061000 +0700" stop="20261209081000 +0700">
+    <title>ข่าวมีคม</title>
+    <desc>ข่าวมีคม</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209081000 +0700" stop="20261209082000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209082000 +0700" stop="20261209100000 +0700">
+    <title>เช้าข่าวเข้ม</title>
+    <desc>เช้าข่าวเข้ม</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209100000 +0700" stop="20261209101000 +0700">
+    <title>amado shopping</title>
+    <desc>amado shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209101000 +0700" stop="20261209105500 +0700">
+    <title>เรื่องลับมาก</title>
+    <desc>เรื่องลับมาก</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209105500 +0700" stop="20261209112000 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209112000 +0700" stop="20261209135000 +0700">
+    <title>Top ข่าวเที่ยง</title>
+    <desc>Top ข่าวเที่ยง</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209135000 +0700" stop="20261209140000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209140000 +0700" stop="20261209145500 +0700">
+    <title>ลึกจริงเศรษฐกิจ : Top Biz Insight</title>
+    <desc>ลึกจริงเศรษฐกิจ : Top Biz Insight</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209145500 +0700" stop="20261209150500 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209150500 +0700" stop="20261209154500 +0700">
+    <title>Top News Talk</title>
+    <desc>Top News Talk</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209154500 +0700" stop="20261209161000 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209161000 +0700" stop="20261209175000 +0700">
+    <title>ข่าวเป็นข่าว</title>
+    <desc>ข่าวเป็นข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209175000 +0700" stop="20261209180000 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209180000 +0700" stop="20261209181000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209181000 +0700" stop="20261209195000 +0700">
+    <title>ศึกมวยไทยพลังใหม่</title>
+    <desc>ศึกมวยไทยพลังใหม่</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209195000 +0700" stop="20261209200000 +0700">
+    <title>TVD TV Direct</title>
+    <desc>TVD TV Direct</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209200000 +0700" stop="20261209201500 +0700">
+    <title>ข่าวในพระราชสำนัก</title>
+    <desc>ข่าวในพระราชสำนัก</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209201500 +0700" stop="20261209221000 +0700">
+    <title>เล่าข่าวข้น</title>
+    <desc>เล่าข่าวข้น</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209221000 +0700" stop="20261209222000 +0700">
+    <title>amado shopping</title>
+    <desc>amado shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209222000 +0700" stop="20261209230000 +0700">
+    <title>Top News Talk</title>
+    <desc>Top News Talk</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209230000 +0700" stop="20261209230500 +0700">
+    <title>พยากรณ์อากาศ</title>
+    <desc>พยากรณ์อากาศ</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209230500 +0700" stop="20261209231500 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261209231500 +0700" stop="20261210000000 +0700">
     <title>อัศจรรย์บันลือโลก</title>
     <desc>อัศจรรย์บันลือโลก</desc>
   </programme>
@@ -42168,6 +43621,86 @@
     <title lang="en">RERUN: Samutsakhon City vs PT Prachuap FC</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002091" start="20261207000000 +0700" stop="20261207235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261208000000 +0700" stop="20261208180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 ขอนแก่น เอฟซี พบ สุโขทัย (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:00 Khonkaen FC vs Sukhothai (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261208180000 +0700" stop="20261208200000 +0700">
+    <title lang="th">LIVE: ขอนแก่น เอฟซี พบ สุโขทัย (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Khonkaen FC vs Sukhothai (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261208200000 +0700" stop="20261208235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261209000000 +0700" stop="20261209180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 มหาสารคาม ซีซี พบ สิงห์ เชียงราย ยูไนเต็ด (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:00 Mahasarakham CC vs Singha Chiangrai United (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261209180000 +0700" stop="20261209200000 +0700">
+    <title lang="th">LIVE: มหาสารคาม ซีซี พบ สิงห์ เชียงราย ยูไนเต็ด (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Mahasarakham CC vs Singha Chiangrai United (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261209200000 +0700" stop="20261209235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261210000000 +0700" stop="20261210235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261207000000 +0700" stop="20261207235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261208000000 +0700" stop="20261208183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 พิจิตร 2025 พบ ชลบุรี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:30 Phichit 2025 vs Chonburi (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261208183000 +0700" stop="20261208203000 +0700">
+    <title lang="th">LIVE: พิจิตร 2025 พบ ชลบุรี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Phichit 2025 vs Chonburi (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261208203000 +0700" stop="20261208235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261209000000 +0700" stop="20261209180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 สงขลา พบ ปัตตานี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:00 Songkhla vs Pattani (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261209180000 +0700" stop="20261209200000 +0700">
+    <title lang="th">LIVE: สงขลา พบ ปัตตานี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Songkhla vs Pattani (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261209200000 +0700" stop="20261209235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261210000000 +0700" stop="20261210235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
   <programme channel="ch0000000000100002171" start="20261206233000 +0700" stop="20261207004500 +0700">
     <title>La Philosophie de Cantona: The Art of Rebellion</title>
     <desc>...The Art of Rebellion. Over 20 years since signing for United, this documentary examines Cantona's personal philosophies. With exclusive contributions from Eric's family.</desc>
@@ -42832,47 +44365,55 @@
     <title>Women´s Champions League 26/27: Real Madrid vs Inter Milán</title>
     <desc>Matchday 5 of the Women´s Champions League. Real Madrid host Inter de Milán in the Estadio Alfredo Di Stefano.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208073000 +0700" stop="20261208080000 +0700">
+  <programme channel="ch0000000000100002181" start="20261208073000 +0700" stop="20261208084500 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261208084500 +0700" stop="20261208091500 +0700">
     <title>Real Madrid Highlights</title>
     <desc>We bring you highlights from RM's, the best action, interviews, special features and match highlights.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208080000 +0700" stop="20261208081500 +0700">
+  <programme channel="ch0000000000100002181" start="20261208091500 +0700" stop="20261208093000 +0700">
     <title>Real Madrid News</title>
     <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208081500 +0700" stop="20261208103000 +0700">
+  <programme channel="ch0000000000100002181" start="20261208093000 +0700" stop="20261208114500 +0700">
     <title>Champions League 26/27: AEK Athens vs Real Madrid</title>
     <desc>Matchday 4 of the Champions League Real Madrid face AEK Athens in ALLWIN Arena Stadium.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208103000 +0700" stop="20261208110000 +0700">
+  <programme channel="ch0000000000100002181" start="20261208114500 +0700" stop="20261208121500 +0700">
     <title>Real Madrid Highlights</title>
     <desc>We bring you highlights from RM's, the best action, interviews, special features and match highlights.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208110000 +0700" stop="20261208111500 +0700">
+  <programme channel="ch0000000000100002181" start="20261208121500 +0700" stop="20261208123000 +0700">
     <title>Real Madrid News</title>
     <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208111500 +0700" stop="20261208142000 +0700">
+  <programme channel="ch0000000000100002181" start="20261208123000 +0700" stop="20261208142000 +0700">
     <title>Youth League: AEK Athens U19 vs Real Madrid U19</title>
     <desc>Matchday 4 of theYouth League Real Madrid face AEK Atenas Training Center Stadium.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208142000 +0700" stop="20261208160000 +0700">
+  <programme channel="ch0000000000100002181" start="20261208142000 +0700" stop="20261208170000 +0700">
     <title>Champions League Highlights</title>
     <desc>Sit back and enjoy some unforgettable moments with Realmadrid TV.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208160000 +0700" stop="20261208183500 +0700">
+  <programme channel="ch0000000000100002181" start="20261208170000 +0700" stop="20261208180000 +0700">
     <title>Real Madrid City</title>
     <desc>We bring you a full preview of Real Madrid's first team activities ahead of each match in all competitions.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208183500 +0700" stop="20261208204500 +0700">
+  <programme channel="ch0000000000100002181" start="20261208180000 +0700" stop="20261208190000 +0700">
+    <title>Champions League Highlights</title>
+    <desc>Sit back and enjoy some unforgettable moments with Realmadrid TV.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261208190000 +0700" stop="20261208211500 +0700">
     <title>Champions League 26/27: AEK Athens vs Real Madrid</title>
     <desc>Matchday 4 of the Champions League Real Madrid face AEK Athens in ALLWIN Arena Stadium.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208204500 +0700" stop="20261208230000 +0700">
+  <programme channel="ch0000000000100002181" start="20261208211500 +0700" stop="20261208233000 +0700">
     <title>Champions League 26/27: Real Madrid vs PSV Eindhoven</title>
     <desc>Matchday 5 of the Champions League. Real Madrid host PSV Eindhoven in the Estadio Bernabéu.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261208230000 +0700" stop="20261209003000 +0700">
+  <programme channel="ch0000000000100002181" start="20261208233000 +0700" stop="20261209003000 +0700">
     <title>Champions League Highlights</title>
     <desc>Sit back and enjoy some unforgettable moments with Realmadrid TV.</desc>
   </programme>
@@ -42921,8 +44462,8 @@
     <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261209131500 +0700" stop="20261209152000 +0700">
-    <title>Champions League 26/27: Real Madrid vs PSV Eindhoven</title>
-    <desc>Matchday 5 of the Champions League. Real Madrid host PSV Eindhoven in the Estadio Bernabéu.</desc>
+    <title>Champions League 26/27: Real Madrid vs RB Leipzig</title>
+    <desc>Matchday 3 of the Champions League. Real Madrid host RB Leipzig r in the Estadio Bernabéu.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261209152000 +0700" stop="20261209162000 +0700">
     <title>Real Madrid Pass</title>
@@ -42941,8 +44482,8 @@
     <desc>A full Real Madrid match preview with expert analysis and exclusive interviews from Real Madrid's top stars.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261209200000 +0700" stop="20261209223000 +0700">
-    <title>The Match</title>
-    <desc>Don't miss our first team football action. Catch all the matches in full right here on RealmadridTV</desc>
+    <title>Live: Youth League: Arsenal U19 vs Real Madrid U19</title>
+    <desc>Matchday 6 of theYouth League Real Madrid face Arsenal, Meadow Park Stadium.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261209223000 +0700" stop="20261209230000 +0700">
     <title>Classic Highlights</title>
@@ -42953,8 +44494,8 @@
     <desc>Matchday 5 of the Champions League. Real Madrid host PSV Eindhoven in the Estadio Bernabéu.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261210011500 +0700" stop="20261210023000 +0700">
-    <title>Classic Highlights</title>
-    <desc>Join us for live Champions League build-up as Real Madrid face Arsenal in Emirates Stadium</desc>
+    <title>Live: Champions League Countdown</title>
+    <desc>Join us for live Champions League build-up as Real Madrid face Arsenal in Emirates Stadium.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261210023000 +0700" stop="20261210030000 +0700">
     <title>The Match Preview</title>
@@ -44973,7 +46514,7 @@
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261208050000 +0700" stop="20261208065000 +0700">
-    <title>Top 14: Round 11</title>
+    <title>Top 14: Vannes v Bayonne</title>
     <desc>Coverage of the Top 14 the top-tier league in French rugby.</desc>
     <category>Sport</category>
   </programme>
@@ -45118,7 +46659,7 @@
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261209202000 +0700" stop="20261209221000 +0700">
-    <title>Top 14: Round 11</title>
+    <title>Top 14: Vannes v Bayonne</title>
     <desc>Coverage of the Top 14 the top-tier league in French rugby.</desc>
     <category>Sport</category>
   </programme>
