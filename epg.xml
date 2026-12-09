@@ -405,6 +405,31 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261208154211092694.png"/>
   </channel>
+  <channel id="ch0000000000100002091">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261208154211092694.png"/>
+  </channel>
+  <channel id="ch0000000000100002092">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 654</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 654</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261208154211092694.png"/>
+  </channel>
+  <channel id="ch0000000000100002093">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 655</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 655</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261208154211092694.png"/>
+  </channel>
+  <channel id="ch0000000000100002094">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261208154211092694.png"/>
+  </channel>
+  <channel id="ch0000000000100002095">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 657</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 657</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261208154211092694.png"/>
+  </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
     <display-name lang="en">ETV</display-name>
@@ -922,81 +947,49 @@
     <title>Change the World</title>
     <desc>เป็นรายการที่นำเสนอเรื่องราวการขับเคลื่อนสังคม นวัตกรรม การพัฒนาสิ่งแวดล้อม และสัมภาษณ์ผู้เชี่ยวชาญจากหน่วยงานต่าง ๆ เพื่อสร้างแรงบันดาลใจในการพัฒนาคุณภาพชีวิตและสังคมอย่างยั่งยืน</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209060000 +0700" stop="20261209080000 +0700">
+  <programme channel="ch0000000000100001041" start="20261209060000 +0700" stop="20261209073000 +0700">
     <title>ข่าวเช้า NBT NEWS</title>
     <desc>ข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001041" start="20261209073000 +0700" stop="20261209080000 +0700">
+    <title>รายการพิเศษ ศึกอภิปรายไม่ไว้วางใจ</title>
+    <desc>รายการพิเศษ</desc>
   </programme>
   <programme channel="ch0000000000100001041" start="20261209080000 +0700" stop="20261209080100 +0700">
     <title>เคารพธงชาติ</title>
     <desc>เคารพธงชาติ</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209080100 +0700" stop="20261209083000 +0700">
-    <title>NBT ทั่วไทย รีรัน</title>
-    <desc>ข่าว</desc>
+  <programme channel="ch0000000000100001041" start="20261209080100 +0700" stop="20261209103000 +0700">
+    <title>ถ่ายทอดสด การประชุมสภาผู้แทนราษฎร ชุดที่ 27 ปี 1 ครั้งที่ 31 (สมัยสามัญประจำปี ครั้งที่สอง) เป็นพิเศษ เพื่อพิจารณาญัตติขอเปิดอภิปรายทั่วไปเพื่อลงมติไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ณ อาคารรัฐสภา กรุงเทพมหานคร</title>
+    <desc>-</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209083000 +0700" stop="20261209093000 +0700">
-    <title>ยิ้มรับวันใหม่</title>
-    <desc>รายการที่มีเนื้อหาในการอัพเดทข่าวสารให้ทันโลก เจาะลึกสิทธิประโยชน์ที่ชาวบ้านต้องรู้ และพาท่านผู้ชมไปดูของดีทั่วไทย "สาระแน่นแบบเพื่อนคู่คิด สดใสแบบเพื่อนสนิทที่จะอยู่เคียงข้างคุณทุกเช้า"</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209093000 +0700" stop="20261209100000 +0700">
-    <title>Cancer journey รู้เท่าทัน กันโรคมะเร็ง</title>
-    <desc>มุ่งเน้นสร้างความเข้าใจเรื่องมะเร็งตั้งแต่การป้องกัน ตรวจคัดกรอง สัญญาณเตือน เช่น ก้อนผิดปกติ ไฝเปลี่ยนสี ไอเรื้อรัง จนถึงการรักษาที่ก้าวหน้าอย่างการดูแลแบบประคับประคองและการสู้มะเร็งระยะท้าย โดยย้ำว่าการตรวจเร็วพบเร็วช่วยเพิ่มโอกาสรักษาหาย</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209100000 +0700" stop="20261209100500 +0700">
-    <title>NBT NEWS ข่าวต้นชั่วโมง</title>
-    <desc>ข่าว</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209100500 +0700" stop="20261209103000 +0700">
-    <title>ในดวงใจนิรันดร์ แม่ของแผ่นดิน</title>
-    <desc>นำเสนอประเด็นเกี่ยวกับสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง นอกจากนี้ ยังนำเสนอนโยบายสำคัญของรัฐบาล และประเด็นชี้แจงข้อเข้าใจคลาดเคลื่อน</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209103000 +0700" stop="20261209105500 +0700">
-    <title>ใต้ร่มพระบารมี พระพันปีหลวง</title>
-    <desc>สารคดีเฉลิมพระเกียรติสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209105500 +0700" stop="20261209110000 +0700">
-    <title>3 นาทีกับอัยการแผ่นดิน</title>
-    <desc>เป็นรายการที่ให้ความรู้เกี่ยวกับกฎหมาย</desc>
+  <programme channel="ch0000000000100001041" start="20261209103000 +0700" stop="20261209110000 +0700">
+    <title>รายการพิเศษ ศึกอภิปรายไม่ไว้วางใจ</title>
+    <desc>รายการพิเศษ</desc>
   </programme>
   <programme channel="ch0000000000100001041" start="20261209110000 +0700" stop="20261209120000 +0700">
-    <title>NBT มีคำตอบ</title>
-    <desc>เคลียร์ทุกประเด็น ตอบทุกคำถามของประชาชนอย่างชัดเจน พร้อมอัพเดทข้อมูลให้ประชาชนรับรู้ข่าวสารอย่างเท่าทัน</desc>
+    <title>ถ่ายทอดสด การประชุมสภาผู้แทนราษฎร ชุดที่ 27 ปี 1 ครั้งที่ 31 (สมัยสามัญประจำปี ครั้งที่สอง) เป็นพิเศษ เพื่อพิจารณาญัตติขอเปิดอภิปรายทั่วไปเพื่อลงมติไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ณ อาคารรัฐสภา กรุงเทพมหานคร</title>
+    <desc>-</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209120000 +0700" stop="20261209133000 +0700">
+  <programme channel="ch0000000000100001041" start="20261209120000 +0700" stop="20261209120500 +0700">
+    <title>MV รอยยิ้มของแม่ (ซับ Eng)</title>
+    <desc>จัดทำขึ้นเพื่อความรัก ความผูกพัน และน้อมสำนึกในพระมหากรุณาธิคุณของสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง</desc>
+  </programme>
+  <programme channel="ch0000000000100001041" start="20261209120500 +0700" stop="20261209133000 +0700">
     <title>ข่าวเที่ยง NBT NEWS</title>
     <desc>ข่าว</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209133000 +0700" stop="20261209150000 +0700">
-    <title>NBT รวมใจช่วยชาวบ้าน</title>
-    <desc>รายการให้ความรู้ เรื่องราวที่น่าสนใจ นโยบายจากภาครัฐที่เป็นประโยชน์ต่อประชาชน เจาะลึกประเด็นที่อยู่ในความสนใจและกระทบกับประชาชน และเปิดสายรับเรื่องราวร้องทุกข์พร้อมประสานหน่วยงานที่เกี่ยวข้องเร่งแก้ปัญหาความเดือดร้อนของประชาชน</desc>
+  <programme channel="ch0000000000100001041" start="20261209133000 +0700" stop="20261209143000 +0700">
+    <title>ถ่ายทอดสด การประชุมสภาผู้แทนราษฎร ชุดที่ 27 ปี 1 ครั้งที่ 31 (สมัยสามัญประจำปี ครั้งที่สอง) เป็นพิเศษ เพื่อพิจารณาญัตติขอเปิดอภิปรายทั่วไปเพื่อลงมติไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ณ อาคารรัฐสภา กรุงเทพมหานคร</title>
+    <desc>-</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209150000 +0700" stop="20261209150500 +0700">
-    <title>NBT NEWS ข่าวต้นชั่วโมง</title>
-    <desc>ข่าว</desc>
+  <programme channel="ch0000000000100001041" start="20261209143000 +0700" stop="20261209150000 +0700">
+    <title>รายการพิเศษ ศึกอภิปรายไม่ไว้วางใจ</title>
+    <desc>รายการพิเศษ</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209150500 +0700" stop="20261209153000 +0700">
-    <title>Thailand Connext</title>
-    <desc>อัปเดตข่าวสาร สถานการณ์ปัจจุบัน และเทรนด์ฮิตในสังคม นำเสนอข่าวสารรอบตัว ทั้งประเด็นการเมือง เศรษฐกิจ สังคม และสถานการณ์สำคัญที่กำลังอยู่ในความสนใจ</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209153000 +0700" stop="20261209160000 +0700">
-    <title>เคลียร์คัด ชัดเจน</title>
-    <desc>เคลียร์คัด ชัดเจน ทุกเหตุการณ์อย่างทันเหตุการณ์</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209160000 +0700" stop="20261209160500 +0700">
-    <title>NBT NEWS ข่าวต้นชั่วโมง</title>
-    <desc>ข่าว</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209160500 +0700" stop="20261209170000 +0700">
-    <title>NBT DOCUMENTARY สาระดี @ เอ็น บี ที</title>
-    <desc>สารคดี</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209170000 +0700" stop="20261209173000 +0700">
-    <title>NBT ทั่วไทย</title>
-    <desc>ข่าว</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209173000 +0700" stop="20261209180000 +0700">
-    <title>ข่าวค่ำ NBT NEWS</title>
-    <desc>ข่าว</desc>
+  <programme channel="ch0000000000100001041" start="20261209150000 +0700" stop="20261209180000 +0700">
+    <title>ถ่ายทอดสด การประชุมสภาผู้แทนราษฎร ชุดที่ 27 ปี 1 ครั้งที่ 31 (สมัยสามัญประจำปี ครั้งที่สอง) เป็นพิเศษ เพื่อพิจารณาญัตติขอเปิดอภิปรายทั่วไปเพื่อลงมติไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ณ อาคารรัฐสภา กรุงเทพมหานคร</title>
+    <desc>-</desc>
   </programme>
   <programme channel="ch0000000000100001041" start="20261209180000 +0700" stop="20261209180100 +0700">
     <title>เคารพธงชาติ</title>
@@ -1014,35 +1007,35 @@
     <title>คลิป/สารคดีให้ความรู้</title>
     <desc>-</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209203000 +0700" stop="20261209213000 +0700">
-    <title>เรื่องดังหลังข่าว</title>
+  <programme channel="ch0000000000100001041" start="20261209203000 +0700" stop="20261209223000 +0700">
+    <title>เรื่องดังหลังข่าว Special</title>
     <desc>วิเคราะห์จากข่าว</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261209213000 +0700" stop="20261209220000 +0700">
-    <title>NBT WORLD NEWSLINE</title>
-    <desc>ข่าวภาคภาษาอังกฤษ</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209220000 +0700" stop="20261209230000 +0700">
-    <title>NBT DOCUMENTARY สาระดี @ เอ็น บี ที</title>
-    <desc>สารคดี</desc>
-  </programme>
-  <programme channel="ch0000000000100001041" start="20261209230000 +0700" stop="20261209235959 +0700">
-    <title>ข่าวดึก NBT NEWS</title>
-    <desc>ข่าว</desc>
+  <programme channel="ch0000000000100001041" start="20261209223000 +0700" stop="20261209235959 +0700">
+    <title>ถ่ายทอดสด การประชุมสภาผู้แทนราษฎร ชุดที่ 27 ปี 1 ครั้งที่ 31 (สมัยสามัญประจำปี ครั้งที่สอง) เป็นพิเศษ เพื่อพิจารณาญัตติขอเปิดอภิปรายทั่วไปเพื่อลงมติไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ณ อาคารรัฐสภา กรุงเทพมหานคร</title>
+    <desc>-</desc>
   </programme>
   <programme channel="ch0000000000100001041" start="20261210000000 +0700" stop="20261210000500 +0700">
-    <title>เพลงละวัน วันละเพลง</title>
-    <desc>เพลงให้ความบันเทิง</desc>
+    <title>MV รอยยิ้มของแม่ (ซับไทย)</title>
+    <desc>จัดทำขึ้นเพื่อความรัก ความผูกพัน และน้อมสำนึกในพระมหากรุณาธิคุณของสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261210000500 +0700" stop="20261210002500 +0700">
+  <programme channel="ch0000000000100001041" start="20261210000500 +0700" stop="20261210002800 +0700">
     <title>การ์ตูนแอนิเมชัน สัมมาทิฏฐิ ทะลุมิติมายา</title>
     <desc>-</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261210002500 +0700" stop="20261210003000 +0700">
+  <programme channel="ch0000000000100001041" start="20261210002800 +0700" stop="20261210012400 +0700">
+    <title>NBT DOCUMENTARY สาระดี @ เอ็น บี ที</title>
+    <desc>สารคดี</desc>
+  </programme>
+  <programme channel="ch0000000000100001041" start="20261210012400 +0700" stop="20261210021900 +0700">
+    <title>NBT DOCUMENTARY สาระดี @ เอ็น บี ที</title>
+    <desc>สารคดี</desc>
+  </programme>
+  <programme channel="ch0000000000100001041" start="20261210021900 +0700" stop="20261210022400 +0700">
     <title>ลีลาชีวิต</title>
     <desc>ธรรมะ</desc>
   </programme>
-  <programme channel="ch0000000000100001041" start="20261210003000 +0700" stop="20261210045500 +0700">
+  <programme channel="ch0000000000100001041" start="20261210022400 +0700" stop="20261210045500 +0700">
     <title>ปิดสถานี</title>
     <desc>ปิดสถานี</desc>
   </programme>
@@ -9161,6 +9154,302 @@
     <title>2 ข่าวใหญ่เวิร์คพอยท์ รีรัน</title>
     <desc>รายงานข่าว</desc>
   </programme>
+  <programme channel="ch0000000000100001131" start="20261210000000 +0700" stop="20261210002500 +0700">
+    <title>TV DIRECT Shopping</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210002500 +0700" stop="20261210010000 +0700">
+    <title>ชิงร้อยชิงล้าน ว้าว ว้าว ว้าว รีรัน</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210010000 +0700" stop="20261210012500 +0700">
+    <title>TV DIRECT Shopping</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210012500 +0700" stop="20261210020000 +0700">
+    <title>ปัญญาปันสุข รีรัน</title>
+    <desc>รายการที่จะทำให้ทั้งผู้เข้าร่วมรายการและผู้ชมได้รับกำลังใจและพลังของการปันสุขไปอย่างเต็มเปี่ยม</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210020000 +0700" stop="20261210030000 +0700">
+    <title>หกฉากครับจารย์ CC</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210030000 +0700" stop="20261210032500 +0700">
+    <title>TV DIRECT Shopping</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210032500 +0700" stop="20261210040000 +0700">
+    <title>โต๊ะหนูแหม่ม รีรัน</title>
+    <desc>รายการโต๊ะหนูแหม่ม</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210040000 +0700" stop="20261210045800 +0700">
+    <title>โอมเพี้ยงอาจารย์คง ADCC</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210045800 +0700" stop="20261210050000 +0700">
+    <title>ธรรมสวัสดี</title>
+    <desc>รายการธรรมสวัสดี</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210050000 +0700" stop="20261210052000 +0700">
+    <title>ตลกหกฉาก คลาสสิก CC รีรัน</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210052000 +0700" stop="20261210053000 +0700">
+    <title>ของมันต้องมี Daily</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210053000 +0700" stop="20261210063000 +0700">
+    <title>ตลาดข่าว</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210063000 +0700" stop="20261210080000 +0700">
+    <title>ข่าวเช้าเวิร์คพอยท์</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210080000 +0700" stop="20261210080100 +0700">
+    <title>เคารพธงชาติ</title>
+    <desc>เคารพธงชาติ</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210080100 +0700" stop="20261210084500 +0700">
+    <title>ข่าวเช้าเวิร์คพอยท์</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210084500 +0700" stop="20261210092000 +0700">
+    <title>ห้องข่าวบันเทิง</title>
+    <desc>รายงานข่าวบันเทิง</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210092000 +0700" stop="20261210102000 +0700">
+    <title>ไมค์หมดหนี้ 9 มงคล รีรัน</title>
+    <desc>รายการประกวดนักร้องเพลงลูกทุ่ง</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210102000 +0700" stop="20261210103000 +0700">
+    <title>ของมันต้องมี Daily</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210103000 +0700" stop="20261210110000 +0700">
+    <title>จำอวดหน้าจอ รีรัน</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210110000 +0700" stop="20261210115000 +0700">
+    <title>โต๊ะหนูแหม่ม รีรัน</title>
+    <desc>รายการโต๊ะหนูแหม่ม</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210115000 +0700" stop="20261210130000 +0700">
+    <title>ซูเปอร์ 100 รีรัน</title>
+    <desc>รายงานแข่งขันความสามารถ</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210130000 +0700" stop="20261210134500 +0700">
+    <title>เคลียร์ชัดชัด</title>
+    <desc>รายการที่จะเปิดโอกาสให้ทุกกระแสสังคมได้ เคลียร์ชัดชัด</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210134500 +0700" stop="20261210144500 +0700">
+    <title>เพชรตัดเพชร รวมดาว รีรัน</title>
+    <desc>รายการประกวดร้องเพลงของเหล่าศิลปินทุกแวดวง</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210144500 +0700" stop="20261210151500 +0700">
+    <title>ร้านเด็ด รีรัน</title>
+    <desc>รายการที่พาคุณผู้ชมไปสัมผัสกับบรรยากาศร้านอาหารต่าง ๆ ทั่วประเทศไทย</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210151500 +0700" stop="20261210160000 +0700">
+    <title>ปัญญาตลาดแตก รีรัน</title>
+    <desc>รายการปัญญาตลาดแตก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210160000 +0700" stop="20261210180000 +0700">
+    <title>ชงข่าวเขย่าจอ</title>
+    <desc>รายการวิเคราะห์ข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210180000 +0700" stop="20261210180100 +0700">
+    <title>เคารพธงชาติ</title>
+    <desc>เคารพธงชาติ</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210180100 +0700" stop="20261210190100 +0700">
+    <title>ไมค์หมดหนี้ 9 มงคล</title>
+    <desc>รายการประกวดนักร้องเพลงลูกทุ่ง</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210190100 +0700" stop="20261210195800 +0700">
+    <title>ปัญญา 5 ดาว</title>
+    <desc>รายการอาหารที่จะพาไปชิมอาหารระดับปัญญา 5 ดาว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210195800 +0700" stop="20261210200200 +0700">
+    <title>2 ข่าวใหญ่เวิร์คพอยท์</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210200200 +0700" stop="20261210201500 +0700">
+    <title>ข่าวในพระราชสำนัก</title>
+    <desc>รายงานข่าวพระราชสำนัก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210201500 +0700" stop="20261210213000 +0700">
+    <title>ร้องข้ามกำแพง</title>
+    <desc>รายการร้องเพลงของเหล่าศิลปิน มาทายกันว่าหลังกำแพงจะเป็นใครมาเซอร์ไพรส์กัน</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210213000 +0700" stop="20261210222700 +0700">
+    <title>T POP STAGE SHOW</title>
+    <desc>T POP STAGE SHOW</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210222700 +0700" stop="20261210223000 +0700">
+    <title>ข่าวใหม่ต้นชั่วโมง</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210223000 +0700" stop="20261210231500 +0700">
+    <title>NIGHTCAP โดย สำนักข่าวทูเดย์</title>
+    <desc>ตกผลึกข่าวเด็นก่อนนอน</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210231500 +0700" stop="20261210235700 +0700">
+    <title>เคลียร์ชัดชัด รีรัน</title>
+    <desc>รายการที่จะเปิดโอกาสให้ทุกกระแสสังคมได้ เคลียร์ชัดชัด</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261210235700 +0700" stop="20261210235959 +0700">
+    <title>2 ข่าวใหญ่เวิร์คพอยท์ รีรัน</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211000000 +0700" stop="20261211002500 +0700">
+    <title>TV DIRECT Shopping</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211002500 +0700" stop="20261211010000 +0700">
+    <title>ชิงร้อยชิงล้าน ว้าว ว้าว ว้าว รีรัน</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211010000 +0700" stop="20261211012500 +0700">
+    <title>TV DIRECT Shopping</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211012500 +0700" stop="20261211020000 +0700">
+    <title>ปัญญาปันสุข รีรัน</title>
+    <desc>รายการที่จะทำให้ทั้งผู้เข้าร่วมรายการและผู้ชม ได้รับกำลังใจและพลังของการปันสุขไปอย่างเต็มเปี่ยม</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211020000 +0700" stop="20261211030000 +0700">
+    <title>หกฉากครับจารย์ CC</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211030000 +0700" stop="20261211032500 +0700">
+    <title>TV DIRECT Shopping</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211032500 +0700" stop="20261211040000 +0700">
+    <title>โต๊ะหนูแหม่ม รีรัน</title>
+    <desc>รายการโต๊ะหนูแหม่ม</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211040000 +0700" stop="20261211045800 +0700">
+    <title>โอมเพี้ยงอาจารย์คง ADCC</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211045800 +0700" stop="20261211050000 +0700">
+    <title>ธรรมสวัสดี</title>
+    <desc>รายการธรรมสวัสดี</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211050000 +0700" stop="20261211052000 +0700">
+    <title>ตลกหกฉาก คลาสสิก CC รีรัน</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211052000 +0700" stop="20261211053000 +0700">
+    <title>ของมันต้องมี Daily</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211053000 +0700" stop="20261211063000 +0700">
+    <title>ตลาดข่าว</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211063000 +0700" stop="20261211080000 +0700">
+    <title>ข่าวเช้าเวิร์คพอยท์</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211080000 +0700" stop="20261211080100 +0700">
+    <title>เคารพธงชาติ</title>
+    <desc>เคารพธงชาติ</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211080100 +0700" stop="20261211084500 +0700">
+    <title>ข่าวเช้าเวิร์คพอยท์</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211084500 +0700" stop="20261211092000 +0700">
+    <title>ห้องข่าวบันเทิง</title>
+    <desc>รายงานข่าวบันเทิง</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211092000 +0700" stop="20261211102000 +0700">
+    <title>ชิงช้าสวรรค์ 2026 รีรัน</title>
+    <desc>รายการแข่งขันวงดนตรีของแต่ละโรงเรียนทั่วประเทศ</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211102000 +0700" stop="20261211103000 +0700">
+    <title>ของมันต้องมี Daily</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211103000 +0700" stop="20261211110000 +0700">
+    <title>จำอวดหน้าจอ รีรัน</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211110000 +0700" stop="20261211115000 +0700">
+    <title>โต๊ะหนูแหม่ม รีรัน</title>
+    <desc>รายการโต๊ะหนูแหม่ม</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211115000 +0700" stop="20261211130000 +0700">
+    <title>Who Is My Chef โต๊ะนี้มีจอง รีรัน</title>
+    <desc>รายการทำอาหาร ที่บรรดานักชิมต้องทานอาหารจากฝีมือคนแปลกหน้า โดยที่ไม่รู้ว่าเขาทำอาหารเป็นหรือไม่</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211130000 +0700" stop="20261211134500 +0700">
+    <title>เคลียร์ชัดชัด</title>
+    <desc>รายการที่จะเปิดโอกาสให้ทุกกระแสสังคมได้ เคลียร์ชัดชัด</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211134500 +0700" stop="20261211144500 +0700">
+    <title>เพชรตัดเพชร รวมดาว รีรัน</title>
+    <desc>รายการประกวดร้องเพลงของเหล่าศิลปินทุกแวดวง</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211144500 +0700" stop="20261211151500 +0700">
+    <title>หกฉากครับจารย์</title>
+    <desc>รายการตลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211151500 +0700" stop="20261211160000 +0700">
+    <title>ปัญญาตลาดแตก รีรัน</title>
+    <desc>รายการปัญญาตลาดแตก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211160000 +0700" stop="20261211180000 +0700">
+    <title>ชงข่าวเขย่าจอ</title>
+    <desc>รายการวิเคราะห์ข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211180000 +0700" stop="20261211180100 +0700">
+    <title>เคารพธงชาติ</title>
+    <desc>เคารพธงชาติ</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211180100 +0700" stop="20261211190100 +0700">
+    <title>ไมค์หมดหนี้ 9 มงคล รวมมิตร</title>
+    <desc>รวมความสนุกตลอดสัปดาห์ของไมค์หมดหนี้ 9 มงคล</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211190100 +0700" stop="20261211195800 +0700">
+    <title>ปัญญา 5 ดาว</title>
+    <desc>รายการอาหารที่จะพาไปชิมอาหารระดับปัญญา 5 ดาว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211195800 +0700" stop="20261211200200 +0700">
+    <title>2 ข่าวใหญ่เวิร์คพอยท์</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211200200 +0700" stop="20261211201500 +0700">
+    <title>ข่าวในพระราชสำนัก</title>
+    <desc>รายงานข่าวพระราชสำนัก</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211201500 +0700" stop="20261211213000 +0700">
+    <title>Who Is My Chef โต๊ะนี้มีจอง</title>
+    <desc>รายการทำอาหาร ที่บรรดานักชิมต้องทานอาหารจากฝีมือคนแปลกหน้า โดยที่ไม่รู้ว่าเขาทำอาหารเป็นหรือไม่</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211213000 +0700" stop="20261211223000 +0700">
+    <title>เวทีทอง เวทีเธอ รีรัน</title>
+    <desc>มาร่วมกันทายภาพปริศนากับรายการเวลาทีทอง เวทีเธอ</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211223000 +0700" stop="20261211223300 +0700">
+    <title>ข่าวใหม่ต้นชั่วโมง</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211223300 +0700" stop="20261211231500 +0700">
+    <title>NIGHTCAP โดย สำนักข่าวทูเดย์</title>
+    <desc>ตกผลึกข่าวเด็นก่อนนอน</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211231500 +0700" stop="20261211235700 +0700">
+    <title>เคลียร์ชัดชัด รีรัน</title>
+    <desc>รายการที่จะเปิดโอกาสให้ทุกกระแสสังคมได้ เคลียร์ชัดชัด</desc>
+  </programme>
+  <programme channel="ch0000000000100001131" start="20261211235700 +0700" stop="20261211235959 +0700">
+    <title>2 ข่าวใหญ่เวิร์คพอยท์ รีรัน</title>
+    <desc>รายงานข่าว</desc>
+  </programme>
   <programme channel="ch0000000000100001141" start="20261208000000 +0700" stop="20261208003000 +0700">
     <title>ภาพยนตร์ คนเล็กของเล่นใหญ่</title>
     <desc>-</desc>
@@ -10860,8 +11149,8 @@
     <desc>นำแสดงโดย หลัวหยุนซี  ไป๋ ลู่  เฉิน ตูหลิง  เติ้งเหว่ย  ซุนเจินหนี่</desc>
   </programme>
   <programme channel="ch0000000000100001161" start="20261210003500 +0700" stop="20261210013500 +0700">
-    <title>ละคร กระถินริมรั้ว(ADCC)</title>
-    <desc>นำแสดงโดย ธนพล  เกวลิน  มาติกา(ADCC)</desc>
+    <title>ละคร ซิ่นลายหงส์(ADCC)</title>
+    <desc>นำแสดงโดย ไนกี้-นิธิดล ใบเตย-อาร์สยาม ขนมจีน-กุลมาศ(ADCC)</desc>
   </programme>
   <programme channel="ch0000000000100001161" start="20261210013500 +0700" stop="20261210025000 +0700">
     <title>ซีรีส์อินเดีย นาคิน แค้นรักนางอสรพิษ ซีซัน 6</title>
@@ -10964,6 +11253,110 @@
     <desc>รายการแนะนำสินค้า</desc>
   </programme>
   <programme channel="ch0000000000100001161" start="20261210232500 +0700" stop="20261210235959 +0700">
+    <title>ซีรีส์จีน จันทราอัสดง(Till The End of The Moon)</title>
+    <desc>นำแสดงโดย หลัวหยุนซี  ไป๋ ลู่  เฉิน ตูหลิง  เติ้งเหว่ย  ซุนเจินหนี่</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211000000 +0700" stop="20261211003500 +0700">
+    <title>ซีรีส์จีน จันทราอัสดง(Till The End of The Moon)</title>
+    <desc>นำแสดงโดย หลัวหยุนซี  ไป๋ ลู่  เฉิน ตูหลิง  เติ้งเหว่ย  ซุนเจินหนี่</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211003500 +0700" stop="20261211013500 +0700">
+    <title>ละคร ซิ่นลายหงส์(ADCC)</title>
+    <desc>นำแสดงโดย ไนกี้-นิธิดล ใบเตย-อาร์สยาม ขนมจีน-กุลมาศ(ADCC)</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211013500 +0700" stop="20261211025000 +0700">
+    <title>ซีรีส์อินเดีย นาคิน แค้นรักนางอสรพิษ ซีซัน 6</title>
+    <desc>นำแสดงโดย เตจัสวี ปรากาช   ซิมบา นากพาล   เมเฮค ชาฮาล   สุธา จันทราน   อุรวชิ โดลเกีย</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211025000 +0700" stop="20261211035000 +0700">
+    <title>ละคร เงาเสน่หา(ADCC)</title>
+    <desc>นำแสดงโดย เป็ก รัฐภูมิ อ้น สราวุฒิ โบว์ลิ่ง ปริศนา(ADCC)</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211035000 +0700" stop="20261211042000 +0700">
+    <title>เรื่องว้าวเล่าโลก</title>
+    <desc>รายการสารคดีที่จะพาไปดูเรื่องราวต่างๆจากทั่วทุกมุมโลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211042000 +0700" stop="20261211043000 +0700">
+    <title>ชีวิตดี สาระดี</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211043000 +0700" stop="20261211050000 +0700">
+    <title>ลุยชนข่าว</title>
+    <desc>รายการเรื่องราวข้อมูลที่ประชาชนอยากรู้ เราแสวงหาความจริง และคำตอบมาบอกเล่า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211050000 +0700" stop="20261211053000 +0700">
+    <title>ลุยชนข่าว</title>
+    <desc>รายการเรื่องราวข้อมูลที่ประชาชนอยากรู้ เราแสวงหาความจริง และคำตอบมาบอกเล่า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211053000 +0700" stop="20261211054000 +0700">
+    <title>HAPPY SHOPPING</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211054000 +0700" stop="20261211080000 +0700">
+    <title>คุยข่าวเช้าช่อง 8</title>
+    <desc>รายการข่าวที่นำเสนอข่าวสาร อัพเดทข่าวเด่นและเหตุการณ์ต่างๆทั้งในประเทศและต่างประเทศ</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211080000 +0700" stop="20261211085000 +0700">
+    <title>เช้านี้ขยี้ข่าว</title>
+    <desc>รายการข่าวที่นำเสนอข่าวสาร อัพเดทข่าวเด่นและเหตุการณ์ต่างๆทั้งในประเทศและต่างประเทศ</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211085000 +0700" stop="20261211090000 +0700">
+    <title>ชีวิตดี สาระดี</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211090000 +0700" stop="20261211105000 +0700">
+    <title>ซีรีส์อินเดีย ภาวี เจ้าสาวสั่งจอง(molkki)</title>
+    <desc>นำแสดงโดย Amar Upadlhyay  Priyal Mahajan  Toral Rasputra  Supriya Shukla</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211105000 +0700" stop="20261211110000 +0700">
+    <title>HAPPY SHOPPING</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211110000 +0700" stop="20261211124500 +0700">
+    <title>ข่าวใหญ่ช่อง 8</title>
+    <desc>รายการที่นำเสนอข่าวสำคัญประเด็นดัง ทั้งในประเทศและต่างประเทศ</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211124500 +0700" stop="20261211125500 +0700">
+    <title>ชีวิตดี สาระดี</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211125500 +0700" stop="20261211140500 +0700">
+    <title>ซีรีส์จีน จันทราอัสดง(Till The End of The Moon)</title>
+    <desc>นำแสดงโดย หลัวหยุนซี  ไป๋ ลู่  เฉิน ตูหลิง  เติ้งเหว่ย  ซุนเจินหนี่</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211140500 +0700" stop="20261211150500 +0700">
+    <title>คนดังนั่งเคลียร์</title>
+    <desc>รายการที่เคลียร์คนดังทุกวงการ แรงชัดสุดเจาะลึกทุกประเด็นร้อนถึงอารมณ์</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211150500 +0700" stop="20261211163000 +0700">
+    <title>ซีรีส์อินเดีย นาคิน แค้นรักนางอสรพิษ ซีซัน 6</title>
+    <desc>นำแสดงโดย เตจัสวี ปรากาช   ซิมบา นากพาล   เมเฮค ชาฮาล   สุธา จันทราน   อุรวชิ โดลเกีย</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211163000 +0700" stop="20261211190000 +0700">
+    <title>มวยมันส์ช่อง 8</title>
+    <desc>รายการแข่งขันมวยที่รวบรวมทุกความระทึกใจ ของทุกการต่อสู้ทางช่องช่อง 8 บนสังเวียนที่ไม่มีใครยอมใคร</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211190000 +0700" stop="20261211200000 +0700">
+    <title>ลุยชนข่าว</title>
+    <desc>รายการเรื่องราวข้อมูลที่ประชาชนอยากรู้ เราแสวงหาความจริง และคำตอบมาบอกเล่า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211200000 +0700" stop="20261211202000 +0700">
+    <title>ข่าวในพระราชสำนัก</title>
+    <desc>ข่าวในพระราชสำนัก</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211202000 +0700" stop="20261211220000 +0700">
+    <title>ลุยชนข่าว</title>
+    <desc>รายการเรื่องราวข้อมูลที่ประชาชนอยากรู้ เราแสวงหาความจริง และคำตอบมาบอกเล่า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211220000 +0700" stop="20261211231500 +0700">
+    <title>ซีรีส์ ปรมาจารย์พลิกตำราปราบผี(Oh No, I Gotta Ghost Bust!)</title>
+    <desc>นำแสดงโดย จอห์นนี่ โหย (Johnny Hui) เคธี่ หว่อง (Kathy Wong)  บอนด์ ชัม (Bonde Sham)</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211231500 +0700" stop="20261211232500 +0700">
+    <title>ชีวิตดี สาระดี</title>
+    <desc>รายการแนะนำสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001161" start="20261211232500 +0700" stop="20261211235959 +0700">
     <title>ซีรีส์จีน จันทราอัสดง(Till The End of The Moon)</title>
     <desc>นำแสดงโดย หลัวหยุนซี  ไป๋ ลู่  เฉิน ตูหลิง  เติ้งเหว่ย  ซุนเจินหนี่</desc>
   </programme>
@@ -11324,6 +11717,366 @@
     <desc>-</desc>
   </programme>
   <programme channel="ch0000000000100001163" start="20261209230500 +0700" stop="20261209235959 +0700">
+    <title>เล่ห์ร้ายทนายอัจฉริยะ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210000000 +0700" stop="20261210000500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210000500 +0700" stop="20261210003000 +0700">
+    <title>แปลกแต่จริง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210003000 +0700" stop="20261210020000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210020000 +0700" stop="20261210030000 +0700">
+    <title>คู่ข่าวออนทัวร์</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210030000 +0700" stop="20261210040000 +0700">
+    <title>ชีวิตสัตว์มหัศจรรย์ The Wonderful Animals</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210040000 +0700" stop="20261210043000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210043000 +0700" stop="20261210050000 +0700">
+    <title>รากแก้วศาสนทายาท</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210050000 +0700" stop="20261210060000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210060000 +0700" stop="20261210063000 +0700">
+    <title>แปลกแต่จริง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210063000 +0700" stop="20261210070000 +0700">
+    <title>ล้วง ลึก หลอก ลวง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210070000 +0700" stop="20261210080000 +0700">
+    <title>9 ข่าวเช้า</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210080000 +0700" stop="20261210080100 +0700">
+    <title>เคารพธงชาติ 08.00 น.</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210080100 +0700" stop="20261210083000 +0700">
+    <title>9 ข่าวเช้า (ต่อ)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210083000 +0700" stop="20261210083500 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210083500 +0700" stop="20261210090000 +0700">
+    <title>9 World News</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210090000 +0700" stop="20261210093000 +0700">
+    <title>แปลกแต่จริง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210093000 +0700" stop="20261210100000 +0700">
+    <title>ช่อง 9 การ์ตูน สเปเชี่ยล</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210100000 +0700" stop="20261210100500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210100500 +0700" stop="20261210105500 +0700">
+    <title>ช่อง 9 การ์ตูน สเปเชี่ยล</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210105500 +0700" stop="20261210110000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210110000 +0700" stop="20261210110500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210110500 +0700" stop="20261210113000 +0700">
+    <title>ชีพจรลงล้อ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210113000 +0700" stop="20261210120000 +0700">
+    <title>ไนน์เอ็นเตอร์เทน</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210120000 +0700" stop="20261210130000 +0700">
+    <title>9 ข่าวเที่ยง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210130000 +0700" stop="20261210140000 +0700">
+    <title>ออฟโรดโทรฟี่ วีคเอนด์</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210140000 +0700" stop="20261210140500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210140500 +0700" stop="20261210150000 +0700">
+    <title>ยอดคนเภสัชกร</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210150000 +0700" stop="20261210150500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210150500 +0700" stop="20261210161500 +0700">
+    <title>คุยโขมง บ่าย 3 โมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210161500 +0700" stop="20261210171500 +0700">
+    <title>ZABB TODAY (แซ่บทูเดย์)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210171500 +0700" stop="20261210180000 +0700">
+    <title>เรื่องพลบค่ำ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210180000 +0700" stop="20261210180100 +0700">
+    <title>เคารพธงชาติ 18.00 น.</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210180100 +0700" stop="20261210181500 +0700">
+    <title>เรื่องพลบค่ำ (ต่อ)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210181500 +0700" stop="20261210190000 +0700">
+    <title>ตกมันส์บันเทิง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210190000 +0700" stop="20261210203000 +0700">
+    <title>9 ข่าวค่ำ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210203000 +0700" stop="20261210205000 +0700">
+    <title>ไนน์เอ็นเตอร์เทน ไนท์ ไลฟ์</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210205000 +0700" stop="20261210213000 +0700">
+    <title>ฟังหู ไว้หู</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210213000 +0700" stop="20261210220000 +0700">
+    <title>คับข่าว 9</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210220000 +0700" stop="20261210220500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210220500 +0700" stop="20261210222500 +0700">
+    <title>คับข่าว 9 (ต่อ)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210222500 +0700" stop="20261210223000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210223000 +0700" stop="20261210230000 +0700">
+    <title>คมในข่าว</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210230000 +0700" stop="20261210230500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261210230500 +0700" stop="20261210235959 +0700">
+    <title>เล่ห์ร้ายทนายอัจฉริยะ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211000000 +0700" stop="20261211000500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211000500 +0700" stop="20261211003000 +0700">
+    <title>9 พุทธคุณ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211003000 +0700" stop="20261211020000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211020000 +0700" stop="20261211030000 +0700">
+    <title>คู่ข่าวออนทัวร์</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211030000 +0700" stop="20261211040000 +0700">
+    <title>ชีวิตสัตว์มหัศจรรย์ The Wonderful Animals</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211040000 +0700" stop="20261211043000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211043000 +0700" stop="20261211050000 +0700">
+    <title>วิถีอิสลาม</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211050000 +0700" stop="20261211060000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211060000 +0700" stop="20261211063000 +0700">
+    <title>แปลกแต่จริง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211063000 +0700" stop="20261211070000 +0700">
+    <title>ท่องหล้าน่านฟ้าจีน</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211070000 +0700" stop="20261211080000 +0700">
+    <title>9 ข่าวเช้า</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211080000 +0700" stop="20261211080100 +0700">
+    <title>เคารพธงชาติ 08.00 น.</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211080100 +0700" stop="20261211083000 +0700">
+    <title>9 ข่าวเช้า (ต่อ)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211083000 +0700" stop="20261211083500 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211083500 +0700" stop="20261211090000 +0700">
+    <title>9 World News</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211090000 +0700" stop="20261211092500 +0700">
+    <title>แปลกแต่จริง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211092500 +0700" stop="20261211095500 +0700">
+    <title>นาทีลงทุน</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211095500 +0700" stop="20261211100000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211100000 +0700" stop="20261211100500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211100500 +0700" stop="20261211103000 +0700">
+    <title>Money Daily</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211103000 +0700" stop="20261211110000 +0700">
+    <title>9 พุทธคุณ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211110000 +0700" stop="20261211110500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211110500 +0700" stop="20261211113000 +0700">
+    <title>ซดให้ดู มูให้ปัง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211113000 +0700" stop="20261211120000 +0700">
+    <title>ไนน์เอ็นเตอร์เทน</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211120000 +0700" stop="20261211130000 +0700">
+    <title>9 ข่าวเที่ยง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211130000 +0700" stop="20261211130500 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211130500 +0700" stop="20261211135000 +0700">
+    <title>บ่ายนี้มีคำตอบ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211135000 +0700" stop="20261211140000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211140000 +0700" stop="20261211140500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211140500 +0700" stop="20261211150000 +0700">
+    <title>ยอดคนเภสัชกร</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211150000 +0700" stop="20261211150500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211150500 +0700" stop="20261211161500 +0700">
+    <title>คุยโขมง บ่าย 3 โมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211161500 +0700" stop="20261211171500 +0700">
+    <title>ZABB TODAY (แซ่บทูเดย์)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211171500 +0700" stop="20261211180000 +0700">
+    <title>เรื่องพลบค่ำ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211180000 +0700" stop="20261211180100 +0700">
+    <title>เคารพธงชาติ 18.00 น.</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211180100 +0700" stop="20261211181500 +0700">
+    <title>เรื่องพลบค่ำ (ต่อ)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211181500 +0700" stop="20261211190000 +0700">
+    <title>ตกมันส์บันเทิง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211190000 +0700" stop="20261211203000 +0700">
+    <title>9 ข่าวค่ำ</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211203000 +0700" stop="20261211213000 +0700">
+    <title>เทปบันทึกภาพ การแสดงดนตรีศักดิ์สิทธิ์ A Royal Requiem Music in Memory and Prayers</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211213000 +0700" stop="20261211220000 +0700">
+    <title>คับข่าว 9</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211220000 +0700" stop="20261211220500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211220500 +0700" stop="20261211222500 +0700">
+    <title>คับข่าว 9 (ต่อ)</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211222500 +0700" stop="20261211223000 +0700">
+    <title>Shop Mania</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211223000 +0700" stop="20261211230000 +0700">
+    <title>สวัสดีชาวโลก</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211230000 +0700" stop="20261211230500 +0700">
+    <title>ข่าวต้นชั่วโมง</title>
+    <desc>-</desc>
+  </programme>
+  <programme channel="ch0000000000100001163" start="20261211230500 +0700" stop="20261211235959 +0700">
     <title>เล่ห์ร้ายทนายอัจฉริยะ</title>
     <desc>-</desc>
   </programme>
@@ -16472,6 +17225,242 @@
     <desc>เซลล์สวยบอกต่อ ยอด Followers ครึ่งล้าน</desc>
   </programme>
   <programme channel="ch0000000000100001171" start="20261209233000 +0700" stop="20261209235959 +0700">
+    <title>World Sports +</title>
+    <desc>รายการกีฬา</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210000000 +0700" stop="20261210003000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210003000 +0700" stop="20261210013000 +0700">
+    <title>คุยข้ามช็อต Exclusive Talk</title>
+    <desc>รายการข่าว ที่จะคุยเรื่องเด่นประเด็นใหญ่ มองให้ชัดทุกช็อต</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210013000 +0700" stop="20261210020000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210020000 +0700" stop="20261210023000 +0700">
+    <title>ทันโลก Express</title>
+    <desc>ทันทุกเหตุการณ์สำคัญจากทุกมุมโลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210023000 +0700" stop="20261210030000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210030000 +0700" stop="20261210033000 +0700">
+    <title>มองมุมใหม่ Bird's Eye View</title>
+    <desc>รายการท่องเที่ยวที่จะพาคุณไปสัมผัสประเทศไทยที่ให้เห็น ความงาม ของทัศนียภาพ จากมุมสูงที่ใครหลายคนอาจ ไม่เคยเห็นมาก่อน</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210033000 +0700" stop="20261210040000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210040000 +0700" stop="20261210050000 +0700">
+    <title>เปิดตำนานกับเผ่าทอง ทองเจือ</title>
+    <desc>เรียนรู้วัฒนธรรม ย้อนรอยประวัติศาสตร์ ไปกับอาจารย์เผ่าทอง</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210050000 +0700" stop="20261210053000 +0700">
+    <title>สุขภาพดี ชีวิตมีสุข</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210053000 +0700" stop="20261210060000 +0700">
+    <title>มองมุมใหม่ Bird's Eye View</title>
+    <desc>รายการท่องเที่ยวที่จะพาคุณไปสัมผัสประเทศไทยที่ให้เห็น ความงาม ของทัศนียภาพ จากมุมสูงที่ใครหลายคนอาจ ไม่เคยเห็นมาก่อน</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210060000 +0700" stop="20261210061500 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210061500 +0700" stop="20261210074500 +0700">
+    <title>จับข่าวคุย</title>
+    <desc>รายการข่าวสาระความรู้ที่เข้าใจง่ายดูสนุก และเป็นกันเองกับทุกกระแสข่าวใกล้ตัว</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210074500 +0700" stop="20261210081500 +0700">
+    <title>ทันโลก Express</title>
+    <desc>ทันทุกเหตุการณ์สำคัญจากทุกมุมโลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210081500 +0700" stop="20261210082500 +0700">
+    <title>Happy Shopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210082500 +0700" stop="20261210093000 +0700">
+    <title>โชว์ข่าวเช้านี้</title>
+    <desc>โชว์ชัดทุกเรื่องราวทุกข่าวสาร</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210093000 +0700" stop="20261210110500 +0700">
+    <title>เปิดโต๊ะข่าว</title>
+    <desc>รายการข่าวคุยประเด็นที่อยู่ในกระแส</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210110500 +0700" stop="20261210125000 +0700">
+    <title>เที่ยงทันข่าว</title>
+    <desc>เกาะติดข่าวสำคัญ รายงานสดจากพื้นที่ทันทุกเหตุการณ์</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210125000 +0700" stop="20261210130000 +0700">
+    <title>Happy Shopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210130000 +0700" stop="20261210140500 +0700">
+    <title>Sport Corner</title>
+    <desc>รายการข่าวกีฬา เจาะลึกเบื้องหน้าเบื้องหลังวงการกีฬา</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210140500 +0700" stop="20261210150500 +0700">
+    <title>World Sports +</title>
+    <desc>รายการกีฬา</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210150500 +0700" stop="20261210153500 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210153500 +0700" stop="20261210170000 +0700">
+    <title>จับข่าวคุย</title>
+    <desc>รายการข่าวสาระความรู้ที่เข้าใจง่ายดูสนุก และเป็นกันเองกับทุกกระแสข่าวใกล้ตัว</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210170000 +0700" stop="20261210180000 +0700">
+    <title>คุยข้ามช็อต Exclusive Talk</title>
+    <desc>รายการข่าว ที่จะคุยเรื่องเด่นประเด็นใหญ่ มองให้ชัดทุกช็อต</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210180000 +0700" stop="20261210201500 +0700">
+    <title>เข้มข่าวค่ำ ช่วง 1</title>
+    <desc>เกาะติดทุกสถานการณ์เจาะลึกเข้มข้นมากขึ้นรายงานสดจากพื้นที่โดยทีมผู้สื่อข่าวภาคสนาม</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210201500 +0700" stop="20261210203000 +0700">
+    <title>ข่าวในพระราชสำนัก</title>
+    <desc>ข่าวในพระราชสำนัก</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210203000 +0700" stop="20261210213000 +0700">
+    <title>เข้มข่าวค่ำ ช่วง 2</title>
+    <desc>เกาะติดทุกสถานการณ์เจาะลึกเข้มข้นมากขึ้นรายงานสดจากพื้นที่โดยทีมผู้สื่อข่าวภาคสนาม</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210213000 +0700" stop="20261210220000 +0700">
+    <title>เข้มข่าวค่ำ Spotlight</title>
+    <desc>เกาะติดทุกสถานการณ์เจาะลึกเข้มข้นมากขึ้นรายงานสดจากพื้นที่โดยทีมผู้สื่อข่าวภาคสนาม</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210220000 +0700" stop="20261210230000 +0700">
+    <title>Hola Laliga</title>
+    <desc>จับประเด็นพร้อมนำเสนอเรื่องราวเป็นสีสันของฟุตบอลลาลีกาลีกของสเปน</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210230000 +0700" stop="20261210233000 +0700">
+    <title>Auto Like TV</title>
+    <desc>รายการยานยนต์เพื่อคนนำสมัย แค่คลิกไลค์ ใจคุณก็รักรถ</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261210233000 +0700" stop="20261210235959 +0700">
+    <title>World Sports +</title>
+    <desc>รายการกีฬา</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211000000 +0700" stop="20261211003000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211003000 +0700" stop="20261211013000 +0700">
+    <title>คุยข้ามช็อต Exclusive Talk</title>
+    <desc>รายการข่าว ที่จะคุยเรื่องเด่นประเด็นใหญ่ มองให้ชัดทุกช็อต</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211013000 +0700" stop="20261211020000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211020000 +0700" stop="20261211023000 +0700">
+    <title>ทันโลก Express</title>
+    <desc>ทันทุกเหตุการณ์สำคัญจากทุกมุมโลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211023000 +0700" stop="20261211030000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211030000 +0700" stop="20261211033000 +0700">
+    <title>มองมุมใหม่ Bird's Eye View</title>
+    <desc>รายการท่องเที่ยวที่จะพาคุณไปสัมผัสประเทศไทยที่ให้เห็น ความงาม ของทัศนียภาพ จากมุมสูงที่ใครหลายคนอาจ ไม่เคยเห็นมาก่อน</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211033000 +0700" stop="20261211040000 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211040000 +0700" stop="20261211050000 +0700">
+    <title>เปิดตำนานกับเผ่าทอง ทองเจือ</title>
+    <desc>เรียนรู้วัฒนธรรม ย้อนรอยประวัติศาสตร์ ไปกับอาจารย์เผ่าทอง</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211050000 +0700" stop="20261211053000 +0700">
+    <title>สุขภาพดี ชีวิตมีสุข</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211053000 +0700" stop="20261211060000 +0700">
+    <title>มองมุมใหม่ Bird's Eye View</title>
+    <desc>รายการท่องเที่ยวที่จะพาคุณไปสัมผัสประเทศไทยที่ให้เห็น ความงาม ของทัศนียภาพ จากมุมสูงที่ใครหลายคนอาจ ไม่เคยเห็นมาก่อน</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211060000 +0700" stop="20261211061500 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211061500 +0700" stop="20261211074500 +0700">
+    <title>จับข่าวคุย</title>
+    <desc>รายการข่าวสาระความรู้ที่เข้าใจง่ายดูสนุก และเป็นกันเองกับทุกกระแสข่าวใกล้ตัว</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211074500 +0700" stop="20261211081500 +0700">
+    <title>ทันโลก Express</title>
+    <desc>ทันทุกเหตุการณ์สำคัญจากทุกมุมโลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211081500 +0700" stop="20261211082500 +0700">
+    <title>Happy Shopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211082500 +0700" stop="20261211093000 +0700">
+    <title>โชว์ข่าวเช้านี้</title>
+    <desc>โชว์ชัดทุกเรื่องราวทุกข่าวสาร</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211093000 +0700" stop="20261211110500 +0700">
+    <title>เปิดโต๊ะข่าว</title>
+    <desc>รายการข่าวคุยประเด็นที่อยู่ในกระแส</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211110500 +0700" stop="20261211125000 +0700">
+    <title>เที่ยงทันข่าว</title>
+    <desc>เกาะติดข่าวสำคัญ รายงานสดจากพื้นที่ทันทุกเหตุการณ์</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211125000 +0700" stop="20261211130000 +0700">
+    <title>Happy Shopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211130000 +0700" stop="20261211140500 +0700">
+    <title>Sport Corner</title>
+    <desc>รายการข่าวกีฬา เจาะลึกเบื้องหน้าเบื้องหลังวงการกีฬา</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211140500 +0700" stop="20261211150500 +0700">
+    <title>World Sports +</title>
+    <desc>รายการกีฬา</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211150500 +0700" stop="20261211153500 +0700">
+    <title>iShopping</title>
+    <desc>รายการขายสินค้า</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211153500 +0700" stop="20261211170000 +0700">
+    <title>จับข่าวคุย</title>
+    <desc>รายการข่าวสาระความรู้ที่เข้าใจง่ายดูสนุก และเป็นกันเองกับทุกกระแสข่าวใกล้ตัว</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211170000 +0700" stop="20261211180000 +0700">
+    <title>คุยข้ามช็อต Exclusive Talk</title>
+    <desc>รายการข่าว ที่จะคุยเรื่องเด่นประเด็นใหญ่ มองให้ชัดทุกช็อต</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211180000 +0700" stop="20261211201500 +0700">
+    <title>เข้มข่าวค่ำ ช่วง 1</title>
+    <desc>เกาะติดทุกสถานการณ์เจาะลึกเข้มข้นมากขึ้นรายงานสดจากพื้นที่โดยทีมผู้สื่อข่าวภาคสนาม</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211201500 +0700" stop="20261211203000 +0700">
+    <title>ข่าวในพระราชสำนัก</title>
+    <desc>ข่าวในพระราชสำนัก</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211203000 +0700" stop="20261211213000 +0700">
+    <title>เข้มข่าวค่ำ ช่วง 2</title>
+    <desc>เกาะติดทุกสถานการณ์เจาะลึกเข้มข้นมากขึ้นรายงานสดจากพื้นที่โดยทีมผู้สื่อข่าวภาคสนาม</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211213000 +0700" stop="20261211220000 +0700">
+    <title>เข้มข่าวค่ำ Spotlight</title>
+    <desc>เกาะติดทุกสถานการณ์เจาะลึกเข้มข้นมากขึ้นรายงานสดจากพื้นที่โดยทีมผู้สื่อข่าวภาคสนาม</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211220000 +0700" stop="20261211230000 +0700">
+    <title>Final Call</title>
+    <desc>พูดคุยวิเคราะห์ก่อนเกมแบบ แสบๆ คันๆ มันส์ถึงเครื่องกับป๊อป วีระพล และนิหน่า สุฐิตา</desc>
+  </programme>
+  <programme channel="ch0000000000100001171" start="20261211230000 +0700" stop="20261211235959 +0700">
     <title>World Sports +</title>
     <desc>รายการกีฬา</desc>
   </programme>
@@ -29651,8 +30640,8 @@
     <desc>A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209200000 +0700" stop="20261209210000 +0700">
-    <title>NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209210000 +0700" stop="20261209213000 +0700">
     <title>News Live</title>
@@ -29663,8 +30652,8 @@
     <desc>Iran's Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209220000 +0700" stop="20261209230000 +0700">
-    <title>NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261209230000 +0700" stop="20261209233000 +0700">
     <title>News Live</title>
@@ -29675,8 +30664,8 @@
     <desc>Distant weather warnings are now full-on alerts in Bangladesh as it faces the brutal impact of climate change.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261210000000 +0700" stop="20261210003000 +0700">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261210003000 +0700" stop="20261210010000 +0700">
     <title>Inside Story</title>
@@ -34665,6 +35654,114 @@
     <desc>เรื่องดีมีสุข</desc>
   </programme>
   <programme channel="ch0000000000100001360" start="20261209231500 +0700" stop="20261210000000 +0700">
+    <title>อัศจรรย์บันลือโลก</title>
+    <desc>อัศจรรย์บันลือโลก</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210000000 +0700" stop="20261210002500 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210002500 +0700" stop="20261210060000 +0700">
+    <title>หนุมาน สงครามมหาเทพ</title>
+    <desc>หนุมาน สงครามมหาเทพ</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210060000 +0700" stop="20261210061000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210061000 +0700" stop="20261210081000 +0700">
+    <title>ข่าวมีคม</title>
+    <desc>ข่าวมีคม</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210081000 +0700" stop="20261210082000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210082000 +0700" stop="20261210100000 +0700">
+    <title>เช้าข่าวเข้ม</title>
+    <desc>เช้าข่าวเข้ม</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210100000 +0700" stop="20261210101000 +0700">
+    <title>amado shopping</title>
+    <desc>amado shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210101000 +0700" stop="20261210105500 +0700">
+    <title>เรื่องลับมาก</title>
+    <desc>เรื่องลับมาก</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210105500 +0700" stop="20261210112000 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210112000 +0700" stop="20261210135000 +0700">
+    <title>Top ข่าวเที่ยง</title>
+    <desc>Top ข่าวเที่ยง</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210135000 +0700" stop="20261210140000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210140000 +0700" stop="20261210145500 +0700">
+    <title>ลึกจริงเศรษฐกิจ : Top Biz Insight</title>
+    <desc>ลึกจริงเศรษฐกิจ : Top Biz Insight</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210145500 +0700" stop="20261210150500 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210150500 +0700" stop="20261210154500 +0700">
+    <title>Top News Talk</title>
+    <desc>Top News Talk</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210154500 +0700" stop="20261210161000 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210161000 +0700" stop="20261210175000 +0700">
+    <title>เจาะข่าวร้อน</title>
+    <desc>เจาะข่าวร้อน</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210175000 +0700" stop="20261210180000 +0700">
+    <title>JKN Hi Shopping</title>
+    <desc>JKN Hi Shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210180000 +0700" stop="20261210181000 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210181000 +0700" stop="20261210195000 +0700">
+    <title>ข่าวเป็นข่าว</title>
+    <desc>ข่าวเป็นข่าว</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210195000 +0700" stop="20261210200000 +0700">
+    <title>TVD TV Direct</title>
+    <desc>TVD TV Direct</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210200000 +0700" stop="20261210201500 +0700">
+    <title>ข่าวในพระราชสำนัก</title>
+    <desc>ข่าวในพระราชสำนัก</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210201500 +0700" stop="20261210221000 +0700">
+    <title>เล่าข่าวข้น</title>
+    <desc>เล่าข่าวข้น</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210221000 +0700" stop="20261210222000 +0700">
+    <title>amado shopping</title>
+    <desc>amado shopping</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210222000 +0700" stop="20261210230000 +0700">
+    <title>Top News Talk</title>
+    <desc>Top News Talk</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210230000 +0700" stop="20261210230500 +0700">
+    <title>พยากรณ์อากาศ</title>
+    <desc>พยากรณ์อากาศ</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210230500 +0700" stop="20261210231500 +0700">
+    <title>เรื่องดีมีสุข</title>
+    <desc>เรื่องดีมีสุข</desc>
+  </programme>
+  <programme channel="ch0000000000100001360" start="20261210231500 +0700" stop="20261211000000 +0700">
     <title>อัศจรรย์บันลือโลก</title>
     <desc>อัศจรรย์บันลือโลก</desc>
   </programme>
@@ -42878,6 +43975,176 @@
     <title lang="th">รีรัน: ลพบุรี ซิตี้ พบ นครราชสีมา มาสด้า เอฟซี</title>
     <title lang="en">RERUN: Lopburi City vs Nakhon Ratchasima Mazda FC</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261208000000 +0700" stop="20261208180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 ขอนแก่น เอฟซี พบ สุโขทัย (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:00 Khonkaen FC vs Sukhothai (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261208180000 +0700" stop="20261208200000 +0700">
+    <title lang="th">LIVE: ขอนแก่น เอฟซี พบ สุโขทัย (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Khonkaen FC vs Sukhothai (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261208200000 +0700" stop="20261208235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261209000000 +0700" stop="20261209180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 มหาสารคาม ซีซี พบ สิงห์ เชียงราย ยูไนเต็ด (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:00 Mahasarakham CC vs Singha Chiangrai United (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261209180000 +0700" stop="20261209200000 +0700">
+    <title lang="th">LIVE: มหาสารคาม ซีซี พบ สิงห์ เชียงราย ยูไนเต็ด (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Mahasarakham CC vs Singha Chiangrai United (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261209200000 +0700" stop="20261209235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261210000000 +0700" stop="20261210235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261211000000 +0700" stop="20261211235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261208000000 +0700" stop="20261208183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 พิจิตร 2025 พบ ชลบุรี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:30 Phichit 2025 vs Chonburi (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261208183000 +0700" stop="20261208203000 +0700">
+    <title lang="th">LIVE: พิจิตร 2025 พบ ชลบุรี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Phichit 2025 vs Chonburi (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261208203000 +0700" stop="20261208235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261209000000 +0700" stop="20261209180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 สงขลา พบ ปัตตานี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:00 Songkhla vs Pattani (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261209180000 +0700" stop="20261209200000 +0700">
+    <title lang="th">LIVE: สงขลา พบ ปัตตานี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Songkhla vs Pattani (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261209200000 +0700" stop="20261209235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261210000000 +0700" stop="20261210235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002092" start="20261211000000 +0700" stop="20261211235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002093" start="20261208000000 +0700" stop="20261208235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002093" start="20261209000000 +0700" stop="20261209190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 ขอนแก่น ยูไนเต็ด พบ ศรีสะเกษ (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 19:00 Khonkaen United vs Sisaket (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002093" start="20261209190000 +0700" stop="20261209210000 +0700">
+    <title lang="th">LIVE: ขอนแก่น ยูไนเต็ด พบ ศรีสะเกษ (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Khonkaen United vs Sisaket (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002093" start="20261209210000 +0700" stop="20261209235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002093" start="20261210000000 +0700" stop="20261210235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002093" start="20261211000000 +0700" stop="20261211235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261208000000 +0700" stop="20261208235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261209000000 +0700" stop="20261209183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 นครปฐม พบ อยุธยา (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:30 Nakhon Pathom vs Ayutthaya (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261209183000 +0700" stop="20261209203000 +0700">
+    <title lang="th">LIVE: นครปฐม พบ อยุธยา (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Nakhon Pathom vs Ayutthaya (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261209203000 +0700" stop="20261209235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261210000000 +0700" stop="20261210235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261211000000 +0700" stop="20261211235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261208000000 +0700" stop="20261208235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261209000000 +0700" stop="20261209183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 หนองบัว พิชญ พบ อุทัยธานี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:30 Nongbua Pitchaya vs Uthai Thani (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261209183000 +0700" stop="20261209203000 +0700">
+    <title lang="th">LIVE: หนองบัว พิชญ พบ อุทัยธานี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Nongbua Pitchaya vs Uthai Thani (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261209203000 +0700" stop="20261209235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261210000000 +0700" stop="20261210235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002095" start="20261211000000 +0700" stop="20261211235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
   </programme>
   <programme channel="ch0000000000100002171" start="20261207220000 +0700" stop="20261208000000 +0700">
     <title>PL Match: Coventry (H) 26/27</title>
