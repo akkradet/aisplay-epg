@@ -360,11 +360,6 @@
     <display-name lang="en">PLAY SPORTS BUNDESLIGA 526</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
   </channel>
-  <channel id="ch0000000000100002751">
-    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 527</display-name>
-    <display-name lang="en">PLAY SPORTS BUNDESLIGA 527</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
-  </channel>
   <channel id="ch0000000000100002401">
     <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 551</display-name>
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
@@ -49453,51 +49448,6 @@
     <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100002742" start="20261214000000 +0700" stop="20261215000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261210000000 +0700" stop="20261211000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261211000000 +0700" stop="20261212000000 +0700">
-    <title lang="th">เริ่มเวลา 00:30 น. มักเดบวร์ก พบ เนิร์นแบร์ก</title>
-    <title lang="en">Kick Off 12:30AM: 1. FC Magdeburg vs 1. FC Nuernberg</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261212000000 +0700" stop="20261212003000 +0700">
-    <title lang="th">เริ่มเวลา 00:30 น. มักเดบวร์ก พบ เนิร์นแบร์ก</title>
-    <title lang="en">Kick Off 12:30AM: 1. FC Magdeburg vs 1. FC Nuernberg</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261212003000 +0700" stop="20261212023000 +0700">
-    <title lang="th">LIVE: มักเดบวร์ก พบ เนิร์นแบร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 15)</title>
-    <title lang="en">LIVE: 1. FC Magdeburg vs 1. FC Nuernberg (Bundesliga 2 - Matchday 15)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261212023000 +0700" stop="20261213000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261213000000 +0700" stop="20261213193000 +0700">
-    <title lang="th">เริ่มเวลา 19:30 น. กรอยเทอร์ เฟือร์ธ พบ โวล์ฟสบวร์ก</title>
-    <title lang="en">Kick Off 7:30PM: SpVgg Greuther Furth vs VfL Wolfsburg</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261213193000 +0700" stop="20261213213000 +0700">
-    <title lang="th">LIVE: กรอยเทอร์ เฟือร์ธ พบ โวล์ฟสบวร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 15)</title>
-    <title lang="en">LIVE: SpVgg Greuther Furth vs VfL Wolfsburg (Bundesliga 2 - Matchday 15)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261213213000 +0700" stop="20261214000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002751" start="20261214000000 +0700" stop="20261215000000 +0700">
     <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
     <title lang="en">No Broadcast</title>
     <category>Sports</category>
