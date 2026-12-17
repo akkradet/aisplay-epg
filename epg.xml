@@ -360,11 +360,6 @@
     <display-name lang="en">PLAY SPORTS PGA Tour 561</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
   </channel>
-  <channel id="ch0000000000100002521">
-    <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 562</display-name>
-    <display-name lang="en">PLAY SPORTS PGA Tour 562</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
-  </channel>
   <channel id="ch0000000000100002525">
     <display-name lang="th">เพลย์สปอร์ต แอลพีจีเอ ทัวร์ 566</display-name>
     <display-name lang="en">PLAY SPORTS LPGA Tour 566</display-name>
@@ -414,6 +409,11 @@
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 652</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
+  </channel>
+  <channel id="ch0000000000100002091">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116133807088672.png"/>
   </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
@@ -41183,6 +41183,46 @@
     <title lang="en">RERUN: Singha Chiangrai United vs FC Mahasarakham</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002091" start="20261216000000 +0700" stop="20261216235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261217000000 +0700" stop="20261217180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 จันทบุรี พบ พิจิตร 2025 (Chang FA Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 18:00 Chanthaburi vs Phichit 2025 (Chang FA Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261217180000 +0700" stop="20261217200000 +0700">
+    <title lang="th">LIVE: จันทบุรี พบ พิจิตร 2025 (Chang FA Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Chanthaburi vs Phichit 2025 (Chang FA Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261217200000 +0700" stop="20261217235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261218000000 +0700" stop="20261218235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261219000000 +0700" stop="20261219183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 สิงห์ เชียงราย ยูไนเต็ด พบ ราษีไศล (T1 - สัปดาห์ที่ 13)</title>
+    <title lang="en">Kick Off 18:30 Singha Chiangrai United vs Rasisalai (T1 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261219183000 +0700" stop="20261219203000 +0700">
+    <title lang="th">LIVE: สิงห์ เชียงราย ยูไนเต็ด พบ ราษีไศล (T1 - สัปดาห์ที่ 13)</title>
+    <title lang="en">LIVE: Singha Chiangrai United vs Rasisalai (T1 - Matchday 13)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261219203000 +0700" stop="20261219235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
   <programme channel="ch0000000000100002171" start="20261215233000 +0700" stop="20261216000000 +0700">
     <title>U18s Highlights: Leeds (A) 26/27</title>
     <desc>Highlights of the U18s game against Leeds United.</desc>
@@ -43416,31 +43456,6 @@
     <title lang="th">แคดิลแลค แชมเปียนชิป ไฮไลต์ รอบสุดท้าย</title>
     <title lang="en">Cadillac Championship Highlights Final</title>
     <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002521" start="20261215000000 +0700" stop="20261216000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002521" start="20261216000000 +0700" stop="20261217000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002521" start="20261217000000 +0700" stop="20261218000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002521" start="20261218000000 +0700" stop="20261219000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002521" start="20261219000000 +0700" stop="20261220000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100002525" start="20261215235500 +0700" stop="20261216001500 +0700">
     <title lang="th">ช็อปไรต์ แอลพีจีเอ คลาสสิก พรีเซนเต็ด บาย เอเซอร์ ไฮไลต์ รอบ 2</title>
