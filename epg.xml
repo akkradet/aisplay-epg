@@ -345,11 +345,6 @@
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116104324088609.png"/>
   </channel>
-  <channel id="ch0000000000100002402">
-    <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 552</display-name>
-    <display-name lang="en">PLAY SPORTS BASKETBALL 552</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116104324088609.png"/>
-  </channel>
   <channel id="ch0000000000100002191">
     <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 556</display-name>
     <display-name lang="en">PLAY SPORTS NFL 556</display-name>
@@ -20175,84 +20170,84 @@
     <title>Wars and Disasters: We Will Survive Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219050000 +0700" stop="20261219051300 +0700">
-    <title>Art Lounge: Lights, Camera,Yakutia! Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219051300 +0700" stop="20261219053000 +0700">
-    <title>Art Lounge: Lights, Camera,Yakutia! Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219053000 +0700" stop="20261219054200 +0700">
+  <programme channel="ch0000000000100001190" start="20261219050000 +0700" stop="20261219051200 +0700">
     <title>Historical Files: The Unknown Cold War. Secret Battles Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219054200 +0700" stop="20261219060000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219051200 +0700" stop="20261219053000 +0700">
     <title>Historical Files: The Unknown Cold War. Secret Battles Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219060000 +0700" stop="20261219061300 +0700">
+  <programme channel="ch0000000000100001190" start="20261219053000 +0700" stop="20261219054300 +0700">
     <title>Wars and Disasters: Callsign "Bridge" Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219061300 +0700" stop="20261219063000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219054300 +0700" stop="20261219060000 +0700">
     <title>Wars and Disasters: Callsign "Bridge" Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219063000 +0700" stop="20261219064200 +0700">
+  <programme channel="ch0000000000100001190" start="20261219060000 +0700" stop="20261219061200 +0700">
     <title>Discovering Russia: Russia: 85 Adventures Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219064200 +0700" stop="20261219070000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219061200 +0700" stop="20261219063000 +0700">
     <title>Discovering Russia: Russia: 85 Adventures Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219070000 +0700" stop="20261219070900 +0700">
+  <programme channel="ch0000000000100001190" start="20261219063000 +0700" stop="20261219063900 +0700">
     <title>Discovering Russia: Russia: 85 Adventures Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219070900 +0700" stop="20261219073000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219063900 +0700" stop="20261219070000 +0700">
     <title>Discovering Russia: Russia: 85 Adventures Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219073000 +0700" stop="20261219074200 +0700">
+  <programme channel="ch0000000000100001190" start="20261219070000 +0700" stop="20261219071200 +0700">
     <title>Wars and Disasters: To End The War... Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219074200 +0700" stop="20261219080000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219071200 +0700" stop="20261219073000 +0700">
     <title>Wars and Disasters: To End The War... Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219080000 +0700" stop="20261219081200 +0700">
+  <programme channel="ch0000000000100001190" start="20261219073000 +0700" stop="20261219074200 +0700">
     <title>Wars and Disasters: To End The War... Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219081200 +0700" stop="20261219083000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219074200 +0700" stop="20261219080000 +0700">
     <title>Wars and Disasters: To End The War... Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219083000 +0700" stop="20261219084000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219080000 +0700" stop="20261219081000 +0700">
     <title>The Big Picture: Is The Earth Under Stress? Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219084000 +0700" stop="20261219090000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219081000 +0700" stop="20261219083000 +0700">
     <title>The Big Picture: Is The Earth Under Stress? Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219090000 +0700" stop="20261219091300 +0700">
+  <programme channel="ch0000000000100001190" start="20261219083000 +0700" stop="20261219084300 +0700">
     <title>Wars and Disasters: The Man Who Clears The Way Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219091300 +0700" stop="20261219093000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219084300 +0700" stop="20261219090000 +0700">
     <title>Wars and Disasters: The Man Who Clears The Way Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219093000 +0700" stop="20261219094200 +0700">
-    <title>My Life, My Way: Why I Moved To Russia Part 1</title>
+  <programme channel="ch0000000000100001190" start="20261219090000 +0700" stop="20261219091200 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219094200 +0700" stop="20261219100000 +0700">
-    <title>My Life, My Way: Why I Moved To Russia Part 2</title>
+  <programme channel="ch0000000000100001190" start="20261219091200 +0700" stop="20261219093000 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219093000 +0700" stop="20261219094400 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219094400 +0700" stop="20261219100000 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 4</title>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001190" start="20261219100000 +0700" stop="20261219101200 +0700">
@@ -20359,68 +20354,68 @@
     <title>Wars and Disasters: The Man Who Clears The Way Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219163000 +0700" stop="20261219164300 +0700">
+  <programme channel="ch0000000000100001190" start="20261219163000 +0700" stop="20261219164200 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219164200 +0700" stop="20261219170000 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219170000 +0700" stop="20261219171400 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219171400 +0700" stop="20261219173000 +0700">
+    <title>My Life, My Way: Goal Beyond Life. Mikhail Kovalchuk Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219173000 +0700" stop="20261219174300 +0700">
     <title>People's Problems: America's Last Free Place Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219164300 +0700" stop="20261219170000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219174300 +0700" stop="20261219180000 +0700">
     <title>People's Problems: America's Last Free Place Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219170000 +0700" stop="20261219171300 +0700">
+  <programme channel="ch0000000000100001190" start="20261219180000 +0700" stop="20261219181300 +0700">
     <title>People's Problems: America's Last Free Place Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219171300 +0700" stop="20261219173000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219181300 +0700" stop="20261219183000 +0700">
     <title>People's Problems: America's Last Free Place Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219173000 +0700" stop="20261219174400 +0700">
+  <programme channel="ch0000000000100001190" start="20261219183000 +0700" stop="20261219184400 +0700">
     <title>Wars and Disasters: We Will Survive Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219174400 +0700" stop="20261219180000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219184400 +0700" stop="20261219190000 +0700">
     <title>Wars and Disasters: We Will Survive Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219180000 +0700" stop="20261219181300 +0700">
+  <programme channel="ch0000000000100001190" start="20261219190000 +0700" stop="20261219191300 +0700">
     <title>Wars and Disasters: We Will Survive Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219181300 +0700" stop="20261219183000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219191300 +0700" stop="20261219193000 +0700">
     <title>Wars and Disasters: We Will Survive Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219183000 +0700" stop="20261219184300 +0700">
+  <programme channel="ch0000000000100001190" start="20261219193000 +0700" stop="20261219194300 +0700">
     <title>Art Lounge: Lights, Camera,Yakutia! Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219184300 +0700" stop="20261219190000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219194300 +0700" stop="20261219200000 +0700">
     <title>Art Lounge: Lights, Camera,Yakutia! Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219190000 +0700" stop="20261219191200 +0700">
+  <programme channel="ch0000000000100001190" start="20261219200000 +0700" stop="20261219201200 +0700">
     <title>Historical Files: The Unknown Cold War. Secret Battles Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219191200 +0700" stop="20261219193000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219201200 +0700" stop="20261219203000 +0700">
     <title>Historical Files: The Unknown Cold War. Secret Battles Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219193000 +0700" stop="20261219194200 +0700">
-    <title>Discovering Russia: Russia: 85 Adventures Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219194200 +0700" stop="20261219200000 +0700">
-    <title>Discovering Russia: Russia: 85 Adventures Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219200000 +0700" stop="20261219200900 +0700">
-    <title>Discovering Russia: Russia: 85 Adventures Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219200900 +0700" stop="20261219203000 +0700">
-    <title>Discovering Russia: Russia: 85 Adventures Part 4</title>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001190" start="20261219203000 +0700" stop="20261219204200 +0700">
@@ -20439,44 +20434,44 @@
     <title>Wars and Disasters: To End The War... Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219213000 +0700" stop="20261219214000 +0700">
-    <title>The Big Picture: Is The Earth Under Stress? Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219214000 +0700" stop="20261219220000 +0700">
-    <title>The Big Picture: Is The Earth Under Stress? Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219220000 +0700" stop="20261219221200 +0700">
+  <programme channel="ch0000000000100001190" start="20261219213000 +0700" stop="20261219214200 +0700">
     <title>My Life, My Way: Why I Moved To Russia Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219221200 +0700" stop="20261219223000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219214200 +0700" stop="20261219220000 +0700">
     <title>My Life, My Way: Why I Moved To Russia Part 2</title>
     <category>Documentary</category>
   </programme>
+  <programme channel="ch0000000000100001190" start="20261219220000 +0700" stop="20261219221000 +0700">
+    <title>The Big Picture: Is The Earth Under Stress? Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219221000 +0700" stop="20261219223000 +0700">
+    <title>The Big Picture: Is The Earth Under Stress? Part 2</title>
+    <category>Documentary</category>
+  </programme>
   <programme channel="ch0000000000100001190" start="20261219223000 +0700" stop="20261219224300 +0700">
-    <title>Meeting With Nature: Tundra Wonder Mums Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219224300 +0700" stop="20261219230000 +0700">
-    <title>Meeting With Nature: Tundra Wonder Mums Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261219230000 +0700" stop="20261219231300 +0700">
     <title>My Life, My Way: The Legacy Of St. Herman Of Alaska Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219231300 +0700" stop="20261219233000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219224300 +0700" stop="20261219230000 +0700">
     <title>My Life, My Way: The Legacy Of St. Herman Of Alaska Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219233000 +0700" stop="20261219234400 +0700">
+  <programme channel="ch0000000000100001190" start="20261219230000 +0700" stop="20261219231400 +0700">
     <title>Wars and Disasters: Duty Bound Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261219234400 +0700" stop="20261220000000 +0700">
+  <programme channel="ch0000000000100001190" start="20261219231400 +0700" stop="20261219233000 +0700">
     <title>Wars and Disasters: Duty Bound Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219233000 +0700" stop="20261219234500 +0700">
+    <title>Wars and Disasters: Duty Bound Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261219234500 +0700" stop="20261220000000 +0700">
+    <title>Wars and Disasters: Duty Bound Part 4</title>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001191" start="20261215233600 +0700" stop="20261216002400 +0700">
@@ -27787,20 +27782,20 @@
     <desc>A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261216200000 +0700" stop="20261216210000 +0700">
-    <title>NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261216210000 +0700" stop="20261216213000 +0700">
     <title>News Live</title>
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261216213000 +0700" stop="20261216220000 +0700">
-    <title>Talk to Al Jazeera: Fuad Hussein</title>
-    <desc>Iraqi Foreign Minister: Baghdad is balancing relationships with the U.S. and Iran, while safeguarding its own sovereignty.</desc>
+    <title>Talk to Al Jazeera: Haitham Al Ghais</title>
+    <desc>OPEC's chief says the group can help stabilize oil markets after a volatile year.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261216220000 +0700" stop="20261216230000 +0700">
-    <title>NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261216230000 +0700" stop="20261216233000 +0700">
     <title>News Live</title>
@@ -27811,8 +27806,8 @@
     <desc>A look at how the fight between saving the planet and growing our economies has become humanity's biggest challenge.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217000000 +0700" stop="20261217003000 +0700">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217003000 +0700" stop="20261217010000 +0700">
     <title>Inside Story</title>
@@ -27884,8 +27879,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217113000 +0700" stop="20261217120000 +0700">
-    <title>UpFront</title>
-    <desc>Marc Lamont Hill speaks to actor and author Ben McKenzie about the risks of cryptocurrency and the future of the industry.</desc>
+    <title>Talk to Al Jazeera: Haitham Al Ghais</title>
+    <desc>OPEC's chief says the group can help stabilize oil markets after a volatile year.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217120000 +0700" stop="20261217123000 +0700">
     <title>News Live</title>
@@ -27952,8 +27947,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217213000 +0700" stop="20261217220000 +0700">
-    <title>Al Jazeera Explains</title>
-    <desc>Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <title>Al Jazeera Explains: The Planet and The Price of Progress</title>
+    <desc>As global climate talks falter and AI drives demand for natural resources, Al Jazeera explains who benefits from progress and who bears its environmental cost.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217220000 +0700" stop="20261217230000 +0700">
     <title>NEWSHOUR: The Wider Story</title>
@@ -28072,8 +28067,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218153000 +0700" stop="20261218160000 +0700">
-    <title>Al Jazeera Explains</title>
-    <desc>Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <title>Al Jazeera Explains: The Planet and The Price of Progress</title>
+    <desc>As global climate talks falter and AI drives demand for natural resources, Al Jazeera explains who benefits from progress and who bears its environmental cost.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218160000 +0700" stop="20261218163000 +0700">
     <title>News Live</title>
@@ -28110,9 +28105,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218213000 +0700" stop="20261218220000 +0700">
-    <title>People and Power: Nine Months of Lies</title>
-    <desc>Women exploited and parents defrauded. We investigate Georgia's surrogacy Wild West.</desc>
-    <category>Documentary</category>
+    <title>Talk to Al Jazeera: Haitham Al Ghais</title>
+    <desc>OPEC's chief says the group can help stabilize oil markets after a volatile year.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218220000 +0700" stop="20261218230000 +0700">
     <title>NEWSHOUR: The Wider Story</title>
@@ -28162,7 +28156,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261219053000 +0700" stop="20261219060000 +0700">
     <title>UpFront</title>
-    <desc>Marc Lamont Hill asks historian Alan McPherson how Trump's Venezuela regime change policy fits into a broader history of U.S. meddling in Latin America.</desc>
+    <desc>Marc Lamont Hill speaks to Aatish Taseer about India's protests, voter suppression allegations and Modi's grip on power.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261219060000 +0700" stop="20261219063000 +0700">
     <title>News Live</title>
@@ -28239,7 +28233,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261219163000 +0700" stop="20261219170000 +0700">
     <title>UpFront</title>
-    <desc>Marc Lamont Hill asks historian Alan McPherson how Trump's Venezuela regime change policy fits into a broader history of U.S. meddling in Latin America.</desc>
+    <desc>Marc Lamont Hill speaks to Aatish Taseer about India's protests, voter suppression allegations and Modi's grip on power.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261219170000 +0700" stop="20261219180000 +0700">
     <title>Newshour</title>
@@ -33761,124 +33755,120 @@
     <title>Cross-country Skiing - Davos - Mixed Sprint Freestyle</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216000000 +0700" stop="20261216010000 +0700">
-    <title>Equestrian - Jumping - Geneva</title>
+  <programme channel="ch0000000000100001751" start="20261216000000 +0700" stop="20261216005900 +0700">
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216010000 +0700" stop="20261216020000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Sprint Freestyle</title>
+  <programme channel="ch0000000000100001751" start="20261216005900 +0700" stop="20261216015600 +0700">
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216020000 +0700" stop="20261216031500 +0700">
-    <title>LIVE: Freestyle Skiing - Arosa - Ski Cross</title>
+  <programme channel="ch0000000000100001751" start="20261216015600 +0700" stop="20261216033600 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Men's HS 142</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216031500 +0700" stop="20261216040000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+  <programme channel="ch0000000000100001751" start="20261216033600 +0700" stop="20261216045700 +0700">
+    <title>Cross-country Skiing - Davos - Sprint Freestyle</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216040000 +0700" stop="20261216050000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+  <programme channel="ch0000000000100001751" start="20261216045700 +0700" stop="20261216060100 +0700">
+    <title>Alpine Skiing - Beaver Creek - Women's Super-G</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216050000 +0700" stop="20261216060000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Super-G</title>
+  <programme channel="ch0000000000100001751" start="20261216060100 +0700" stop="20261216062800 +0700">
+    <title>Cross-country Skiing - Davos - Team Sprint Freestyle</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216060000 +0700" stop="20261216063000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Team Sprint Freestyle</title>
+  <programme channel="ch0000000000100001751" start="20261216062800 +0700" stop="20261216073300 +0700">
+    <title>Cross-country Skiing - Davos - Sprint Freestyle</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216063000 +0700" stop="20261216073000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Sprint Freestyle</title>
+  <programme channel="ch0000000000100001751" start="20261216073300 +0700" stop="20261216085900 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216073000 +0700" stop="20261216090000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+  <programme channel="ch0000000000100001751" start="20261216085900 +0700" stop="20261216095900 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Women's HS 142</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216090000 +0700" stop="20261216100000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Women HS 142</title>
+  <programme channel="ch0000000000100001751" start="20261216095900 +0700" stop="20261216105800 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Men's HS 142</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216100000 +0700" stop="20261216110000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men HS 142</title>
+  <programme channel="ch0000000000100001751" start="20261216105800 +0700" stop="20261216115900 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Men's HS 142</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216110000 +0700" stop="20261216120000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men HS 142</title>
+  <programme channel="ch0000000000100001751" start="20261216115900 +0700" stop="20261216122700 +0700">
+    <title>Cross-country Skiing - Davos - Team Sprint Freestyle</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216120000 +0700" stop="20261216123000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Team Sprint Freestyle</title>
+  <programme channel="ch0000000000100001751" start="20261216122700 +0700" stop="20261216133100 +0700">
+    <title>Cross-country Skiing - Davos - Sprint Freestyle</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261216123000 +0700" stop="20261216133000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Sprint Freestyle</title>
-    <category>News</category>
-  </programme>
-  <programme channel="ch0000000000100001751" start="20261216133000 +0700" stop="20261216150000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+  <programme channel="ch0000000000100001751" start="20261216133100 +0700" stop="20261216150000 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216150000 +0700" stop="20261216153000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Team Sprint Freestyle</title>
+    <title>Cross-country Skiing - Davos - Team Sprint Freestyle</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216153000 +0700" stop="20261216163000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Sprint Freestyle</title>
+    <title>Cross-country Skiing - Davos - Sprint Freestyle</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216163000 +0700" stop="20261216180000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216180000 +0700" stop="20261216190000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Women HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Women's HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216190000 +0700" stop="20261216200000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216200000 +0700" stop="20261216210000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216210000 +0700" stop="20261216220000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216220000 +0700" stop="20261216230000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261216230000 +0700" stop="20261217000000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Super-G</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Super-G</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217000000 +0700" stop="20261217003000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Team Sprint Freestyle</title>
+    <title>Triathlon - T100 Triathlon World Tour - Review</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217003000 +0700" stop="20261217010000 +0700">
-    <title>Triathlon - T100 Triathlon World Tour - Doha</title>
+    <title>Triathlon - T100 Triathlon World Tour - Review</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217010000 +0700" stop="20261217020000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217020000 +0700" stop="20261217030000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217030000 +0700" stop="20261217040000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Super-G</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Super-G</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217040000 +0700" stop="20261217050000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Sprint Freestyle</title>
+    <title>Cross-country Skiing - Davos - Sprint Freestyle</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217050000 +0700" stop="20261217060000 +0700">
@@ -33886,107 +33876,91 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217060000 +0700" stop="20261217073000 +0700">
-    <title>Athletics - Marathon</title>
+    <title>Athletics - Valencia Marathon</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217073000 +0700" stop="20261217080000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217080000 +0700" stop="20261217090000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217090000 +0700" stop="20261217103000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217103000 +0700" stop="20261217110000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Team Sprint Freestyle</title>
+    <title>Cross-country Skiing - Davos - Team Sprint Freestyle</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217110000 +0700" stop="20261217120000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Sprint Freestyle</title>
+    <title>Cross-country Skiing - Davos - Sprint Freestyle</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217120000 +0700" stop="20261217133000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217133000 +0700" stop="20261217143000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217143000 +0700" stop="20261217153000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217153000 +0700" stop="20261217160000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Super-G</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Super-G</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261217160000 +0700" stop="20261217163000 +0700">
-    <title>Triathlon - T100 Triathlon World Tour - Doha</title>
+    <title>Triathlon - Triathlon</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217163000 +0700" stop="20261217170000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Team Sprint Freestyle</title>
+  <programme channel="ch0000000000100001751" start="20261217163000 +0700" stop="20261217174500 +0700">
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217170000 +0700" stop="20261217180000 +0700">
-    <title>Cycling - Tadej Pogačar: Anatomy of a G.O.A.T.</title>
+  <programme channel="ch0000000000100001751" start="20261217174500 +0700" stop="20261217200000 +0700">
+    <title>LIVE: Alpine Skiing - Val Gardena - Men's Downhill</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217180000 +0700" stop="20261217190000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+  <programme channel="ch0000000000100001751" start="20261217200000 +0700" stop="20261217210000 +0700">
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217190000 +0700" stop="20261217200000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+  <programme channel="ch0000000000100001751" start="20261217210000 +0700" stop="20261217220000 +0700">
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217200000 +0700" stop="20261217204000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+  <programme channel="ch0000000000100001751" start="20261217220000 +0700" stop="20261217225500 +0700">
+    <title>Alpine Skiing - Alpine Skiing</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217204000 +0700" stop="20261217214000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Super-G</title>
+  <programme channel="ch0000000000100001751" start="20261217225500 +0700" stop="20261218000000 +0700">
+    <title>LIVE: Cyclo-cross - HG Cross - Mol</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217214000 +0700" stop="20261217221000 +0700">
-    <title>Triathlon - T100 Triathlon World Tour - Doha</title>
+  <programme channel="ch0000000000100001751" start="20261218000000 +0700" stop="20261218003500 +0700">
+    <title>Cyclo-cross - Superprestige - Ruddervoorde</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217221000 +0700" stop="20261217230000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+  <programme channel="ch0000000000100001751" start="20261218003500 +0700" stop="20261218014500 +0700">
+    <title>LIVE: Cyclo-cross - HG Cross - Mol</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261217230000 +0700" stop="20261218000500 +0700">
-    <title>LIVE: Cyclo-cross - HG CROSS - Mol</title>
+  <programme channel="ch0000000000100001751" start="20261218014500 +0700" stop="20261218024500 +0700">
+    <title>Cycling - Cycling</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261218000500 +0700" stop="20261218004000 +0700">
-    <title>Cross-country Skiing - Davos - Mixed Team Sprint Freestyle</title>
+  <programme channel="ch0000000000100001751" start="20261218024500 +0700" stop="20261218034500 +0700">
+    <title>Snowboard - Snowboard</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261218004000 +0700" stop="20261218020000 +0700">
-    <title>LIVE: Cyclo-cross - HG CROSS - Mol</title>
-    <category>News</category>
-  </programme>
-  <programme channel="ch0000000000100001751" start="20261218020000 +0700" stop="20261218024500 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
-    <category>News</category>
-  </programme>
-  <programme channel="ch0000000000100001751" start="20261218024500 +0700" stop="20261218033000 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
-    <category>News</category>
-  </programme>
-  <programme channel="ch0000000000100001751" start="20261218033000 +0700" stop="20261218040000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
-    <category>News</category>
-  </programme>
-  <programme channel="ch0000000000100001751" start="20261218040000 +0700" stop="20261218050000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+  <programme channel="ch0000000000100001751" start="20261218034500 +0700" stop="20261218050000 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Men HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218050000 +0700" stop="20261218060000 +0700">
@@ -33994,127 +33968,123 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218060000 +0700" stop="20261218073000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218073000 +0700" stop="20261218081500 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
+    <title>Cyclo-cross - HG Cross - Mol</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218081500 +0700" stop="20261218090000 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
+    <title>Snowboard - Carezza - Parallel Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218090000 +0700" stop="20261218093000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218093000 +0700" stop="20261218103000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218103000 +0700" stop="20261218120000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218120000 +0700" stop="20261218123000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218123000 +0700" stop="20261218130000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218130000 +0700" stop="20261218133000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218133000 +0700" stop="20261218150000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218150000 +0700" stop="20261218154500 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218154500 +0700" stop="20261218161500 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261218161500 +0700" stop="20261218180000 +0700">
-    <title>LIVE: Alpine Skiing - Saint Moritz - Women Super-G</title>
+  <programme channel="ch0000000000100001751" start="20261218161500 +0700" stop="20261218174500 +0700">
+    <title>LIVE: Alpine Skiing - Saint Moritz - Women's Super-G</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261218180000 +0700" stop="20261218193000 +0700">
-    <title>LIVE: Alpine Skiing - Val Gardena - Men Super-G</title>
-    <category>News</category>
-  </programme>
-  <programme channel="ch0000000000100001751" start="20261218193000 +0700" stop="20261218200000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+  <programme channel="ch0000000000100001751" start="20261218174500 +0700" stop="20261218200000 +0700">
+    <title>LIVE: Alpine Skiing - Val Gardena - Men's Super-G</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218200000 +0700" stop="20261218203000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218203000 +0700" stop="20261218210000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218210000 +0700" stop="20261218213000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261218213000 +0700" stop="20261218223000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261218223000 +0700" stop="20261218230000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+  <programme channel="ch0000000000100001751" start="20261218223000 +0700" stop="20261218225500 +0700">
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261218230000 +0700" stop="20261219000000 +0700">
+  <programme channel="ch0000000000100001751" start="20261218225500 +0700" stop="20261219000000 +0700">
     <title>LIVE: Ski Jumping - Engelberg - Men HS 140</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219000000 +0700" stop="20261219003000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219003000 +0700" stop="20261219010000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219010000 +0700" stop="20261219013000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219013000 +0700" stop="20261219020000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219020000 +0700" stop="20261219024500 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
+    <title>Cyclo-cross - HG Cross - Mol</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219024500 +0700" stop="20261219033000 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
+    <title>Cyclo-cross - HG Cross - Mol</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219033000 +0700" stop="20261219040000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219040000 +0700" stop="20261219043000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219043000 +0700" stop="20261219050000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219050000 +0700" stop="20261219053000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219053000 +0700" stop="20261219063000 +0700">
@@ -34126,71 +34096,71 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219073000 +0700" stop="20261219081500 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
+    <title>Cyclo-cross - HG Cross - Mol</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219081500 +0700" stop="20261219090000 +0700">
-    <title>Cyclo-cross - HG CROSS - Mol</title>
+    <title>Cyclo-cross - HG Cross - Mol</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219090000 +0700" stop="20261219100000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Val Gardena - Men's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219100000 +0700" stop="20261219110000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Downhill</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219110000 +0700" stop="20261219120000 +0700">
-    <title>Alpine Skiing - Beaver Creek - Women Super-G</title>
+    <title>Alpine Skiing - Beaver Creek - Women's Super-G</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219120000 +0700" stop="20261219123000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219123000 +0700" stop="20261219130000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219130000 +0700" stop="20261219133000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219133000 +0700" stop="20261219140000 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219140000 +0700" stop="20261219153000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219153000 +0700" stop="20261219161500 +0700">
-    <title>Alpine Skiing - Val d'Isere - Men Giant Slalom</title>
+    <title>Alpine Skiing - Val d'Isère - Men's Giant Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219161500 +0700" stop="20261219174500 +0700">
-    <title>LIVE: Alpine Skiing - Saint Moritz - Women Super-G</title>
+    <title>LIVE: Alpine Skiing - Saint Moritz - Women's Super-G</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219174500 +0700" stop="20261219200000 +0700">
-    <title>LIVE: Alpine Skiing - Val Gardena - Men Downhill</title>
+    <title>LIVE: Alpine Skiing - Val Gardena - Men's Downhill</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001751" start="20261219200000 +0700" stop="20261219210000 +0700">
-    <title>Alpine Skiing - Val Gardena - Men Super-G</title>
+    <title>Alpine Skiing - Val Gardena - Men's Super-G</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261219210000 +0700" stop="20261219220000 +0700">
-    <title>Ski Jumping - Titisee Neustadt - Men Team HS 142</title>
+  <programme channel="ch0000000000100001751" start="20261219210000 +0700" stop="20261219214500 +0700">
+    <title>Ski Jumping - Titisee Neustadt - Men's Team HS 142</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261219220000 +0700" stop="20261219234500 +0700">
+  <programme channel="ch0000000000100001751" start="20261219214500 +0700" stop="20261219234500 +0700">
     <title>LIVE: Ski Jumping - Engelberg - Men HS 140</title>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001751" start="20261219234500 +0700" stop="20261220015000 +0700">
-    <title>LIVE: Snowboarding - Davos - Parallel Slalom</title>
+  <programme channel="ch0000000000100001751" start="20261219234500 +0700" stop="20261220010500 +0700">
+    <title>LIVE: Snowboard - Davos - Parallel Slalom</title>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261215234000 +0700" stop="20261216011000 +0700">
@@ -34249,9 +34219,9 @@
     <category>Netball</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261216165500 +0700" stop="20261216172500 +0700">
-    <title>Heroines (S3E): Heroines (S3E2)</title>
-    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport.</desc>
-    <category>Magazine</category>
+    <title>Women's Football Weekly</title>
+    <desc>All the latest football news from the Women's Football Weekly.</desc>
+    <category>Football</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261216172500 +0700" stop="20261216185500 +0700">
     <title>Malaysian NSL '26: Selangor Angels v KL Wildcats</title>
@@ -34284,9 +34254,9 @@
     <category>Netball</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261217013000 +0700" stop="20261217020000 +0700">
-    <title>Women's Football Weekly</title>
-    <desc>All the latest football news from the Women's Football Weekly.</desc>
-    <category>Football</category>
+    <title>Heroines (S3E): Heroines (S3E2)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport.</desc>
+    <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261217020000 +0700" stop="20261217040000 +0700">
     <title>USL Superleague '26: Sporting Jax v DC Power</title>
@@ -34334,9 +34304,9 @@
     <category>Softball</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261217170000 +0700" stop="20261217173000 +0700">
-    <title>Women's Football Weekly</title>
-    <desc>All the latest football news from the Women's Football Weekly.</desc>
-    <category>Football</category>
+    <title>Heroines (S3E): Heroines (S3E3)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport.</desc>
+    <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261217173000 +0700" stop="20261217193000 +0700">
     <title>Volta Catalunya '26: Volta Catalunya '26 Stage 1</title>
@@ -34354,9 +34324,9 @@
     <category>Netball</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261217220000 +0700" stop="20261217223000 +0700">
-    <title>Heroines (S3E): Heroines (S3E3)</title>
-    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport.</desc>
-    <category>Magazine</category>
+    <title>Women's Football Weekly</title>
+    <desc>All the latest football news from the Women's Football Weekly.</desc>
+    <category>Football</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261217223000 +0700" stop="20261218003000 +0700">
     <title>Serie A Women 2026/27: Juventus v Como</title>
@@ -34514,9 +34484,9 @@
     <category>Football</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261219214500 +0700" stop="20261219221500 +0700">
-    <title>Women's Football Weekly</title>
-    <desc>All the latest football news from the Women's Football Weekly.</desc>
-    <category>Football</category>
+    <title>Heroines (S3E): Heroines (S3E8)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport.</desc>
+    <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261219221500 +0700" stop="20261220001500 +0700">
     <title>Serie A Women 2026/27: Milan v Fiorentina</title>
@@ -40784,11 +40754,10 @@
     <title>Weather Command Weekend</title>
   </programme>
   <programme channel="ch0000000000100002011" start="20261219210000 +0700" stop="20261219220000 +0700">
-    <title>THE CLAMAN COUNTDOWN</title>
-    <desc>The Claman Countdown captures the chaos of the last hour on Wall Street.</desc>
+    <title>Fox Business In Depth: Path to Prosperity 2026</title>
   </programme>
   <programme channel="ch0000000000100002011" start="20261219220000 +0700" stop="20261219230000 +0700">
-    <title>Maria Bartiromo's Wall Street / Barron's Roundtable</title>
+    <title>Claman's Power Players / Barron's Roundtable</title>
   </programme>
   <programme channel="ch0000000000100002011" start="20261219230000 +0700" stop="20261220000000 +0700">
     <title>Kudlow Weekend</title>
@@ -42227,7 +42196,7 @@
     <title>Real Madrid News</title>
     <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261219123000 +0700" stop="20261219143000 +0700">
+  <programme channel="ch0000000000100002181" start="20261219123000 +0700" stop="20261219130000 +0700">
     <title>The Match</title>
     <desc>Don't miss our first team football action. Catch all the matches in full right here on RealmadridTV</desc>
   </programme>
@@ -42516,9 +42485,49 @@
     <title lang="en">RERUN: Rajadamnern Knockout (02 OCT 2026)</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002261" start="20261218010000 +0700" stop="20261218040000 +0700">
+  <programme channel="ch0000000000100002261" start="20261218010000 +0700" stop="20261218035000 +0700">
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (11 ธันวาคม 2026)</title>
     <title lang="en">RERUN: Rajadamnern Knockout (11 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261218035000 +0700" stop="20261218080000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (06 ตุลาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (06 OCT 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261218080000 +0700" stop="20261218105000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (15 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (15 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261218105000 +0700" stop="20261218150000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (12 ตุลาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (12 OCT 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261218150000 +0700" stop="20261218175000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (14 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (14 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261218175000 +0700" stop="20261218191000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (16 ตุลาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (16 OCT 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261218191000 +0700" stop="20261218220000 +0700">
+    <title lang="th">LIVE: มวยราชดำเนิน น็อกเอาต์ (18 ธันวาคม 2026)</title>
+    <title lang="en">LIVE: Rajadamnern Knockout (18 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261218220000 +0700" stop="20261219010000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (19 ตุลาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (19 OCT 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219010000 +0700" stop="20261219035000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (18 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (18 December 2026)</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002401" start="20261215233000 +0700" stop="20261216000000 +0700">
@@ -42905,51 +42914,6 @@
     <title lang="th">รีรัน: 2022 NBA Finals Film Room, Game 2</title>
     <title lang="en">RERUN: 2022 NBA Finals Film Room, Game 2</title>
     <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261215000000 +0700" stop="20261216000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261216000000 +0700" stop="20261216110000 +0700">
-    <title lang="th">เริ่มเวลา 11.00 น. เดนเวอร์ นักเก็ตส์ พบ พอร์ตแลนด์ เทรลเบลเซอร์ส</title>
-    <title lang="en">Start 11AM: DEN vs POR</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261216110000 +0700" stop="20261216140000 +0700">
-    <title lang="th">LIVE: เดนเวอร์ นักเก็ตส์ พบ พอร์ตแลนด์ เทรลเบลเซอร์ส</title>
-    <title lang="en">LIVE: Denver Nuggets vs Portland Trail Blazers</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261216140000 +0700" stop="20261217000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261217000000 +0700" stop="20261217093000 +0700">
-    <title lang="th">เริ่มเวลา 09.30 น. ลอสแอนเจลิส เลเกอร์ส พบ มินนิโซตา ทิมเบอร์วูล์ฟส์</title>
-    <title lang="en">Start 9.30AM: LAL vs MIN</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261217093000 +0700" stop="20261217113000 +0700">
-    <title lang="th">LIVE: ลอสแอนเจลิส เลเกอร์ส พบ มินนิโซตา ทิมเบอร์วูล์ฟส์</title>
-    <title lang="en">LIVE: Los Angeles Lakers vs Minnesota Timberwolves</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261217113000 +0700" stop="20261218000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261218000000 +0700" stop="20261219000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261219000000 +0700" stop="20261220000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
   </programme>
   <programme channel="ch0000000000100002511" start="20261215233000 +0700" stop="20261216000000 +0700">
     <title lang="th">วาเลโร เท็กซัส โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
