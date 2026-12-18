@@ -5372,7 +5372,7 @@
     <title>BOSS LEVEL บอสมหากาฬ ฝ่าด่านนรก</title>
     <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001093" start="20261220230000 +0700" stop="20261220233000 +0700">
+  <programme channel="ch0000000000100001093" start="20261220230000 +0700" stop="20261221010000 +0700">
     <title>บางระจัน 2 BANGRAJAN 2</title>
     <category>Entertainment</category>
   </programme>
@@ -25760,10 +25760,15 @@
     <desc>Becky Anderson explores diverse perspectives and explains global issues of the day.</desc>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001237" start="20261218230000 +0700" stop="20261219000000 +0700">
+  <programme channel="ch0000000000100001237" start="20261218230000 +0700" stop="20261218233000 +0700">
     <title>One World</title>
     <desc>Zain Asher and Bianna Golodryga cover the top global and national issues of the day.</desc>
     <category>News,Sports</category>
+  </programme>
+  <programme channel="ch0000000000100001237" start="20261218233000 +0700" stop="20261219000000 +0700">
+    <title>CNN Creators</title>
+    <desc>Live from Doha, Qatar, CNN Creators follows a team of digital-native storytellers as they navigate the stories that matter most, with a focus on tech, art, culture, sport, and social trends.</desc>
+    <category>Current Events,News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261219000000 +0700" stop="20261219010000 +0700">
     <title>One World</title>
@@ -25978,8 +25983,8 @@
     <category>Current Events,News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261220080000 +0700" stop="20261220090000 +0700">
-    <title>CNN New Year's Eve Live: 10 Years of New Year’s Eve Live</title>
-    <desc>Anderson Cooper and Andy Cohen co-host CNN’s New Year's Eve Live from NYC's Times Square with special guests and performances.</desc>
+    <title>CNN New Year's Eve Live: 10 Years of New Year's Eve Live</title>
+    <desc>Anderson Cooper and Andy Cohen celebrate the unscripted moments and unmistakable chemistry of 10 years of New Year's Eve.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261220090000 +0700" stop="20261220093000 +0700">
@@ -26374,7 +26379,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261218043000 +0700" stop="20261218050000 +0700">
     <title>Today's Close-Up</title>
-    <desc>Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc>In November 2026, congenital Minamata disease patients organized their third and final concert featuring legendary singer Ishikawa Sayuri. We follow the story behind this testament to their lives.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261218050000 +0700" stop="20261218053000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26398,7 +26403,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261218073000 +0700" stop="20261218080000 +0700">
     <title>Today's Close-Up</title>
-    <desc>Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc>A policy change in the US has put Japan at risk of losing access to cutting-edge medication. We look into why some patients are worried and what the Japanese government is doing to protect them.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261218080000 +0700" stop="20261218083000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26442,7 +26447,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261218123000 +0700" stop="20261218130000 +0700">
     <title>Today's Close-Up</title>
-    <desc>Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc>A policy change in the US has put Japan at risk of losing access to cutting-edge medication. We look into why some patients are worried and what the Japanese government is doing to protect them.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261218130000 +0700" stop="20261218133000 +0700">
     <title>NEWSLINE ASIA 24</title>
@@ -26486,7 +26491,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261218173000 +0700" stop="20261218180000 +0700">
     <title>Today's Close-Up</title>
-    <desc>Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc>A policy change in the US has put Japan at risk of losing access to cutting-edge medication. We look into why some patients are worried and what the Japanese government is doing to protect them.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261218180000 +0700" stop="20261218182800 +0700">
     <title>NEWSROOM TOKYO</title>
@@ -26497,8 +26502,8 @@
     <desc>Ichiko Aoba puts distinctive, whispery vocals over floating, classical guitar melodies. We explore why her music captivates listeners around the world, despite being sung in Japanese.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261218184300 +0700" stop="20261218185500 +0700">
-    <title>IMPACTS</title>
-    <desc>The entire Earth is affected by climate change, occurring with a greater speed and scale than ever before. This program uses scientific data and the latest findings to raise awareness on its impact.</desc>
+    <title>IMPACTS: Climates Change the World</title>
+    <desc>As temperatures rise, reindeer in the Arctic are facing a life-threatening condition called "rain-on-snow," which hinders access to food under the snow. Will these animals be able to survive?</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261218185500 +0700" stop="20261218190000 +0700">
     <title>Chatroom Japan</title>
@@ -26538,7 +26543,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261218223000 +0700" stop="20261218230000 +0700">
     <title>Today's Close-Up</title>
-    <desc>Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc>A policy change in the US has put Japan at risk of losing access to cutting-edge medication. We look into why some patients are worried and what the Japanese government is doing to protect them.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261218230000 +0700" stop="20261218233000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26565,8 +26570,8 @@
     <desc>Ichiko Aoba puts distinctive, whispery vocals over floating, classical guitar melodies. We explore why her music captivates listeners around the world, despite being sung in Japanese.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261219014300 +0700" stop="20261219015500 +0700">
-    <title>IMPACTS</title>
-    <desc>The entire Earth is affected by climate change, occurring with a greater speed and scale than ever before. This program uses scientific data and the latest findings to raise awareness on its impact.</desc>
+    <title>IMPACTS: Climates Change the World</title>
+    <desc>As temperatures rise, reindeer in the Arctic are facing a life-threatening condition called "rain-on-snow," which hinders access to food under the snow. Will these animals be able to survive?</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261219015500 +0700" stop="20261219020000 +0700">
     <title>Ukiyoe EDO-LIFE: The Piercing Gaze</title>
@@ -26598,7 +26603,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261219043000 +0700" stop="20261219050000 +0700">
     <title>Today's Close-Up</title>
-    <desc>Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc>A policy change in the US has put Japan at risk of losing access to cutting-edge medication. We look into why some patients are worried and what the Japanese government is doing to protect them.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261219050000 +0700" stop="20261219053000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26646,7 +26651,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261219091000 +0700" stop="20261219100000 +0700">
     <title>CYCLE AROUND JAPAN</title>
-    <desc>Come ride with us! Bicycle through the scenery of Japan, stay with locals and discover hidden traditions in a Japan you didn't know existed.</desc>
+    <desc>We ride around Japan's Southern Alps, enjoying the harvest season. We feast on special soybeans and apples grown in a unique way, visit a fitting studio for temples and shrines, and more.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261219100000 +0700" stop="20261219101000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26742,7 +26747,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261219171000 +0700" stop="20261219180000 +0700">
     <title>CYCLE AROUND JAPAN</title>
-    <desc>Come ride with us! Bicycle through the scenery of Japan, stay with locals and discover hidden traditions in a Japan you didn't know existed.</desc>
+    <desc>We ride around Japan's Southern Alps, enjoying the harvest season. We feast on special soybeans and apples grown in a unique way, visit a fitting studio for temples and shrines, and more.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261219180000 +0700" stop="20261219181000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26782,7 +26787,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261219211000 +0700" stop="20261219214000 +0700">
     <title>BIZ STREAM</title>
-    <desc>This upbeat program combines business and economic news with in-depth feature stories that give you a closer look at the latest trends within Japan and around the world.</desc>
+    <desc>Faux Meats with a Japanese Twist: This episode features innovative, savory Japanese meat alternatives made from maitake mushrooms and rice fermented with traditional koji mold.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261219214000 +0700" stop="20261219215000 +0700">
     <title>Story Land in Classical Japanese</title>
@@ -26798,7 +26803,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261219221000 +0700" stop="20261219230000 +0700">
     <title>CYCLE AROUND JAPAN</title>
-    <desc>Come ride with us! Bicycle through the scenery of Japan, stay with locals and discover hidden traditions in a Japan you didn't know existed.</desc>
+    <desc>We ride around Japan's Southern Alps, enjoying the harvest season. We feast on special soybeans and apples grown in a unique way, visit a fitting studio for temples and shrines, and more.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261219230000 +0700" stop="20261219231000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26850,7 +26855,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220031000 +0700" stop="20261220034000 +0700">
     <title>BIZ STREAM</title>
-    <desc>This upbeat program combines business and economic news with in-depth feature stories that give you a closer look at the latest trends within Japan and around the world.</desc>
+    <desc>Faux Meats with a Japanese Twist: This episode features innovative, savory Japanese meat alternatives made from maitake mushrooms and rice fermented with traditional koji mold.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220034000 +0700" stop="20261220035000 +0700">
     <title>Story Land in Classical Japanese</title>
@@ -26866,7 +26871,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220041000 +0700" stop="20261220050000 +0700">
     <title>CYCLE AROUND JAPAN</title>
-    <desc>Come ride with us! Bicycle through the scenery of Japan, stay with locals and discover hidden traditions in a Japan you didn't know existed.</desc>
+    <desc>We ride around Japan's Southern Alps, enjoying the harvest season. We feast on special soybeans and apples grown in a unique way, visit a fitting studio for temples and shrines, and more.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220050000 +0700" stop="20261220051000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26898,15 +26903,15 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220070000 +0700" stop="20261220080000 +0700">
     <title>Documentary 360</title>
-    <desc>NHK WORLD-JAPAN's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc>Whether it's anime, manga, or mascots, Japanese IP has won hearts around the world. But issues like competition and piracy are threatening their bottom line. Can Japan navigate this new reality?</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220080000 +0700" stop="20261220081000 +0700">
     <title>NHK NEWSLINE</title>
     <desc>NHK NEWSLINE brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220081000 +0700" stop="20261220090000 +0700">
-    <title>NHK WORLD-JAPAN Special program</title>
-    <desc>NHK WORLD-JAPAN presents a wide range of programs from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
+    <title>Masterpieces Performed by NSO</title>
+    <desc>The NHK Symphony Orchestra celebrates its 100th anniversary this year. Enjoy a memorable 2022 concert with world-renowned conductor Fabio Luisi performing Mendelssohn's Symphony No.3, "Scottish".</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220090000 +0700" stop="20261220091000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26938,7 +26943,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220104000 +0700" stop="20261220110000 +0700">
     <title>The Wakey Show</title>
-    <desc>A selection of acclaimed programs from NHK's domestic channels dubbed into English.</desc>
+    <desc>This episode features "Wakey's Door" on popular YouTuber ISSEI, a music performance, "Happy Video Maker," and "Unstoppable People" introducing a rope access technician. It energizes kids.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220110000 +0700" stop="20261220111000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26946,7 +26951,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220111000 +0700" stop="20261220120000 +0700">
     <title>Somewhere Street</title>
-    <desc>A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
+    <desc>Tallinn is the capital of Estonia, one of the three Baltic states. Its Old Town is a UNESCO World Heritage Site, while its booming IT industry is earning it a reputation as a modern "smart city".</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220120000 +0700" stop="20261220121000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26981,8 +26986,8 @@
     <desc>NHK NEWSLINE brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220141000 +0700" stop="20261220150000 +0700">
-    <title>NHK WORLD-JAPAN Special program</title>
-    <desc>NHK WORLD-JAPAN presents a wide range of programs from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
+    <title>Masterpieces Performed by NSO</title>
+    <desc>The NHK Symphony Orchestra celebrates its 100th anniversary this year. Enjoy a memorable 2022 concert with world-renowned conductor Fabio Luisi performing Mendelssohn's Symphony No.3, "Scottish".</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220150000 +0700" stop="20261220151000 +0700">
     <title>NHK NEWSLINE</title>
@@ -26990,7 +26995,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220151000 +0700" stop="20261220160000 +0700">
     <title>Somewhere Street</title>
-    <desc>A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
+    <desc>Tallinn is the capital of Estonia, one of the three Baltic states. Its Old Town is a UNESCO World Heritage Site, while its booming IT industry is earning it a reputation as a modern "smart city".</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220160000 +0700" stop="20261220161000 +0700">
     <title>NHK NEWSLINE</title>
@@ -27002,7 +27007,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220164000 +0700" stop="20261220170000 +0700">
     <title>The Wakey Show</title>
-    <desc>A selection of acclaimed programs from NHK's domestic channels dubbed into English.</desc>
+    <desc>This episode features "Wakey's Door" on popular YouTuber ISSEI, a music performance, "Happy Video Maker," and "Unstoppable People" introducing a rope access technician. It energizes kids.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220170000 +0700" stop="20261220171000 +0700">
     <title>NHK NEWSLINE</title>
@@ -27057,8 +27062,8 @@
     <desc>NHK NEWSLINE brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220201000 +0700" stop="20261220210000 +0700">
-    <title>NHK WORLD-JAPAN Special program</title>
-    <desc>NHK WORLD-JAPAN presents a wide range of programs from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
+    <title>Masterpieces Performed by NSO</title>
+    <desc>The NHK Symphony Orchestra celebrates its 100th anniversary this year. Enjoy a memorable 2022 concert with world-renowned conductor Fabio Luisi performing Mendelssohn's Symphony No.3, "Scottish".</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220210000 +0700" stop="20261220211000 +0700">
     <title>NHK NEWSLINE</title>
@@ -27070,7 +27075,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220214000 +0700" stop="20261220220000 +0700">
     <title>The Wakey Show</title>
-    <desc>A selection of acclaimed programs from NHK's domestic channels dubbed into English.</desc>
+    <desc>This episode features "Wakey's Door" on popular YouTuber ISSEI, a music performance, "Happy Video Maker," and "Unstoppable People" introducing a rope access technician. It energizes kids.</desc>
   </programme>
   <programme channel="ch0000000000100001238" start="20261220220000 +0700" stop="20261220221000 +0700">
     <title>NHK NEWSLINE</title>
@@ -27098,7 +27103,7 @@
   </programme>
   <programme channel="ch0000000000100001238" start="20261220231000 +0700" stop="20261221000000 +0700">
     <title>Somewhere Street</title>
-    <desc>A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
+    <desc>Tallinn is the capital of Estonia, one of the three Baltic states. Its Old Town is a UNESCO World Heritage Site, while its booming IT industry is earning it a reputation as a modern "smart city".</desc>
   </programme>
   <programme channel="ch0000000000100001244" start="20261216230300 +0700" stop="20261217000000 +0700">
     <title>East Asia Tonight</title>
@@ -29796,8 +29801,8 @@
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217200000 +0700" stop="20261217210000 +0700">
-    <title>NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217210000 +0700" stop="20261217213000 +0700">
     <title>News Live</title>
@@ -29808,8 +29813,8 @@
     <desc>As global climate talks falter and AI drives demand for natural resources, Al Jazeera explains who benefits from progress and who bears its environmental cost.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217220000 +0700" stop="20261217230000 +0700">
-    <title>NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261217230000 +0700" stop="20261217233000 +0700">
     <title>News Live</title>
@@ -29821,8 +29826,8 @@
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218000000 +0700" stop="20261218003000 +0700">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218003000 +0700" stop="20261218010000 +0700">
     <title>Inside Story</title>
@@ -29842,8 +29847,8 @@
     <desc>Iraqi Foreign Minister: Baghdad is balancing relationships with the U.S. and Iran, while safeguarding its own sovereignty.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218030000 +0700" stop="20261218040000 +0700">
-    <title>A Very British Way of Torture</title>
-    <desc>The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title>Al Jazeera Investigates: Myanmar - Bloodshed On The Border</title>
+    <desc>Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar's civil war.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218040000 +0700" stop="20261218050000 +0700">
     <title>Newshour</title>
@@ -29854,8 +29859,8 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218053000 +0700" stop="20261218060000 +0700">
-    <title>101 East</title>
-    <desc>101 East reports on the people and events shaping the Asia Pacific region. .</desc>
+    <title>101 East: India's Food Safety Crisis</title>
+    <desc>Every day, more than one billion Indians eat food that could be making them sick. 101 East investigates India's food safety crisis.</desc>
     <category>Current Affairs</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218060000 +0700" stop="20261218063000 +0700">
@@ -29950,8 +29955,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218190000 +0700" stop="20261218200000 +0700">
-    <title>A Very British Way of Torture</title>
-    <desc>The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title>Al Jazeera Investigates: Myanmar - Bloodshed On The Border</title>
+    <desc>Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar's civil war.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261218200000 +0700" stop="20261218210000 +0700">
     <title>NEWSHOUR: The World Now</title>
@@ -29996,7 +30001,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261219023000 +0700" stop="20261219030000 +0700">
     <title>Counting the Cost</title>
-    <desc>Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc>Are economic sanctions losing their power?</desc>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261219030000 +0700" stop="20261219040000 +0700">
@@ -30029,8 +30034,8 @@
     <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261219080000 +0700" stop="20261219090000 +0700">
-    <title>A Very British Way of Torture</title>
-    <desc>The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title>Al Jazeera Investigates: Myanmar - Bloodshed On The Border</title>
+    <desc>Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar's civil war.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261219090000 +0700" stop="20261219100000 +0700">
     <title>Newshour</title>
@@ -30081,7 +30086,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261219153000 +0700" stop="20261219160000 +0700">
     <title>Counting the Cost</title>
-    <desc>Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc>Are economic sanctions losing their power?</desc>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261219160000 +0700" stop="20261219163000 +0700">
@@ -30154,7 +30159,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261220023000 +0700" stop="20261220030000 +0700">
     <title>The Listening Post</title>
-    <desc>What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc>Israel's new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa's "white genocide" narrative.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261220030000 +0700" stop="20261220040000 +0700">
@@ -30172,7 +30177,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261220053000 +0700" stop="20261220060000 +0700">
     <title>The Bottom Line</title>
-    <desc>Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc>Political scientist Vali Nasr argues that U.S. President Trump's policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261220060000 +0700" stop="20261220063000 +0700">
     <title>News Live</title>
@@ -30209,7 +30214,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261220113000 +0700" stop="20261220120000 +0700">
     <title>Counting the Cost</title>
-    <desc>Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc>Are economic sanctions losing their power?</desc>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261220120000 +0700" stop="20261220123000 +0700">
@@ -30240,7 +30245,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261220153000 +0700" stop="20261220160000 +0700">
     <title>The Listening Post</title>
-    <desc>What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc>Israel's new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa's "white genocide" narrative.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261220160000 +0700" stop="20261220163000 +0700">
@@ -30249,7 +30254,7 @@
   </programme>
   <programme channel="ch0000000000100001351" start="20261220163000 +0700" stop="20261220170000 +0700">
     <title>The Bottom Line</title>
-    <desc>Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc>Political scientist Vali Nasr argues that U.S. President Trump's policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261220170000 +0700" stop="20261220180000 +0700">
     <title>Newshour</title>
@@ -34668,6 +34673,14 @@
     <desc>GENERAL</desc>
     <category>Entertainment</category>
   </programme>
+  <programme channel="ch0000000000100001358" start="20261220220000 +0700" stop="20261220230000 +0700">
+    <title>Arirang Prime Ep.249</title>
+    <category>Infotainment</category>
+  </programme>
+  <programme channel="ch0000000000100001358" start="20261220230000 +0700" stop="20261221000000 +0700">
+    <title>Gugak The Music Of Korea Ep.151</title>
+    <category>Entertainment</category>
+  </programme>
   <programme channel="ch0000000000100001360" start="20261216231500 +0700" stop="20261217000000 +0700">
     <title>อัศจรรย์บันลือโลก</title>
     <desc>อัศจรรย์บันลือโลก</desc>
@@ -37843,12 +37856,13 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217001500 +0700" stop="20261217003000 +0700">
-    <title>ENTR: Gen Z protests in Europa</title>
+    <title>Business Beyond: Why doesn't Europe have its own online shopping giant?</title>
+    <desc>Europe is one of the world’s biggest online shopping markets, but most of that shopping happens on American and Chinese platforms. That does not mean Europe can’t build a successful e-commerce power of its own.</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217003000 +0700" stop="20261217010000 +0700">
     <title>Close up: Decoding Conflicts: Cuba — Escalation in the Caribbean?</title>
-    <desc>Cuba may be facing the toughest crisis in its history. As the United States ramps up pressure on Havana, the regime is determined to hold on to power. Could the Cuban Revolution be nearing its end?</desc>
+    <desc>Cuba is facing one of the worst crises in its history. As the United States ramps up pressure on Havana, the regime is determined to hold on to power. Could the Cuban Revolution be nearing its end?</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217010000 +0700" stop="20261217013000 +0700">
@@ -37868,7 +37882,8 @@
     <title>DW News Focus</title>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217021500 +0700" stop="20261217023000 +0700">
-    <title>ENTR: Gen Z protests in Europa</title>
+    <title>Business Beyond: Why doesn't Europe have its own online shopping giant?</title>
+    <desc>Europe is one of the world’s biggest online shopping markets, but most of that shopping happens on American and Chinese platforms. That does not mean Europe can’t build a successful e-commerce power of its own.</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217023000 +0700" stop="20261217030000 +0700">
@@ -37914,11 +37929,13 @@
     <title>DW News Focus</title>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217061500 +0700" stop="20261217063000 +0700">
-    <title>ENTR: Gen Z protests in Europa</title>
+    <title>Business Beyond: Why doesn't Europe have its own online shopping giant?</title>
+    <desc>Europe is one of the world’s biggest online shopping markets, but most of that shopping happens on American and Chinese platforms. That does not mean Europe can’t build a successful e-commerce power of its own.</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217063000 +0700" stop="20261217070000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217070000 +0700" stop="20261217070200 +0700">
@@ -37967,7 +37984,8 @@
     <title>DW News Focus</title>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217101500 +0700" stop="20261217103000 +0700">
-    <title>ENTR: Gen Z protests in Europa</title>
+    <title>Business Beyond: Why doesn't Europe have its own online shopping giant?</title>
+    <desc>Europe is one of the world’s biggest online shopping markets, but most of that shopping happens on American and Chinese platforms. That does not mean Europe can’t build a successful e-commerce power of its own.</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217103000 +0700" stop="20261217110000 +0700">
@@ -37996,7 +38014,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217123000 +0700" stop="20261217130000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217130000 +0700" stop="20261217130200 +0700">
@@ -38007,12 +38026,13 @@
     <title>DW News Focus</title>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217131500 +0700" stop="20261217133000 +0700">
-    <title>ENTR: Gen Z protests in Europa</title>
+    <title>Business Beyond: Why doesn't Europe have its own online shopping giant?</title>
+    <desc>Europe is one of the world’s biggest online shopping markets, but most of that shopping happens on American and Chinese platforms. That does not mean Europe can’t build a successful e-commerce power of its own.</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217133000 +0700" stop="20261217140000 +0700">
     <title>Close up: Decoding Conflicts: Cuba — Escalation in the Caribbean?</title>
-    <desc>Cuba may be facing the toughest crisis in its history. As the United States ramps up pressure on Havana, the regime is determined to hold on to power. Could the Cuban Revolution be nearing its end?</desc>
+    <desc>Cuba is facing one of the worst crises in its history. As the United States ramps up pressure on Havana, the regime is determined to hold on to power. Could the Cuban Revolution be nearing its end?</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217140000 +0700" stop="20261217140200 +0700">
@@ -38025,7 +38045,8 @@
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217143000 +0700" stop="20261217150000 +0700">
-    <title>Global Us: What connects us all</title>
+    <title>Global Us: How dirt strengthens children's immune systems</title>
+    <desc>Can dirt make kids healthier? An experiment yields surprising results. Also: North Korean workers in Russia and dangerous horse races featuring child jockeys in Indonesia.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217150000 +0700" stop="20261217150200 +0700">
@@ -38038,7 +38059,8 @@
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217153000 +0700" stop="20261217160000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217160000 +0700" stop="20261217160200 +0700">
@@ -38078,7 +38100,8 @@
     <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217183000 +0700" stop="20261217190000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217190000 +0700" stop="20261217190300 +0700">
@@ -38133,7 +38156,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261217233000 +0700" stop="20261218000000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218000000 +0700" stop="20261218001500 +0700">
@@ -38154,7 +38178,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218013000 +0700" stop="20261218020000 +0700">
-    <title>Global Us: What connects us all</title>
+    <title>Global Us: How dirt strengthens children's immune systems</title>
+    <desc>Can dirt make kids healthier? An experiment yields surprising results. Also: North Korean workers in Russia and dangerous horse races featuring child jockeys in Indonesia.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218020000 +0700" stop="20261218020200 +0700">
@@ -38170,7 +38195,8 @@
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218023000 +0700" stop="20261218030000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218030000 +0700" stop="20261218033000 +0700">
@@ -38256,7 +38282,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218093000 +0700" stop="20261218100000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218100000 +0700" stop="20261218100200 +0700">
@@ -38327,7 +38354,8 @@
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218143000 +0700" stop="20261218150000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218150000 +0700" stop="20261218150200 +0700">
@@ -38341,7 +38369,7 @@
   </programme>
   <programme channel="ch0000000000100001903" start="20261218153000 +0700" stop="20261218160000 +0700">
     <title>Close up: Decoding Conflicts: Cuba — Escalation in the Caribbean?</title>
-    <desc>Cuba may be facing the toughest crisis in its history. As the United States ramps up pressure on Havana, the regime is determined to hold on to power. Could the Cuban Revolution be nearing its end?</desc>
+    <desc>Cuba is facing one of the worst crises in its history. As the United States ramps up pressure on Havana, the regime is determined to hold on to power. Could the Cuban Revolution be nearing its end?</desc>
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261218160000 +0700" stop="20261218160200 +0700">
@@ -38535,7 +38563,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219073000 +0700" stop="20261219080000 +0700">
-    <title>REV: Mobility &amp; Innovation</title>
+    <title>REV: BYD’s Europe Trap: Why China’s EV Takeover Is Stalling</title>
+    <desc>BYD wants to become the world’s biggest carmaker by 2030. But factory delays, EU trade barriers and political controversy are testing its European ambitions. Can China’s EV giant still win in Europe?</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219080000 +0700" stop="20261219080200 +0700">
@@ -38559,7 +38588,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219090200 +0700" stop="20261219091500 +0700">
-    <title>Shift: Living in the Digital Age</title>
+    <title>Shift: Beyond Likes: How social media drives change</title>
+    <desc>Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219091500 +0700" stop="20261219100000 +0700">
@@ -38592,7 +38622,8 @@
     <title>DW News Focus</title>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219111500 +0700" stop="20261219113000 +0700">
-    <title>Shift: Living in the Digital Age</title>
+    <title>Shift: Beyond Likes: How social media drives change</title>
+    <desc>Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219113000 +0700" stop="20261219120000 +0700">
@@ -38604,7 +38635,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219120200 +0700" stop="20261219123000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219123000 +0700" stop="20261219130000 +0700">
@@ -38624,7 +38656,8 @@
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219133000 +0700" stop="20261219140000 +0700">
-    <title>REV: Mobility &amp; Innovation</title>
+    <title>REV: BYD’s Europe Trap: Why China’s EV Takeover Is Stalling</title>
+    <desc>BYD wants to become the world’s biggest carmaker by 2030. But factory delays, EU trade barriers and political controversy are testing its European ambitions. Can China’s EV giant still win in Europe?</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219140000 +0700" stop="20261219140200 +0700">
@@ -38635,7 +38668,8 @@
     <title>DW News Focus</title>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219141500 +0700" stop="20261219143000 +0700">
-    <title>Sports Life: Overcoming Challenges with Sports</title>
+    <title>Sports Life: The Unseen Finish Line</title>
+    <desc>Kenyan para sprinter Jairus Ong’eta defies stigma and vision impairment to qualify for the World Para Athletics Championships—becoming a trailblazer for athletes with albinism.</desc>
     <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219143000 +0700" stop="20261219150000 +0700">
@@ -38676,11 +38710,13 @@
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219171500 +0700" stop="20261219173000 +0700">
-    <title>Shift: Living in the Digital Age</title>
+    <title>Shift: Beyond Likes: How social media drives change</title>
+    <desc>Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219173000 +0700" stop="20261219180000 +0700">
-    <title>Focus on Europe: Spotlight on People</title>
+    <title>Focus on Europe: Greece seeks the return of emigrants</title>
+    <desc>Greece is courting the generation that left during the financial crisis, hoping to bring thousands of expatriates back. +++ How a German village is preparing for a power blackout.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219180000 +0700" stop="20261219180300 +0700">
@@ -38709,7 +38745,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219200200 +0700" stop="20261219201500 +0700">
-    <title>Sports Life: Overcoming Challenges with Sports</title>
+    <title>Sports Life: The Unseen Finish Line</title>
+    <desc>Kenyan para sprinter Jairus Ong’eta defies stigma and vision impairment to qualify for the World Para Athletics Championships—becoming a trailblazer for athletes with albinism.</desc>
     <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261219201500 +0700" stop="20261219210000 +0700">
@@ -38759,7 +38796,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220001500 +0700" stop="20261220003000 +0700">
-    <title>Shift: Living in the Digital Age</title>
+    <title>Shift: Beyond Likes: How social media drives change</title>
+    <desc>Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220003000 +0700" stop="20261220010000 +0700">
@@ -38804,7 +38842,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220040200 +0700" stop="20261220043000 +0700">
-    <title>Global Us: What connects us all</title>
+    <title>Global Us: How dirt strengthens children's immune systems</title>
+    <desc>Can dirt make kids healthier? An experiment yields surprising results. Also: North Korean workers in Russia and dangerous horse races featuring child jockeys in Indonesia.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220043000 +0700" stop="20261220050000 +0700">
@@ -38829,7 +38868,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220061500 +0700" stop="20261220063000 +0700">
-    <title>Sports Life: Overcoming Challenges with Sports</title>
+    <title>Sports Life: The Unseen Finish Line</title>
+    <desc>Kenyan para sprinter Jairus Ong’eta defies stigma and vision impairment to qualify for the World Para Athletics Championships—becoming a trailblazer for athletes with albinism.</desc>
     <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220063000 +0700" stop="20261220070000 +0700">
@@ -38871,7 +38911,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220090200 +0700" stop="20261220091500 +0700">
-    <title>Sports Life: Overcoming Challenges with Sports</title>
+    <title>Sports Life: The Unseen Finish Line</title>
+    <desc>Kenyan para sprinter Jairus Ong’eta defies stigma and vision impairment to qualify for the World Para Athletics Championships—becoming a trailblazer for athletes with albinism.</desc>
     <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220091500 +0700" stop="20261220100000 +0700">
@@ -38904,7 +38945,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220113000 +0700" stop="20261220120000 +0700">
-    <title>REV: Mobility &amp; Innovation</title>
+    <title>REV: BYD’s Europe Trap: Why China’s EV Takeover Is Stalling</title>
+    <desc>BYD wants to become the world’s biggest carmaker by 2030. But factory delays, EU trade barriers and political controversy are testing its European ambitions. Can China’s EV giant still win in Europe?</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220120000 +0700" stop="20261220120300 +0700">
@@ -38941,7 +38983,8 @@
     <category>Documentaries</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220141500 +0700" stop="20261220143000 +0700">
-    <title>Shift: Living in the Digital Age</title>
+    <title>Shift: Beyond Likes: How social media drives change</title>
+    <desc>Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220143000 +0700" stop="20261220150000 +0700">
@@ -38953,7 +38996,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220150200 +0700" stop="20261220151500 +0700">
-    <title>Sports Life: Overcoming Challenges with Sports</title>
+    <title>Sports Life: The Unseen Finish Line</title>
+    <desc>Kenyan para sprinter Jairus Ong’eta defies stigma and vision impairment to qualify for the World Para Athletics Championships—becoming a trailblazer for athletes with albinism.</desc>
     <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220151500 +0700" stop="20261220160000 +0700">
@@ -38969,7 +39013,8 @@
     <desc>Our deep dive format explains the stories that matter -  with clarity, context and journalistic rigor. Each segment goes beyond the headlines to uncover what's driving key developments around the world, featuring sharp analysis, expert voices and exclusive on the ground insights from where events are unfolding.</desc>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220161500 +0700" stop="20261220163000 +0700">
-    <title>Shift: Living in the Digital Age</title>
+    <title>Shift: Beyond Likes: How social media drives change</title>
+    <desc>Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220163000 +0700" stop="20261220170000 +0700">
@@ -38985,7 +39030,8 @@
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220173000 +0700" stop="20261220180000 +0700">
-    <title>REV: Mobility &amp; Innovation</title>
+    <title>REV: BYD’s Europe Trap: Why China’s EV Takeover Is Stalling</title>
+    <desc>BYD wants to become the world’s biggest carmaker by 2030. But factory delays, EU trade barriers and political controversy are testing its European ambitions. Can China’s EV giant still win in Europe?</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220180000 +0700" stop="20261220180200 +0700">
@@ -39035,7 +39081,8 @@
     <desc>Our deep dive format explains the stories that matter -  with clarity, context and journalistic rigor. Each segment goes beyond the headlines to uncover what's driving key developments around the world, featuring sharp analysis, expert voices and exclusive on the ground insights from where events are unfolding.</desc>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220211500 +0700" stop="20261220213000 +0700">
-    <title>Shift: Living in the Digital Age</title>
+    <title>Shift: Beyond Likes: How social media drives change</title>
+    <desc>Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category>Magazine</category>
   </programme>
   <programme channel="ch0000000000100001903" start="20261220213000 +0700" stop="20261220220000 +0700">
@@ -42024,271 +42071,217 @@
     <title>หมูป่าแห่งแอฟริกา</title>
     <category>Documentary</category>
   </programme>
+  <programme channel="ch0000000000100001941" start="20261216060000 +0700" stop="20261217000000 +0700">
+    <title>ถ่ายทอดสด ทรท.</title>
+    <category>Entertainment</category>
+  </programme>
   <programme channel="ch0000000000100001941" start="20261217000000 +0700" stop="20261217030000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217030000 +0700" stop="20261217050000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217050000 +0700" stop="20261217063000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217063000 +0700" stop="20261217073000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217073000 +0700" stop="20261217120000 +0700">
-    <title>รายการพิเศษ</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <title>ถ่ายทอดสด ทรท.</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217120000 +0700" stop="20261217131000 +0700">
     <title>MONO Original</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217131000 +0700" stop="20261217155000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217155000 +0700" stop="20261217180000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <title>PREMIER LEAGUE 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261217180000 +0700" stop="20261217191500 +0700">
     <title>MONO Original</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261217191500 +0700" stop="20261217201500 +0700">
-    <title>Series to the MAX</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261217191500 +0700" stop="20261217203500 +0700">
+    <title>SERIES to The MAX / ข่าวในพระราชสำนัก</title>
+    <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261217201500 +0700" stop="20261217203500 +0700">
-    <title>ข่าวในพระราชสำนัก</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261217203500 +0700" stop="20261217210000 +0700">
+    <title>เชียร์บอล เชียร์บาว</title>
+    <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261217203500 +0700" stop="20261217212000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261217210000 +0700" stop="20261217232000 +0700">
+    <title>PREMIER LEAGUE 2026/2027</title>
+    <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261217212000 +0700" stop="20261217232000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
-  </programme>
-  <programme channel="ch0000000000100001941" start="20261217232000 +0700" stop="20261217235959 +0700">
+  <programme channel="ch0000000000100001941" start="20261217232000 +0700" stop="20261218000000 +0700">
     <title>MONO MORNING SPORTS</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 17 ธ.ค. 69]</desc>
+    <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218000000 +0700" stop="20261218025000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218025000 +0700" stop="20261218045000 +0700">
-    <title>ถ่ายทอดสด EFL Cup (Carabao Cup)</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>ถ่ายทอดสด EFL Cup(Carabao Cup)</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218045000 +0700" stop="20261218070000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218070000 +0700" stop="20261218080000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218080000 +0700" stop="20261218083000 +0700">
     <title>MONO MORNING SPORTS</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218083000 +0700" stop="20261218103000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>PREMIER LEAGUE 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218103000 +0700" stop="20261218134500 +0700">
     <title>MONO Original</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218134500 +0700" stop="20261218163000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218163000 +0700" stop="20261218193000 +0700">
-    <title>รายการพิเศษ</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>ถ่ายทอดสด ทรท.</title>
     <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261218193000 +0700" stop="20261218201500 +0700">
-    <title>Series to the MAX</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
-  </programme>
-  <programme channel="ch0000000000100001941" start="20261218201500 +0700" stop="20261218205500 +0700">
-    <title>ข่าวในพระราชสำนัก</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261218193000 +0700" stop="20261218205500 +0700">
+    <title>SERIES to The MAX / ข่าวในพระราชสำนัก</title>
+    <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218205500 +0700" stop="20261218215500 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261218215500 +0700" stop="20261218235000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <title>PREMIER LEAGUE 2026/2027</title>
     <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261218235000 +0700" stop="20261218235959 +0700">
+  <programme channel="ch0000000000100001941" start="20261218235000 +0700" stop="20261219000000 +0700">
     <title>MONO MORNING SPORTS</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 18 ธ.ค. 69]</desc>
+    <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219000000 +0700" stop="20261219030000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219030000 +0700" stop="20261219050000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219050000 +0700" stop="20261219060000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219060000 +0700" stop="20261219070000 +0700">
     <title>MONO MORNING SPORTS</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219070000 +0700" stop="20261219080000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219080000 +0700" stop="20261219085500 +0700">
-    <title>Tag เพื่อนเที่ยว</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>TAG เพื่อนเที่ยว</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219085500 +0700" stop="20261219093000 +0700">
     <title>HEALTH HACKS</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219093000 +0700" stop="20261219143000 +0700">
-    <title>รายการพิเศษ</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>ถ่ายทอดสด ทรท.</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219143000 +0700" stop="20261219163000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>PREMIER LEAGUE 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261219163000 +0700" stop="20261219193000 +0700">
-    <title>รายการพิเศษ</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+    <title>ถ่ายทอดสด ทรท.</title>
     <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261219193000 +0700" stop="20261219210000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261219193000 +0700" stop="20261219211500 +0700">
+    <title>PREMIER LEAGUE 2026/2027 / ข่าวในพระราชสำนัก</title>
+    <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261219210000 +0700" stop="20261219211500 +0700">
-    <title>ข่าวในพระราชสำนัก</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
-  </programme>
-  <programme channel="ch0000000000100001941" start="20261219211500 +0700" stop="20261219235959 +0700">
-    <title>ถ่ายทอดสด Premier League 2026/27</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 19 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261219211500 +0700" stop="20261220000000 +0700">
+    <title>ถ่ายทอดสด PREMIER LEAGUE 2026/2027</title>
+    <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220000000 +0700" stop="20261220030000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220030000 +0700" stop="20261220050000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220050000 +0700" stop="20261220060000 +0700">
-    <title>Documentary</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>Sports Program</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220060000 +0700" stop="20261220070000 +0700">
     <title>MONO MORNING SPORTS</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220070000 +0700" stop="20261220080000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220080000 +0700" stop="20261220090000 +0700">
-    <title>Tag เพื่อนเที่ยว</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>TAG เพื่อนเที่ยว</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220090000 +0700" stop="20261220093500 +0700">
     <title>HEALTH HACKS</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220093500 +0700" stop="20261220115500 +0700">
     <title>MONO Original</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220115500 +0700" stop="20261220145500 +0700">
-    <title>HOT SEAT ตีซี้ตัวตึง</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>ถ่ายทอดสด SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220145500 +0700" stop="20261220160000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>SV.LEAGUE WOMEN 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220160000 +0700" stop="20261220180000 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>PREMIER LEAGUE 2026/2027</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001941" start="20261220180000 +0700" stop="20261220201500 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+    <title>PREMIER LEAGUE 2026/2027</title>
     <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261220201500 +0700" stop="20261220224500 +0700">
-    <title>ถ่ายทอดสด Premier League 2026/27</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261220201500 +0700" stop="20261220230000 +0700">
+    <title>ถ่ายทอดสด PREMIER LEAGUE 2026/2027 / ข่าวในพระราชสำนัก</title>
+    <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001941" start="20261220224500 +0700" stop="20261220230000 +0700">
-    <title>ข่าวในพระราชสำนัก</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
-  </programme>
-  <programme channel="ch0000000000100001941" start="20261220230000 +0700" stop="20261220235959 +0700">
-    <title>เทปบันทึกภาพการแข่งขันกีฬา</title>
-    <desc>[ออกอากาศทีวีดิจิตอล 20 ธ.ค. 69]</desc>
+  <programme channel="ch0000000000100001941" start="20261220230000 +0700" stop="20261221000000 +0700">
+    <title>PREMIER LEAGUE 2026/2027</title>
+    <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001992" start="20261217000000 +0700" stop="20261217005959 +0700">
     <title>Bloomberg Deals</title>
@@ -43123,9 +43116,134 @@
     <title lang="en">RERUN: Chanthaburi FC vs Pichit United 2025</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002041" start="20261218220000 +0700" stop="20261219000000 +0700">
+  <programme channel="ch0000000000100002041" start="20261218220000 +0700" stop="20261219020000 +0700">
     <title lang="th">รีรัน: หนองบัว พิชญ เอฟซี พบ อุทัยธานี เอฟซี</title>
     <title lang="en">RERUN: Nongbua Pitchaya FC vs Uthai Thani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219020000 +0700" stop="20261219040000 +0700">
+    <title lang="th">รีรัน: เมืองเลย ยูไนเต็ด พบ นครปฐม ยูไนเต็ด</title>
+    <title lang="en">RERUN: Muang Loei United vs Nakhon Pathom United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219040000 +0700" stop="20261219060000 +0700">
+    <title lang="th">รีรัน: ชัยนาท ฮอร์นบิล พบ มหาสารคาม ซีซี เอฟซี</title>
+    <title lang="en">RERUN: Chainat Hornbill FC vs Mahasarakham CC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219060000 +0700" stop="20261219080000 +0700">
+    <title lang="th">รีรัน: พัทยา ยูไนเต็ด พบ อุตรดิตถ์ เอฟซี</title>
+    <title lang="en">RERUN: Pattaya United vs Uttaradit FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219080000 +0700" stop="20261219100000 +0700">
+    <title lang="th">รีรัน: ปัตตานี เอฟซี พบ ระยอง เอฟซี</title>
+    <title lang="en">RERUN: Pattani FC vs Rayong FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219100000 +0700" stop="20261219120000 +0700">
+    <title lang="th">รีรัน: หนองบัว พิชญ เอฟซี พบ อุทัยธานี เอฟซี</title>
+    <title lang="en">RERUN: Nongbua Pitchaya FC vs Uthai Thani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219120000 +0700" stop="20261219140000 +0700">
+    <title lang="th">รีรัน: อุดร บ้านจั่น ยูไนเต็ด พบ ระยอง เอฟซี</title>
+    <title lang="en">RERUN: Udon Banjan United vs Rayong FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219140000 +0700" stop="20261219160000 +0700">
+    <title lang="th">รีรัน: โปลิศ เทโร เอฟซี พบ เชียงใหม่ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Police Tero FC vs Chiangmai United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219160000 +0700" stop="20261219180000 +0700">
+    <title lang="th">รีรัน: ลำพูน วอริเออร์ พบ พีที ประจวบ เอฟซี</title>
+    <title lang="en">RERUN: Lamphun Warriors vs PT Prachuap FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219180000 +0700" stop="20261219183000 +0700">
+    <title lang="th">ลูกยิงประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 12</title>
+    <title lang="en">Goals of the Week Thai League - Matchday 12</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219183000 +0700" stop="20261219210000 +0700">
+    <title lang="th">LIVE: ศรีสะเกษ ยูไนเต็ด พบ สุโขทัย เอฟซี</title>
+    <title lang="en">LIVE: Sisaket United vs Sukhothai FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219210000 +0700" stop="20261219220000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก 2 - สัปดาห์ที่ 15</title>
+    <title lang="en">Highlight of the Week Thai League 2 - Matchday 15</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261219220000 +0700" stop="20261220000000 +0700">
+    <title lang="th">รีรัน: ราษีไศล ยูไนเต็ด พบ ศรีสะเกษ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Rasisalai United vs Sisaket United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220000000 +0700" stop="20261220020000 +0700">
+    <title lang="th">รีรัน: เชียงใหม่ ยูไนเต็ด พบ เมืองเลย ยูไนเต็ด</title>
+    <title lang="en">RERUN: Chiangmai United vs Muang Loei United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220020000 +0700" stop="20261220040000 +0700">
+    <title lang="th">รีรัน: นครปฐม ยูไนเต็ด พบ ขอนแก่น ยูไนเต็ด</title>
+    <title lang="en">RERUN: Nakhon Pathom United vs Khon Kaen United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220040000 +0700" stop="20261220060000 +0700">
+    <title lang="th">รีรัน: มหาสารคาม ซีซี เอฟซี พบ พัทยา ยูไนเต็ด</title>
+    <title lang="en">RERUN: Mahasarakham CC vs Pattaya United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220060000 +0700" stop="20261220080000 +0700">
+    <title lang="th">รีรัน: ขอนแก่น ยูไนเต็ด พบ หนองบัว พิชญ เอฟซี</title>
+    <title lang="en">RERUN: Khon Kaen United vs Nongbua Pitchaya FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220080000 +0700" stop="20261220100000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ ราษีไศล ยูไนเต็ด</title>
+    <title lang="en">RERUN: Singha Chiangrai United vs Rasisalai United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220100000 +0700" stop="20261220120000 +0700">
+    <title lang="th">รีรัน: ศรีสะเกษ ยูไนเต็ด พบ สุโขทัย เอฟซี</title>
+    <title lang="en">RERUN: Sisaket United vs Sukhothai FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220120000 +0700" stop="20261220140000 +0700">
+    <title lang="th">รีรัน: พีที ประจวบ เอฟซี พบ อุทัยธานี เอฟซี</title>
+    <title lang="en">RERUN: PT Prachuap FC vs Uthai Thani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220140000 +0700" stop="20261220160000 +0700">
+    <title lang="th">รีรัน: หนองบัว พิชญ เอฟซี พบ สงขลา เอฟซี</title>
+    <title lang="en">RERUN: Nongbua Pitchaya FC vs Songkhla FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220160000 +0700" stop="20261220180000 +0700">
+    <title lang="th">รีรัน: ระยอง เอฟซี พบ ทรู แบงค็อก ยูไนเต็ด</title>
+    <title lang="en">RERUN: Rayong FC vs True Bangkok United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220180000 +0700" stop="20261220183000 +0700">
+    <title lang="th">ลูกยิงประจำสัปดาห์ ไทยลีก 2 - สัปดาห์ที่ 15</title>
+    <title lang="en">Goals of the Week Thai League 2 - Matchday 15</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220183000 +0700" stop="20261220210000 +0700">
+    <title lang="th">LIVE: ราชบุรี เอฟซี พบ ปัตตานี เอฟซี</title>
+    <title lang="en">LIVE: Ratchaburi FC vs Pattani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220210000 +0700" stop="20261220230000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ ราษีไศล ยูไนเต็ด</title>
+    <title lang="en">RERUN: Singha Chiangrai United vs Rasisalai United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261220230000 +0700" stop="20261221000000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 12</title>
+    <title lang="en">Highlight of the Week Thai League - Matchday 12</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002052" start="20261216220000 +0700" stop="20261217000000 +0700">
@@ -43256,6 +43374,136 @@
   <programme channel="ch0000000000100002052" start="20261218220000 +0700" stop="20261219000000 +0700">
     <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ เอฟซี มหาสารคาม</title>
     <title lang="en">RERUN: Singha Chiangrai United vs FC Mahasarakham</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219000000 +0700" stop="20261219020000 +0700">
+    <title lang="th">รีรัน: กำแพงเพชร เอฟซี พบ สิงห์ เชียงราย ซิตี้</title>
+    <title lang="en">RERUN: Kamphengphet FC vs Singha Chiangrai City</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219020000 +0700" stop="20261219040000 +0700">
+    <title lang="th">รีรัน: อ่างทอง เอฟซี พบ ม. นอร์ทกรุงเทพ</title>
+    <title lang="en">RERUN: Angthong FC vs North Bangkok University</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219040000 +0700" stop="20261219060000 +0700">
+    <title lang="th">รีรัน: แปดริ้ว ซิตี้ พบ สโมสรฟุตบอลราชนาวี</title>
+    <title lang="en">RERUN: Padriew City vs Navy FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219060000 +0700" stop="20261219080000 +0700">
+    <title lang="th">รีรัน: พีเอสยู สุราษฎร์ธานี ซิตี้ พบ สมุย ยูไนเต็ด</title>
+    <title lang="en">RERUN: PSU Suratthani City vs Samui United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219080000 +0700" stop="20261219100000 +0700">
+    <title lang="th">รีรัน: บีเอฟบี พัทยา ซิตี้ พบ คัสตอม ยูไนเต็ด</title>
+    <title lang="en">RERUN: BFB Pattaya City vs Customs United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219100000 +0700" stop="20261219120000 +0700">
+    <title lang="th">รีรัน: เอฟซี ยะลา พบ อุดร ยูไนเต็ด</title>
+    <title lang="en">RERUN: FC Yala vs Udon United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219120000 +0700" stop="20261219140000 +0700">
+    <title lang="th">รีรัน: โปลิศ เทโร เอฟซี พบ เชียงใหม่ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Police Tero FC vs Chiangmai United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219140000 +0700" stop="20261219160000 +0700">
+    <title lang="th">รีรัน: ลำพูน วอริเออร์ พบ พีที ประจวบ เอฟซี</title>
+    <title lang="en">RERUN: Lamphun Warriors vs PT Prachuap FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219160000 +0700" stop="20261219170000 +0700">
+    <title lang="th">รวมช็อตยิงเท้าขวาสุดทรงพลัง ไทยลีก 2 - ตุลาคม 26/27</title>
+    <title lang="en">RIGHT FOOT CANNON Thai League 2 - October 26/27</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219170000 +0700" stop="20261219173000 +0700">
+    <title lang="th">รวมช็อตยิงเท้าขวาสุดทรงพลัง ไทยลีก - พฤศจิกายน 26/27</title>
+    <title lang="en">RIGHT FOOT CANNON Thai League - November 26/27</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219173000 +0700" stop="20261219200000 +0700">
+    <title lang="th">LIVE: ระยอง เอฟซี พบ ทรู แบงค็อก ยูไนเต็ด</title>
+    <title lang="en">LIVE: Rayong FC vs True Bangkok United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219200000 +0700" stop="20261219220000 +0700">
+    <title lang="th">รีรัน: พลังกาญจน์ เอฟซี พบ เมืองทอง ยูไนเต็ด</title>
+    <title lang="en">RERUN: Kanchanaburi Power FC vs Muangthong United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261219220000 +0700" stop="20261220000000 +0700">
+    <title lang="th">รีรัน: พัทยา ยูไนเต็ด พบ อุตรดิตถ์ เอฟซี</title>
+    <title lang="en">RERUN: Pattaya United vs Uttaradit FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220000000 +0700" stop="20261220020000 +0700">
+    <title lang="th">รีรัน: ระนอง พีเจ ยูไนเต็ด พบ ชุมพร ยูไนเต็ด</title>
+    <title lang="en">RERUN: Ranong PJ United vs Chumphon United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220020000 +0700" stop="20261220040000 +0700">
+    <title lang="th">รีรัน: อยุธยา พีเค เอฟซี พบ บางกะปิ เอฟซี</title>
+    <title lang="en">RERUN: Ayutthaya PK FC vs Bangkapi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220040000 +0700" stop="20261220060000 +0700">
+    <title lang="th">รีรัน: ทหารอากาศ เอฟซี พบ ฟูเทร่า ยูไนเต็ด</title>
+    <title lang="en">RERUN: Royal Thai Air Force FC vs Futera United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220060000 +0700" stop="20261220080000 +0700">
+    <title lang="th">รีรัน: ม. ปทุมธานี พบ จามจุรี ยูไนเต็ด</title>
+    <title lang="en">RERUN: Pathumthani University vs Chamchuri United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220080000 +0700" stop="20261220100000 +0700">
+    <title lang="th">รีรัน: บางกอก เอฟซี พบ สมุทรสาคร ซิตี้</title>
+    <title lang="en">RERUN: Bangkok FC vs Samutsakhon City</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220100000 +0700" stop="20261220120000 +0700">
+    <title lang="th">รีรัน: จันทบุรี เอฟซี พบ พิจิตร ยูไนเต็ด 2025</title>
+    <title lang="en">RERUN: Chanthaburi FC vs Pichit United 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220120000 +0700" stop="20261220140000 +0700">
+    <title lang="th">รีรัน: หนองบัว พิชญ เอฟซี พบ สงขลา เอฟซี</title>
+    <title lang="en">RERUN: Nongbua Pitchaya FC vs Songkhla FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220140000 +0700" stop="20261220160000 +0700">
+    <title lang="th">รีรัน: เชียงใหม่ ยูไนเต็ด พบ เมืองเลย ยูไนเต็ด</title>
+    <title lang="en">RERUN: Chiangmai United vs Muang Loei United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220160000 +0700" stop="20261220170000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก 2 - สัปดาห์ที่ 15</title>
+    <title lang="en">Highlight of the Week Thai League 2 - Matchday 15</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220170000 +0700" stop="20261220173000 +0700">
+    <title lang="th">รวมลูกโหม่งทำประตูสุดสวย ไทยลีก - พฤศจิกายน 26/27</title>
+    <title lang="en">KING OF THE AIR Thai League - November 26/27</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220173000 +0700" stop="20261220200000 +0700">
+    <title lang="th">LIVE: ชลบุรี เอฟซี พบ อยุธยา ยูไนเต็ด</title>
+    <title lang="en">LIVE: Chonburi FC vs Ayutthaya United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220200000 +0700" stop="20261220220000 +0700">
+    <title lang="th">รีรัน: นครปฐม ยูไนเต็ด พบ ขอนแก่น ยูไนเต็ด</title>
+    <title lang="en">RERUN: Nakhon Pathom United vs Khon Kaen United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261220220000 +0700" stop="20261221000000 +0700">
+    <title lang="th">รีรัน: มหาสารคาม ซีซี เอฟซี พบ พัทยา ยูไนเต็ด</title>
+    <title lang="en">RERUN: Mahasarakham CC vs Pattaya United</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002171" start="20261216233000 +0700" stop="20261217000000 +0700">
@@ -44147,8 +44395,8 @@
     <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261219091500 +0700" stop="20261219113000 +0700">
-    <title>TBC: Women´s Champions League 26/27: Roma vs Real Madrid</title>
-    <desc>TBC: Matchday 6 of the Women´s Champions League. Real Madrid face Roma in Tre Fontane Stadium.</desc>
+    <title>Women´s Champions League 26/27: Roma vs Real Madrid</title>
+    <desc>Matchday 6 of the Women´s Champions League. Real Madrid face Roma in Tre Fontane Stadium.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261219113000 +0700" stop="20261219120000 +0700">
     <title>The Match Preview</title>
@@ -44158,9 +44406,109 @@
     <title>Real Madrid News</title>
     <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261219123000 +0700" stop="20261219130000 +0700">
+  <programme channel="ch0000000000100002181" start="20261219123000 +0700" stop="20261219145000 +0700">
     <title>The Match</title>
     <desc>Don't miss our first team football action. Catch all the matches in full right here on RealmadridTV</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261219145000 +0700" stop="20261219160500 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261219160500 +0700" stop="20261219182000 +0700">
+    <title>Real Madrid City</title>
+    <desc>We bring you a full preview of Real Madrid's first team activities ahead of each match in all competitions.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261219182000 +0700" stop="20261219203500 +0700">
+    <title>Classic Highlights</title>
+    <desc>Sit back and enjoy some unforgettable moments with Realmadrid TV</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261219203500 +0700" stop="20261219210500 +0700">
+    <title>The Match Preview</title>
+    <desc>A full Real Madrid match preview with expert analysis and exclusive interviews from Real Madrid's top stars.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261219210500 +0700" stop="20261219222000 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261219222000 +0700" stop="20261220003500 +0700">
+    <title>Liga 26/27: Real Racing Club vs Real Madrid</title>
+    <desc>Matchday 11 of Liga. Real Madrid face Real Racing Club in theCampos de Sport de El Sardinero.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220003500 +0700" stop="20261220010000 +0700">
+    <title>The Match Preview</title>
+    <desc>A full Real Madrid match preview with expert analysis and exclusive interviews from Real Madrid's top stars.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220010000 +0700" stop="20261220021500 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220021500 +0700" stop="20261220023000 +0700">
+    <title>Real Madrid News</title>
+    <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220023000 +0700" stop="20261220030000 +0700">
+    <title>The Match Preview</title>
+    <desc>A full Real Madrid match preview with expert analysis and exclusive interviews from Real Madrid's top stars.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220030000 +0700" stop="20261220051000 +0700">
+    <title>Liga 26/27: Real Sociedad vs Real Madrid</title>
+    <desc>Matchday 23 of Liga. Real Madrid face Real Sociedad in the Anoeta Stadium.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220051000 +0700" stop="20261220072000 +0700">
+    <title>Liga 26/27: Barcelona vs Real Madrid</title>
+    <desc>Matchday 10 of Liga. Real Madrid face Barcelona in the Spotify Camp Nou Stadium.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220072000 +0700" stop="20261220093000 +0700">
+    <title>Champions League 26/27: Real Madrid vs RB Leipzig</title>
+    <desc>Matchday 3 of the Champions League. Real Madrid host RB Leipzig r in the Estadio Bernabéu.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220093000 +0700" stop="20261220094500 +0700">
+    <title>Real Madrid News</title>
+    <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220094500 +0700" stop="20261220120000 +0700">
+    <title>Youth League: AEK Athens U19 vs Real Madrid U19</title>
+    <desc>Matchday 4 of theYouth League Real Madrid face AEK Atenas Training Center Stadium.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220120000 +0700" stop="20261220121500 +0700">
+    <title>Real Madrid News</title>
+    <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220121500 +0700" stop="20261220133500 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220133500 +0700" stop="20261220160000 +0700">
+    <title>Champions League 26/27: AEK Athens vs Real Madrid</title>
+    <desc>Matchday 4 of the Champions League Real Madrid face AEK Athens in ALLWIN Arena Stadium.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220160000 +0700" stop="20261220170500 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220170500 +0700" stop="20261220191500 +0700">
+    <title>Liga 26/27: Barcelona vs Real Madrid</title>
+    <desc>Matchday 10 of Liga. Real Madrid face Barcelona in the Spotify Camp Nou Stadium.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220191500 +0700" stop="20261220193500 +0700">
+    <title>The Match Preview</title>
+    <desc>A full Real Madrid match preview with expert analysis and exclusive interviews from Real Madrid's top stars.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220193500 +0700" stop="20261220204000 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220204000 +0700" stop="20261220225000 +0700">
+    <title>Champions League 26/27: Arsenal vs Real Madrid</title>
+    <desc>Matchday 6 of the Champions League Real Madrid face Arsenal in Emirates Stadium.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220225000 +0700" stop="20261220231000 +0700">
+    <title>The Match Preview</title>
+    <desc>A full Real Madrid match preview with expert analysis and exclusive interviews from Real Madrid's top stars.</desc>
+  </programme>
+  <programme channel="ch0000000000100002181" start="20261220231000 +0700" stop="20261221001500 +0700">
+    <title>Real Madrid Pass</title>
+    <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
   </programme>
   <programme channel="ch0000000000100002191" start="20261216234000 +0700" stop="20261217024500 +0700">
     <title lang="th">รีรัน: บัฟฟาโล บิลส์ พบ กรีนเบย์ แพคเกอร์ส</title>
@@ -44287,9 +44635,134 @@
     <title lang="en">RERUN: San Francisco 49ers at Los Angeles Chargers</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002191" start="20261218233000 +0700" stop="20261219023000 +0700">
+  <programme channel="ch0000000000100002191" start="20261218233000 +0700" stop="20261219010000 +0700">
     <title lang="th">เอ็นเอฟแอล ฟิลม์ วีค 5</title>
     <title lang="en">NFL Films Week 5</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219010000 +0700" stop="20261219040500 +0700">
+    <title lang="th">รีรัน: ฮิวสตัน เท็กซันส์ พบ วอชิงตัน คอมแมนเดอร์ส</title>
+    <title lang="en">RERUN: Houston Texans at Washington Commanders</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219040500 +0700" stop="20261219051000 +0700">
+    <title lang="th">เส้นทางสู่รอบเพลย์ออฟ 2025</title>
+    <title lang="en">Road to Playoffs 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219051000 +0700" stop="20261219061500 +0700">
+    <title lang="th">เส้นทางสู่ซุปเปอร์โบลว์ 2025</title>
+    <title lang="en">Road To The Super Bowl 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219061500 +0700" stop="20261219071500 +0700">
+    <title lang="th">เส้นทางสู่รอบเพลย์ออฟ 2025</title>
+    <title lang="en">Road to Playoffs 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219071500 +0700" stop="20261219102000 +0700">
+    <title lang="th">รีรัน: ลอสแอนเจลิส แรมส์ พบ ซานฟรานซิสโก โฟร์ตี้ไนเนอร์ส</title>
+    <title lang="en">RERUN: Los Angeles Rams at San Francisco 49ers</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219102000 +0700" stop="20261219112500 +0700">
+    <title lang="th">รีรัน: เอ็นเอฟแอล ฟิลม์ วีค 3</title>
+    <title lang="en">RERUN: NFL Films Week 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219112500 +0700" stop="20261219143000 +0700">
+    <title lang="th">รีรัน: บัฟฟาโล บิลส์ พบ กรีนเบย์ แพคเกอร์ส</title>
+    <title lang="en">RERUN: Buffalo Bills at Green Bay Packers</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219143000 +0700" stop="20261219173500 +0700">
+    <title lang="th">รีรัน: พิตต์สเบิร์ก สตีลเลอร์ส พบ แจ็กสันวิลล์ แจกัวร์ส</title>
+    <title lang="en">RERUN: Pittsburgh Steelers at Jacksonville Jaguars</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219173500 +0700" stop="20261219203500 +0700">
+    <title lang="th">รีรัน: ซานฟรานซิสโก โฟร์ตี้ไนเนอร์ส พบ ลอสแอนเจลิส ชาร์จเจอร์ส</title>
+    <title lang="en">RERUN: San Francisco 49ers at Los Angeles Chargers</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219203500 +0700" stop="20261219214000 +0700">
+    <title lang="th">เอ็นเอฟแอล ฟิลม์ วีค 1</title>
+    <title lang="en">NFL Films Week 1</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219214000 +0700" stop="20261219224500 +0700">
+    <title lang="th">เอ็นเอฟแอล ฟิลม์ วีค 2</title>
+    <title lang="en">NFL Films Week 2</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219224500 +0700" stop="20261219235000 +0700">
+    <title lang="th">เอ็นเอฟแอล ฟิลม์ วีค 3</title>
+    <title lang="en">NFL Films Week 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261219235000 +0700" stop="20261220005500 +0700">
+    <title lang="th">เส้นทางสู่อินเตอร์เนชันนอล รอบเพลย์ออฟ 2025</title>
+    <title lang="en">International Road To The Playoffs 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220005500 +0700" stop="20261220020000 +0700">
+    <title lang="th">เส้นทางสู่รอบเพลย์ออฟ 2025</title>
+    <title lang="en">Road to Playoffs 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220020000 +0700" stop="20261220030500 +0700">
+    <title lang="th">เส้นทางสู่ซุปเปอร์โบลว์ 2025</title>
+    <title lang="en">Road To The Super Bowl 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220030500 +0700" stop="20261220041000 +0700">
+    <title lang="th">รีรัน: เส้นทางสู่รอบเพลย์ออฟ 2025</title>
+    <title lang="en">RERUN: Road to Playoffs 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220041000 +0700" stop="20261220051500 +0700">
+    <title lang="th">เส้นทางสู่ซุปเปอร์โบลว์ 2025</title>
+    <title lang="en">Road To The Super Bowl 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220051500 +0700" stop="20261220064500 +0700">
+    <title lang="th">เอ็นเอฟแอล ฟิลม์ วีค 5</title>
+    <title lang="en">NFL Films Week 5</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220064500 +0700" stop="20261220095000 +0700">
+    <title lang="th">รีรัน: ดัลลัส คาวบอยส์ พบ ซีแอตเทิล ซีฮอกส์</title>
+    <title lang="en">RERUN: Dallas Cowboys at Seattle Seahawks</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220095000 +0700" stop="20261220125500 +0700">
+    <title lang="th">รีรัน: มินนิโซตา ไวกิงส์ พบ นิวอิงแลนด์ แพทริออตส์</title>
+    <title lang="en">RERUN: Minnesota Vikings at New England Patriots</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220125500 +0700" stop="20261220135500 +0700">
+    <title lang="th">รีรัน: เส้นทางสู่อินเตอร์เนชันนอล รอบเพลย์ออฟ 2025</title>
+    <title lang="en">RERUN: International Road To The Playoffs 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220135500 +0700" stop="20261220170000 +0700">
+    <title lang="th">รีรัน: แคนซัสซิตี ชีฟส์ พบ ลอสแอนเจลิส แรมส์</title>
+    <title lang="en">RERUN: Kansas City Chiefs at Los Angeles Rams</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220170000 +0700" stop="20261220200500 +0700">
+    <title lang="th">รีรัน: ฟิลาเดลเฟีย อีเกิลส์ พบ ดัลลัส คาวบอยส์</title>
+    <title lang="en">RERUN: Philadelphia Eagles at Dallas Cowboys</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220200500 +0700" stop="20261220230000 +0700">
+    <title lang="th">รีรัน: ลาสเวกัส เรเดอร์ส พบ คลีฟแลนด์ บราวนส์</title>
+    <title lang="en">RERUN: Las Vegas Raiders at Cleveland Browns</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261220230000 +0700" stop="20261221000000 +0700">
+    <title lang="th">รีรัน: เส้นทางสู่ซุปเปอร์โบลว์ 2025</title>
+    <title lang="en">RERUN: Road To The Super Bowl 2025</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002261" start="20261216200000 +0700" stop="20261217010000 +0700">
@@ -44380,6 +44853,76 @@
   <programme channel="ch0000000000100002261" start="20261219010000 +0700" stop="20261219035000 +0700">
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (18 ธันวาคม 2026)</title>
     <title lang="en">RERUN: Rajadamnern Knockout (18 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219035000 +0700" stop="20261219080000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (23 ตุลาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (23 OCT 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219080000 +0700" stop="20261219105000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (18 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (18 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219105000 +0700" stop="20261219150000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (27 ตุลาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (27 OCT 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219150000 +0700" stop="20261219175000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (18 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (18 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219175000 +0700" stop="20261219191000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (02 พฤศจิกายน 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (02 NOV 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219191000 +0700" stop="20261219230000 +0700">
+    <title lang="th">LIVE: มวยราชดำเนิน เวิลด์ ซีรีส์ (19 ธันวาคม 2026)</title>
+    <title lang="en">LIVE: Rajadamnern World Series (19 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261219230000 +0700" stop="20261220010000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (03 พฤศจิกายน 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (03 NOV 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261220010000 +0700" stop="20261220040000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน เวิลด์ ซีรีส์ (27 มิถุนายน 2026)</title>
+    <title lang="en">RERUN: Rajadamnern World Series (27 June 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261220040000 +0700" stop="20261220075000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน เวิลด์ ซีรีส์ (19 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern World Series (19 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261220075000 +0700" stop="20261220110000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน เวิลด์ ซีรีส์ (04 กรกฎาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern World Series (04 July 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261220110000 +0700" stop="20261220145000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน เวิลด์ ซีรีส์ (19 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern World Series (19 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261220145000 +0700" stop="20261220180000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน เวิลด์ ซีรีส์ (18 กรกฎาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern World Series (18 July 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261220180000 +0700" stop="20261220200000 +0700">
+    <title lang="th">LIVE: ศึกเกียรติเพชร (20 ธันวาคม 2026)</title>
+    <title lang="en">LIVE: Kiatpetch (20 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261220200000 +0700" stop="20261221010000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (06 พฤศจิกายน 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (06 NOV 2026)</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002401" start="20261216233000 +0700" stop="20261217000000 +0700">
@@ -47594,8 +48137,8 @@
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220070500 +0700" stop="20261220085500 +0700">
-    <title>United Rugby Championship: Stormers v Lions</title>
-    <desc>Coverage of the URC season.</desc>
+    <title>URC: Stormers v Lions</title>
+    <desc>DHL Stadium sets the stage for this all-South African URC clash between the DHL Stormers and the 10bet Lions.</desc>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220085500 +0700" stop="20261220092500 +0700">
@@ -47604,13 +48147,13 @@
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220092500 +0700" stop="20261220111500 +0700">
-    <title>United Rugby Championship: Cardiff v Dragons</title>
-    <desc>Coverage of the URC season.</desc>
+    <title>URC: Cardiff v Dragons</title>
+    <desc>Cardiff and Dragons meet in this URC contest at Cardiff Arms Park.</desc>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220111500 +0700" stop="20261220130500 +0700">
-    <title>United Rugby Championship: Sharks v Bulls</title>
-    <desc>Coverage of the URC season.</desc>
+    <title>URC: Sharks v Bulls</title>
+    <desc>The Hollywoodbets Sharks welcome the Vodacom Bulls to Hollywoodbets Kings Park for this South African URC clash.</desc>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220130500 +0700" stop="20261220133500 +0700">
@@ -47619,23 +48162,23 @@
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220133500 +0700" stop="20261220152500 +0700">
-    <title>United Rugby Championship: Leinster v Glasgow Warriors</title>
-    <desc>Coverage of the URC season.</desc>
+    <title>URC: Leinster v Glasgow Warriors</title>
+    <desc>Laya Arena hosts this URC encounter between Leinster and Glasgow Warriors.</desc>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220152500 +0700" stop="20261220171500 +0700">
     <title>Top 14: Lyon v Toulon</title>
-    <desc>Coverage of the Top 14 the top-tier league in French rugby.</desc>
+    <desc>Lyon and Toulon face off in this TOP 14 matchup from Matmut Stadium de Gerland.</desc>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220171500 +0700" stop="20261220190500 +0700">
     <title>Top 14: Clermont Auvergne v Montpellier</title>
-    <desc>Coverage of the Top 14 the top-tier league in French rugby.</desc>
+    <desc>Clermont Auvergne welcome Montpellier to Stade Marcel Michelin for this TOP 14 clash.</desc>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220190500 +0700" stop="20261220205500 +0700">
     <title>Top 14: Stade Francais v Toulouse</title>
-    <desc>Coverage of the Top 14 the top-tier league in French rugby.</desc>
+    <desc>Stade Jean-Bouin hosts this TOP 14 encounter between Stade Francais and Toulouse.</desc>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220205500 +0700" stop="20261220215500 +0700">
@@ -47644,7 +48187,7 @@
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002561" start="20261220215500 +0700" stop="20261221000000 +0700">
-    <title>LIVE: Gallagher Premiership: Bristol v Narlequins</title>
+    <title>LIVE: Gallagher Premiership: Bristol v Harlequins</title>
     <desc>All the action from the 2026/27 Gallagher Premiership England's top level of rugby union.</desc>
     <category>Sport</category>
   </programme>
