@@ -340,6 +340,11 @@
     <display-name lang="en">PLAY SPORTS BUNDESLIGA 521</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
   </channel>
+  <channel id="ch0000000000100002742">
+    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 526</display-name>
+    <display-name lang="en">PLAY SPORTS BUNDESLIGA 526</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
+  </channel>
   <channel id="ch0000000000100002401">
     <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 551</display-name>
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
@@ -353,6 +358,11 @@
   <channel id="ch0000000000100002511">
     <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 561</display-name>
     <display-name lang="en">PLAY SPORTS PGA Tour 561</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
+  </channel>
+  <channel id="ch0000000000100002523">
+    <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 564</display-name>
+    <display-name lang="en">PLAY SPORTS PGA Tour 564</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
   </channel>
   <channel id="ch0000000000100002525">
@@ -45213,6 +45223,51 @@
     <title lang="en">the Memorial Tournament presented by Workday Highlights Final</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002523" start="20261216000000 +0700" stop="20261217000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261217000000 +0700" stop="20261218000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261218000000 +0700" stop="20261219000000 +0700">
+    <title lang="th">เริ่มเวลา 00.00 น. พีเอ็นซี แชมเปียนชิป วันที่ 1 รอบที่ 1</title>
+    <title lang="en">UPCOMING at 12AM: PNC Championship Day 1 Round 1</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261219000000 +0700" stop="20261219023000 +0700">
+    <title lang="th">LIVE: พีเอ็นซี แชมเปียนชิป วันที่ 1 รอบที่ 1</title>
+    <title lang="en">LIVE: PNC Championship Day 1 Round 1</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261219023000 +0700" stop="20261220000000 +0700">
+    <title lang="th">เริ่มเวลา 01.00 น. พีเอ็นซี แชมเปียนชิป วันที่ 2 รอบที่ 2</title>
+    <title lang="en">UPCOMING at 1AM: PNC Championship Day 2 Round 2</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261220000000 +0700" stop="20261220010000 +0700">
+    <title lang="th">เริ่มเวลา 01.00 น. พีเอ็นซี แชมเปียนชิป วันที่ 2 รอบที่ 2</title>
+    <title lang="en">UPCOMING at 1AM: PNC Championship Day 2 Round 2</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261220010000 +0700" stop="20261220060000 +0700">
+    <title lang="th">LIVE: พีเอ็นซี แชมเปียนชิป 2 รอบที่ 2</title>
+    <title lang="en">LIVE: PNC Championship Day 2 Round 2</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261220060000 +0700" stop="20261220233000 +0700">
+    <title lang="th">เริ่มเวลา 23.30 น. พีเอ็นซี แชมเปียนชิป วันที่ 3 รอบที่ 3</title>
+    <title lang="en">UPCOMING at 1AM: PNC Championship Day 3 Round Final</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002523" start="20261220233000 +0700" stop="20261221043000 +0700">
+    <title lang="th">LIVE: พีเอ็นซี แชมเปียนชิป 3 รอบที่ 3</title>
+    <title lang="en">LIVE: PNC Championship Day 3 Round Final</title>
+    <category>Sports</category>
+  </programme>
   <programme channel="ch0000000000100002525" start="20261216234000 +0700" stop="20261217001000 +0700">
     <title lang="th">เคพีเอ็มจี วีเมนส์ พีจีเอ แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
     <title lang="en">KPMG Women's PGA Championship Highlights Final</title>
@@ -48466,6 +48521,66 @@
     <title lang="th">รีรัน: บุนเดสลีกา สเปเชียล 2026-27: แมตซ์เดย์ 7</title>
     <title lang="en">RERUN: Bundesliga Special 2026-27: Matchday 7</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261216000000 +0700" stop="20261217000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261217000000 +0700" stop="20261218000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261218000000 +0700" stop="20261219000000 +0700">
+    <title lang="th">เริ่มเวลา 00:30 น. เนิร์นแบร์ก พบ ออสนาบรุค</title>
+    <title lang="en">Kick Off 12.30AM: 1. FC Nuernberg vs VfL Osnabrueck</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261219000000 +0700" stop="20261219003000 +0700">
+    <title lang="th">เริ่มเวลา 00:30 น. เนิร์นแบร์ก พบ ออสนาบรุค</title>
+    <title lang="en">Kick Off 12.30AM: 1. FC Nuernberg vs VfL Osnabrueck</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261219003000 +0700" stop="20261219023000 +0700">
+    <title lang="th">LIVE: เนิร์นแบร์ก พบ ออสนาบรุค (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
+    <title lang="en">LIVE: 1. FC Nuernberg vs VfL Osnabrueck (Bundesliga 2 - Matchday 16)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261219023000 +0700" stop="20261219190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 น. โวล์ฟสบวร์ก พบ อาร์มิเนีย บีเลเฟลด์</title>
+    <title lang="en">Kick Off 7PM: VfL Wolfsburg vs DSC Arminia Bielefeld</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261219190000 +0700" stop="20261219210000 +0700">
+    <title lang="th">LIVE: โวล์ฟสบวร์ก พบ อาร์มิเนีย บีเลเฟลด์ (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
+    <title lang="en">LIVE: VfL Wolfsburg vs DSC Arminia Bielefeld (Bundesliga 2 - Matchday 16)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261219210000 +0700" stop="20261220023000 +0700">
+    <title lang="th">เริ่มเวลา 02:30 น. โบคุม พบ มักเดบวร์ก</title>
+    <title lang="en">Kick Off 2.30AM: VfL Bochum vs 1. FC Magdeburg</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261220023000 +0700" stop="20261220043000 +0700">
+    <title lang="th">LIVE: โบคุม พบ มักเดบวร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
+    <title lang="en">LIVE: VfL Bochum vs 1. FC Magdeburg (Bundesliga 2 - Matchday 16)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261220043000 +0700" stop="20261220193000 +0700">
+    <title lang="th">เริ่มเวลา 19:30 น. ฮันโนเวอร์ 96 พบ ไกเซอร์สเลาเทิร์น</title>
+    <title lang="en">Kick Off 7.30PM: Hannover 96 vs 1. FC Kaiserslautern</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261220193000 +0700" stop="20261220213000 +0700">
+    <title lang="th">LIVE: ฮันโนเวอร์ 96 พบ ไกเซอร์สเลาเทิร์น (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
+    <title lang="en">LIVE: Hannover 96 vs 1. FC Kaiserslautern (Bundesliga 2 - Matchday 16)</title>
+    <category>Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002742" start="20261220213000 +0700" stop="20261221000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100002901" start="20261217000000 +0700" stop="20261217235959 +0700">
     <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
