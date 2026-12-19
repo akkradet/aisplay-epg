@@ -108,8 +108,8 @@ Add either of these URL links directly to your IPTV player (such as Tivimate, IP
 | `ch0000000000100002052` | 652 | PLAY SPORTS BALLTHAI 652 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png" height="30" alt="PLAY SPORTS BALLTHAI 652"> |
 | `ch0000000000100002091` | 653 | PLAY SPORTS BALLTHAI 653 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png" height="30" alt="PLAY SPORTS BALLTHAI 653"> |
 | `ch0000000000100002092` | 654 | PLAY SPORTS BALLTHAI 654 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png" height="30" alt="PLAY SPORTS BALLTHAI 654"> |
-| `ch0000000000100002094` | 656 | PLAY SPORTS BALLTHAI 656 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116133807088672.png" height="30" alt="PLAY SPORTS BALLTHAI 656"> |
-| `ch0000000000100002095` | 657 | PLAY SPORTS BALLTHAI 657 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116133807088672.png" height="30" alt="PLAY SPORTS BALLTHAI 657"> |
+| `ch0000000000100002094` | 656 | PLAY SPORTS BALLTHAI 656 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png" height="30" alt="PLAY SPORTS BALLTHAI 656"> |
+| `ch0000000000100002095` | 657 | PLAY SPORTS BALLTHAI 657 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png" height="30" alt="PLAY SPORTS BALLTHAI 657"> |
 | `ch0000000000100002096` | 658 | PLAY SPORTS BALLTHAI 658 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png" height="30" alt="PLAY SPORTS BALLTHAI 658"> |
 | `ch0000000000100002097` | 659 | PLAY SPORTS BALLTHAI 659 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png" height="30" alt="PLAY SPORTS BALLTHAI 659"> |
 | `ch0000000000100001281` | 716 | ETV | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133256006672.png" height="30" alt="ETV"> |

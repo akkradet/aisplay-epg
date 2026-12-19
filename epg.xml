@@ -448,12 +448,12 @@
   <channel id="ch0000000000100002094">
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116133807088672.png"/>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
   </channel>
   <channel id="ch0000000000100002095">
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 657</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 657</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116133807088672.png"/>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
   </channel>
   <channel id="ch0000000000100002096">
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 658</display-name>
@@ -47534,9 +47534,59 @@
     <title lang="en">Volvo China Open Highlights Round 3</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002528" start="20261220142000 +0700" stop="20261220173000 +0700">
+  <programme channel="ch0000000000100002528" start="20261220142000 +0700" stop="20261220191500 +0700">
     <title lang="th">รีรัน: วอลโว่ ไชน่า โอเพ่น รอบสุดท้าย</title>
     <title lang="en">RERUN: Volvo China Open Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261220191500 +0700" stop="20261220193500 +0700">
+    <title lang="th">การแข่งขันกอล์ฟเนดแบงก์ อิน ฮอนเนอร์ ออฟ แกรี่ เพลเยอร์ ไฮไลต์ รอบ 3</title>
+    <title lang="en">Nedbank Golf Challenge in honour of Gary Player Highlights Round 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261220193500 +0700" stop="20261221010000 +0700">
+    <title lang="th">รีรัน: การแข่งขันกอล์ฟเนดแบงก์ อิน ฮอนเนอร์ ออฟ แกรี่ เพลเยอร์ รอบสุดท้าย</title>
+    <title lang="en">RERUN: Nedbank Golf Challenge in honour of Gary Player Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221010000 +0700" stop="20261221012000 +0700">
+    <title lang="th">แคปิตอลดอตคอม ออสเตรเลียน โอเพ่น ไฮไลต์ รอบ 3</title>
+    <title lang="en">Capitol.com Australian Open Highlights Round 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221012000 +0700" stop="20261221063500 +0700">
+    <title lang="th">รีรัน: แคปิตอลดอตคอม ออสเตรเลียน โอเพ่น รอบสุดท้าย</title>
+    <title lang="en">RERUN: Capitol.com Australian Open Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221063500 +0700" stop="20261221070000 +0700">
+    <title lang="th">บีเอ็มดับเบิลยู ออสเตรเลียน พีจีเอ แชมเปียนชิพ ไฮไลต์ รอบ 3</title>
+    <title lang="en">BMW Australian PGA Championship Highlights Round 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221070000 +0700" stop="20261221125500 +0700">
+    <title lang="th">รีรัน: บีเอ็มดับเบิลยู ออสเตรเลียน พีจีเอ แชมเปียนชิพ รอบสุดท้าย</title>
+    <title lang="en">RERUN: BMW Australian PGA Championship Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221125500 +0700" stop="20261221132500 +0700">
+    <title lang="th">ดีพี เวิลด์ ทัวร์ แชมเปียนชิพ ที่ดูไบ ไฮไลต์ รอบ 3</title>
+    <title lang="en">DP WORLD TOUR CHAMPIONSHIP Highlights Round 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221132500 +0700" stop="20261221194000 +0700">
+    <title lang="th">รีรัน: ดีพี เวิลด์ ทัวร์ แชมเปียนชิพ ที่ดูไบ รอบสุดท้าย</title>
+    <title lang="en">RERUN: DP WORLD TOUR CHAMPIONSHIP Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221194000 +0700" stop="20261221200500 +0700">
+    <title lang="th">อาบูดาบี เอชเอสบีซี แชมเปียนชิพ ไฮไลต์ รอบ 3</title>
+    <title lang="en">ABU DHABI HSBC CHAMPIONSHIP Highlights Round 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261221200500 +0700" stop="20261222021500 +0700">
+    <title lang="th">รีรัน: อาบูดาบี เอชเอสบีซี แชมเปียนชิพ รอบสุดท้าย</title>
+    <title lang="en">RERUN: ABU DHABI HSBC CHAMPIONSHIP Final</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002530" start="20261217220000 +0700" stop="20261218000000 +0700">
@@ -49650,20 +49700,32 @@
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ch0000000000100002901" start="20261219000000 +0700" stop="20261219235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
+    <title lang="th">เริ่ม 01:00 20/12/2026 WTGL ลอสแอนเจลิส พบ บอสตัน</title>
+    <title lang="en">Upcoming at 1AM on 20/12/2026 WTGL Los Angeles vs Boston</title>
     <category lang="th">กีฬา</category>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="ch0000000000100002901" start="20261220000000 +0700" stop="20261220235959 +0700">
+  <programme channel="ch0000000000100002901" start="20261220000000 +0700" stop="20261220010000 +0700">
+    <title lang="th">เริ่ม 01:00 WTGL ลอสแอนเจลิส พบ บอสตัน</title>
+    <title lang="en">Upcoming at 1AM WTGL Los Angeles vs Boston</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002901" start="20261220010000 +0700" stop="20261220030000 +0700">
+    <title lang="th">LIVE: WTGL: ลอสแอนเจลิส พบ บอสตัน</title>
+    <title lang="en">LIVE: WTGL: Los Angeles vs Boston</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002901" start="20261220030000 +0700" stop="20261220235959 +0700">
     <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
     <title lang="en">No Broadcast</title>
     <category lang="th">กีฬา</category>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ch0000000000100002901" start="20261221000000 +0700" stop="20261221235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
+    <title lang="th">เริ่ม 08:00 22/12/2026 WTGL ลอสแอนเจลิส พบ มอเตอร์ ซิตี้</title>
+    <title lang="en">Upcoming at 8AM on 22/12/2026 WTGL Los Angeles Golf Club vs Motor City Golf Club</title>
     <category lang="th">กีฬา</category>
     <category lang="en">Sports</category>
   </programme>
