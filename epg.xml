@@ -345,11 +345,6 @@
     <display-name lang="en">PLAY SPORTS BUNDESLIGA 522</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116130540088667.png"/>
   </channel>
-  <channel id="ch0000000000100002742">
-    <display-name lang="th">เพลย์สปอร์ต บุนเดสลีกา 526</display-name>
-    <display-name lang="en">PLAY SPORTS BUNDESLIGA 526</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116131414088668.png"/>
-  </channel>
   <channel id="ch0000000000100002401">
     <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 551</display-name>
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
@@ -358,6 +353,16 @@
   <channel id="ch0000000000100002191">
     <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 556</display-name>
     <display-name lang="en">PLAY SPORTS NFL 556</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
+  </channel>
+  <channel id="ch0000000000100002251">
+    <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 557</display-name>
+    <display-name lang="en">PLAY SPORTS NFL 557</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
+  </channel>
+  <channel id="ch0000000000100002252">
+    <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 558</display-name>
+    <display-name lang="en">PLAY SPORTS NFL 558</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
   </channel>
   <channel id="ch0000000000100002511">
@@ -419,36 +424,6 @@
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 652</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
-  </channel>
-  <channel id="ch0000000000100002091">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
-  </channel>
-  <channel id="ch0000000000100002094">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002095">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 657</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 657</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002096">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 658</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 658</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002097">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 659</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 659</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
-  </channel>
-  <channel id="ch0000000000100002098">
-    <display-name lang="th">เพลย์สปอร์ต บอลไทย 660</display-name>
-    <display-name lang="en">PLAY SPORTS BALLTHAI 660</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
   </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
@@ -43722,236 +43697,6 @@
     <title lang="en">RERUN: Muangthong United vs Kasetsart FC</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002091" start="20261219000000 +0700" stop="20261219183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 สิงห์ เชียงราย ยูไนเต็ด พบ ราษีไศล (T1 - สัปดาห์ที่ 13)</title>
-    <title lang="en">Kick Off 18:30 Singha Chiangrai United vs Rasisalai (T1 - Matchday 13)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261219183000 +0700" stop="20261219203000 +0700">
-    <title lang="th">LIVE: สิงห์ เชียงราย ยูไนเต็ด พบ ราษีไศล (T1 - สัปดาห์ที่ 13)</title>
-    <title lang="en">LIVE: Singha Chiangrai United vs Rasisalai (T1 - Matchday 13)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261219203000 +0700" stop="20261219235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261220000000 +0700" stop="20261220180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 บุรีรัมย์ พบ ลำพูน (T1 - สัปดาห์ที่ 13)</title>
-    <title lang="en">Kick Off 18:00 Buriram vs Lamphun (T1 - Matchday 13)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261220180000 +0700" stop="20261220200000 +0700">
-    <title lang="th">LIVE: บุรีรัมย์ พบ ลำพูน (T1 - สัปดาห์ที่ 13)</title>
-    <title lang="en">LIVE: Buriram vs Lamphun (T1 - Matchday 13)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261220200000 +0700" stop="20261220235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261221000000 +0700" stop="20261221235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002091" start="20261222000000 +0700" stop="20261222235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261219000000 +0700" stop="20261219180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 หนองบัว พิชญ พบ สงขลา (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 18:00 Nongbua Pitchaya vs Songkhla (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261219180000 +0700" stop="20261219200000 +0700">
-    <title lang="th">LIVE: หนองบัว พิชญ พบ สงขลา (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Nongbua Pitchaya vs Songkhla (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261219200000 +0700" stop="20261219235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261220000000 +0700" stop="20261220180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 จันทบุรี พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 18:00 Chanthaburi vs Nakhon Ratchasima Mazda (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261220180000 +0700" stop="20261220200000 +0700">
-    <title lang="th">LIVE: จันทบุรี พบ นครราชสีมา มาสด้า (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Chanthaburi vs Nakhon Ratchasima Mazda (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261220200000 +0700" stop="20261220235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261221000000 +0700" stop="20261221235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002094" start="20261222000000 +0700" stop="20261222235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261219000000 +0700" stop="20261219183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 เชียงใหม่ ยูไนเต็ด พบ เมืองเลย (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 18:30 Chiangmai United vs Muang Loei (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261219183000 +0700" stop="20261219203000 +0700">
-    <title lang="th">LIVE: เชียงใหม่ ยูไนเต็ด พบ เมืองเลย (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Chiangmai United vs Muang Loei (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261219203000 +0700" stop="20261219235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261220000000 +0700" stop="20261220180000 +0700">
-    <title lang="th">เริ่มเวลา 18:00 โปลิศ เทโร พบ แพร่ (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 18:00 Police Tero vs Phrae (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261220180000 +0700" stop="20261220200000 +0700">
-    <title lang="th">LIVE: โปลิศ เทโร พบ แพร่ (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Police Tero vs Phrae (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261220200000 +0700" stop="20261220235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261221000000 +0700" stop="20261221235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002095" start="20261222000000 +0700" stop="20261222235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261219000000 +0700" stop="20261219190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 นครปฐม พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 19:00 Nakhon Pathom vs Khonkaen United (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261219190000 +0700" stop="20261219210000 +0700">
-    <title lang="th">LIVE: นครปฐม พบ ขอนแก่น ยูไนเต็ด (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Nakhon Pathom vs Khonkaen United (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261219210000 +0700" stop="20261219235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261220000000 +0700" stop="20261220183000 +0700">
-    <title lang="th">เริ่มเวลา 18:30 พีที สตูล พบ ชัยนาท ฮอร์นบิล (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 18:30 PT Satun vs Chainat Hornbill (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261220183000 +0700" stop="20261220203000 +0700">
-    <title lang="th">LIVE: พีที สตูล พบ ชัยนาท ฮอร์นบิล (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: PT Satun vs Chainat Hornbill (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261220203000 +0700" stop="20261220235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261221000000 +0700" stop="20261221235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002096" start="20261222000000 +0700" stop="20261222235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261219000000 +0700" stop="20261219193000 +0700">
-    <title lang="th">เริ่มเวลา 19:30 มหาสารคาม ซีซี พบ พัทยา (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 19:30 Mahasarakham CC vs Pattaya (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261219193000 +0700" stop="20261219213000 +0700">
-    <title lang="th">LIVE: มหาสารคาม ซีซี พบ พัทยา (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Mahasarakham CC vs Pattaya (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261219213000 +0700" stop="20261219235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261220000000 +0700" stop="20261220190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 อุตรดิตถ์ พบ พลังกาญจน์ (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 19:00 Uttaradit vs Kanchanaburi Power (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261220190000 +0700" stop="20261220210000 +0700">
-    <title lang="th">LIVE: อุตรดิตถ์ พบ พลังกาญจน์ (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Uttaradit vs Kanchanaburi Power (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261220210000 +0700" stop="20261220235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261221000000 +0700" stop="20261221235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002097" start="20261222000000 +0700" stop="20261222235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002098" start="20261219000000 +0700" stop="20261219235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002098" start="20261220000000 +0700" stop="20261220190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 เมืองทอง พบ เกษตรศาสตร์ (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">Kick Off 19:00 Muangthong vs Kasetsart (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002098" start="20261220190000 +0700" stop="20261220210000 +0700">
-    <title lang="th">LIVE: เมืองทอง พบ เกษตรศาสตร์ (T2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Muangthong vs Kasetsart (T2 - Matchday 16)</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002098" start="20261220210000 +0700" stop="20261220235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002098" start="20261221000000 +0700" stop="20261221235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100002098" start="20261222000000 +0700" stop="20261222235959 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Football</category>
-  </programme>
   <programme channel="ch0000000000100002171" start="20261218233000 +0700" stop="20261219000000 +0700">
     <title>PL: Arsenal v United 96/97</title>
     <desc>United Archives 19/2/97. There's always drama when these two meet, and this clash from February 1997 had it in abundance.</desc>
@@ -45125,6 +44870,76 @@
     <title lang="th">รีรัน: นิวอิงแลนด์ แพทริออตส์ พบ แคนซัสซิตี ชีฟส์</title>
     <title lang="en">RERUN: New England Patriots at Kansas City Chiefs</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002251" start="20261218000000 +0700" stop="20261219000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002251" start="20261219000000 +0700" stop="20261220000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002251" start="20261220000000 +0700" stop="20261221000000 +0700">
+    <title lang="th">เริ่มเวลา 01:00 น.แจ็กสันวิลล์ แจกัวร์ส พบ ฮิวสตัน เท็กซันส์</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002251" start="20261221000000 +0700" stop="20261221010000 +0700">
+    <title lang="th">เริ่มเวลา 01:00 น.แจ็กสันวิลล์ แจกัวร์ส พบ ฮิวสตัน เท็กซันส์</title>
+    <title lang="en">Start 1AM: Jacksonville Jaguars vs Houston Texans</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002251" start="20261221010000 +0700" stop="20261221040000 +0700">
+    <title lang="th">LIVE: แจ็กสันวิลล์ แจกัวร์ส พบ ฮิวสตัน เท็กซันส์</title>
+    <title lang="en">LIVE: Jacksonville Jaguars vs Houston Texans</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002251" start="20261221040000 +0700" stop="20261222000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002251" start="20261222000000 +0700" stop="20261223000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002252" start="20261218000000 +0700" stop="20261219000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002252" start="20261219000000 +0700" stop="20261220000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002252" start="20261220000000 +0700" stop="20261221000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002252" start="20261221000000 +0700" stop="20261221042500 +0700">
+    <title lang="th">เริ่มเวลา 04:25 น. เดนเวอร์ บรองโกส์ พบ ลาสเวกัส เรเดอร์ส</title>
+    <title lang="en">Start 4.25AM: Denver Broncos vs Las Vegas Raiders</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002252" start="20261221042500 +0700" stop="20261221072500 +0700">
+    <title lang="th">LIVE: เดนเวอร์ บรองโกส์ พบ ลาสเวกัส เรเดอร์ส</title>
+    <title lang="en">LIVE: Denver Broncos vs Las Vegas Raiders</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002252" start="20261221072500 +0700" stop="20261222000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
+  </programme>
+  <programme channel="ch0000000000100002252" start="20261222000000 +0700" stop="20261223000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NFL, American Football</category>
   </programme>
   <programme channel="ch0000000000100002261" start="20261218220000 +0700" stop="20261219010000 +0700">
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (19 ตุลาคม 2026)</title>
@@ -49449,91 +49264,31 @@
     <title lang="en">No Broadcast</title>
     <category>Sports</category>
   </programme>
-  <programme channel="ch0000000000100002742" start="20261218000000 +0700" stop="20261219000000 +0700">
-    <title lang="th">เริ่มเวลา 00:30 น. เนิร์นแบร์ก พบ ออสนาบรุค</title>
-    <title lang="en">Kick Off 12.30AM: 1. FC Nuernberg vs VfL Osnabrueck</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261219000000 +0700" stop="20261219003000 +0700">
-    <title lang="th">เริ่มเวลา 00:30 น. เนิร์นแบร์ก พบ ออสนาบรุค</title>
-    <title lang="en">Kick Off 12.30AM: 1. FC Nuernberg vs VfL Osnabrueck</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261219003000 +0700" stop="20261219023000 +0700">
-    <title lang="th">LIVE: เนิร์นแบร์ก พบ ออสนาบรุค (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: 1. FC Nuernberg vs VfL Osnabrueck (Bundesliga 2 - Matchday 16)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261219023000 +0700" stop="20261219190000 +0700">
-    <title lang="th">เริ่มเวลา 19:00 น. โวล์ฟสบวร์ก พบ อาร์มิเนีย บีเลเฟลด์</title>
-    <title lang="en">Kick Off 7PM: VfL Wolfsburg vs DSC Arminia Bielefeld</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261219190000 +0700" stop="20261219210000 +0700">
-    <title lang="th">LIVE: โวล์ฟสบวร์ก พบ อาร์มิเนีย บีเลเฟลด์ (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: VfL Wolfsburg vs DSC Arminia Bielefeld (Bundesliga 2 - Matchday 16)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261219210000 +0700" stop="20261220023000 +0700">
-    <title lang="th">เริ่มเวลา 02:30 น. โบคุม พบ มักเดบวร์ก</title>
-    <title lang="en">Kick Off 2.30AM: VfL Bochum vs 1. FC Magdeburg</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261220023000 +0700" stop="20261220043000 +0700">
-    <title lang="th">LIVE: โบคุม พบ มักเดบวร์ก (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: VfL Bochum vs 1. FC Magdeburg (Bundesliga 2 - Matchday 16)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261220043000 +0700" stop="20261220193000 +0700">
-    <title lang="th">เริ่มเวลา 19:30 น. ฮันโนเวอร์ 96 พบ ไกเซอร์สเลาเทิร์น</title>
-    <title lang="en">Kick Off 7.30PM: Hannover 96 vs 1. FC Kaiserslautern</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261220193000 +0700" stop="20261220213000 +0700">
-    <title lang="th">LIVE: ฮันโนเวอร์ 96 พบ ไกเซอร์สเลาเทิร์น (บุนเดสลีกา 2 - สัปดาห์ที่ 16)</title>
-    <title lang="en">LIVE: Hannover 96 vs 1. FC Kaiserslautern (Bundesliga 2 - Matchday 16)</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261220213000 +0700" stop="20261221000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261221000000 +0700" stop="20261222000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002742" start="20261222000000 +0700" stop="20261223000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
   <programme channel="ch0000000000100002901" start="20261219000000 +0700" stop="20261219235959 +0700">
-    <title lang="th">เริ่ม 01:00 20/12/2026 WTGL ลอสแอนเจลิส พบ บอสตัน</title>
-    <title lang="en">Upcoming at 1AM on 20/12/2026 WTGL Los Angeles vs Boston</title>
-    <category lang="th">กีฬา</category>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002901" start="20261220000000 +0700" stop="20261220010000 +0700">
-    <title lang="th">เริ่ม 01:00 WTGL ลอสแอนเจลิส พบ บอสตัน</title>
-    <title lang="en">Upcoming at 1AM WTGL Los Angeles vs Boston</title>
-    <category lang="th">กีฬา</category>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002901" start="20261220010000 +0700" stop="20261220030000 +0700">
-    <title lang="th">LIVE: WTGL: ลอสแอนเจลิส พบ บอสตัน</title>
-    <title lang="en">LIVE: WTGL: Los Angeles vs Boston</title>
-    <category lang="th">กีฬา</category>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002901" start="20261220030000 +0700" stop="20261220235959 +0700">
     <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
     <title lang="en">No Broadcast</title>
     <category lang="th">กีฬา</category>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="ch0000000000100002901" start="20261221000000 +0700" stop="20261221235959 +0700">
+  <programme channel="ch0000000000100002901" start="20261220000000 +0700" stop="20261220235959 +0700">
+    <title lang="th">เริ่ม 01:00 21/12/2026 WTGL นิวยอร์ก กอล์ฟคลับ พบ แอตแลนตา ไดรฟ์ จีซี</title>
+    <title lang="en">Upcoming at 1AM on 21/12/2026 WTGL New York Golf Club vs Atlanta Drive GC</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002901" start="20261221000000 +0700" stop="20261221010000 +0700">
+    <title lang="th">เริ่ม 01:00 WTGL นิวยอร์ก กอล์ฟคลับ พบ แอตแลนตา ไดรฟ์ จีซี</title>
+    <title lang="en">Upcoming at 1AM WTGL New York Golf Club vs Atlanta Drive GC</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002901" start="20261221010000 +0700" stop="20261221030000 +0700">
+    <title lang="th">LIVE: WTGL: นิวยอร์ก กอล์ฟคลับ พบ แอตแลนตา ไดรฟ์ จีซี</title>
+    <title lang="en">LIVE: WTGL: New York Golf Club vs Atlanta Drive GC</title>
+    <category lang="th">กีฬา</category>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme channel="ch0000000000100002901" start="20261221030000 +0700" stop="20261221235959 +0700">
     <title lang="th">เริ่ม 08:00 22/12/2026 WTGL ลอสแอนเจลิส พบ มอเตอร์ ซิตี้</title>
     <title lang="en">Upcoming at 8AM on 22/12/2026 WTGL Los Angeles Golf Club vs Motor City Golf Club</title>
     <category lang="th">กีฬา</category>
