@@ -350,24 +350,9 @@
     <display-name lang="en">PLAY SPORTS NFL 556</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
   </channel>
-  <channel id="ch0000000000100002251">
-    <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 557</display-name>
-    <display-name lang="en">PLAY SPORTS NFL 557</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
-  </channel>
-  <channel id="ch0000000000100002252">
-    <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 558</display-name>
-    <display-name lang="en">PLAY SPORTS NFL 558</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
-  </channel>
   <channel id="ch0000000000100002511">
     <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 561</display-name>
     <display-name lang="en">PLAY SPORTS PGA Tour 561</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
-  </channel>
-  <channel id="ch0000000000100002523">
-    <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 564</display-name>
-    <display-name lang="en">PLAY SPORTS PGA Tour 564</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116105118088661.png"/>
   </channel>
   <channel id="ch0000000000100002525">
@@ -44477,76 +44462,6 @@
     <title lang="en">RERUN: Detroit Lions at Minnesota Vikings</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002251" start="20261219000000 +0700" stop="20261220000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261220000000 +0700" stop="20261221000000 +0700">
-    <title lang="th">เริ่มเวลา 01:00 น.แจ็กสันวิลล์ แจกัวร์ส พบ ฮิวสตัน เท็กซันส์</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261221000000 +0700" stop="20261221010000 +0700">
-    <title lang="th">เริ่มเวลา 01:00 น.แจ็กสันวิลล์ แจกัวร์ส พบ ฮิวสตัน เท็กซันส์</title>
-    <title lang="en">Start 1AM: Jacksonville Jaguars vs Houston Texans</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261221010000 +0700" stop="20261221040000 +0700">
-    <title lang="th">LIVE: แจ็กสันวิลล์ แจกัวร์ส พบ ฮิวสตัน เท็กซันส์</title>
-    <title lang="en">LIVE: Jacksonville Jaguars vs Houston Texans</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261221040000 +0700" stop="20261222000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261222000000 +0700" stop="20261223000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002251" start="20261223000000 +0700" stop="20261224000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261219000000 +0700" stop="20261220000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261220000000 +0700" stop="20261221000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261221000000 +0700" stop="20261221042500 +0700">
-    <title lang="th">เริ่มเวลา 04:25 น. เดนเวอร์ บรองโกส์ พบ ลาสเวกัส เรเดอร์ส</title>
-    <title lang="en">Start 4.25AM: Denver Broncos vs Las Vegas Raiders</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261221042500 +0700" stop="20261221072500 +0700">
-    <title lang="th">LIVE: เดนเวอร์ บรองโกส์ พบ ลาสเวกัส เรเดอร์ส</title>
-    <title lang="en">LIVE: Denver Broncos vs Las Vegas Raiders</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261221072500 +0700" stop="20261222000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261222000000 +0700" stop="20261223000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261223000000 +0700" stop="20261224000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
   <programme channel="ch0000000000100002261" start="20261219230000 +0700" stop="20261220010000 +0700">
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (03 พฤศจิกายน 2026)</title>
     <title lang="en">RERUN: Rajadamnern Knockout (03 NOV 2026)</title>
@@ -45602,46 +45517,6 @@
     <title lang="th">เพรสซิเดนท์ส คัพ ไฮไลต์ รอบสุดท้าย</title>
     <title lang="en">Presidents Cup Highlights Final</title>
     <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261219023000 +0700" stop="20261220000000 +0700">
-    <title lang="th">เริ่มเวลา 01.00 น. พีเอ็นซี แชมเปียนชิป วันที่ 2 รอบที่ 2</title>
-    <title lang="en">UPCOMING at 1AM: PNC Championship Day 2 Round 2</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261220000000 +0700" stop="20261220010000 +0700">
-    <title lang="th">เริ่มเวลา 01.00 น. พีเอ็นซี แชมเปียนชิป วันที่ 2 รอบที่ 2</title>
-    <title lang="en">UPCOMING at 1AM: PNC Championship Day 2 Round 2</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261220010000 +0700" stop="20261220060000 +0700">
-    <title lang="th">LIVE: พีเอ็นซี แชมเปียนชิป 2 รอบที่ 2</title>
-    <title lang="en">LIVE: PNC Championship Day 2 Round 2</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261220060000 +0700" stop="20261220233000 +0700">
-    <title lang="th">เริ่มเวลา 23.30 น. พีเอ็นซี แชมเปียนชิป วันที่ 3 รอบที่ 3</title>
-    <title lang="en">UPCOMING at 1AM: PNC Championship Day 3 Round Final</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261220233000 +0700" stop="20261221043000 +0700">
-    <title lang="th">LIVE: พีเอ็นซี แชมเปียนชิป 3 รอบที่ 3</title>
-    <title lang="en">LIVE: PNC Championship Day 3 Round Final</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261221043000 +0700" stop="20261222000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261222000000 +0700" stop="20261223000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
-  </programme>
-  <programme channel="ch0000000000100002523" start="20261223000000 +0700" stop="20261224000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>Sports</category>
   </programme>
   <programme channel="ch0000000000100002525" start="20261219234000 +0700" stop="20261220000000 +0700">
     <title lang="th">โตโต้ เจแปน คลาสสิก ไฮไลต์ รอบ 3</title>
