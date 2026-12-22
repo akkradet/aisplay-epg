@@ -345,6 +345,11 @@
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116104324088609.png"/>
   </channel>
+  <channel id="ch0000000000100002402">
+    <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 552</display-name>
+    <display-name lang="en">PLAY SPORTS BASKETBALL 552</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116104324088609.png"/>
+  </channel>
   <channel id="ch0000000000100002191">
     <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 556</display-name>
     <display-name lang="en">PLAY SPORTS NFL 556</display-name>
@@ -45171,31 +45176,31 @@
     <title>Real Madrid News</title>
     <desc>Broadcast around the world with the latest updates from the world's biggest football club.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261222121500 +0700" stop="20261222142000 +0700">
+  <programme channel="ch0000000000100002181" start="20261222121500 +0700" stop="20261222142500 +0700">
     <title>Champions League 26/27: Arsenal vs Real Madrid</title>
     <desc>Matchday 6 of the Champions League Real Madrid face Arsenal in Emirates Stadium.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261222142000 +0700" stop="20261222162500 +0700">
+  <programme channel="ch0000000000100002181" start="20261222142500 +0700" stop="20261222163000 +0700">
     <title>Champions League 26/27: Real Madrid vs RB Leipzig</title>
     <desc>Matchday 3 of the Champions League. Real Madrid host RB Leipzig r in the Estadio Bernabéu.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261222162500 +0700" stop="20261222183000 +0700">
+  <programme channel="ch0000000000100002181" start="20261222163000 +0700" stop="20261222183500 +0700">
     <title>Champions League 26/27: AEK Athens vs Real Madrid</title>
     <desc>Matchday 4 of the Champions League Real Madrid face AEK Athens in ALLWIN Arena Stadium.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261222183000 +0700" stop="20261222193500 +0700">
+  <programme channel="ch0000000000100002181" start="20261222183500 +0700" stop="20261222194000 +0700">
     <title>Real Madrid Pass</title>
     <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261222193500 +0700" stop="20261222220000 +0700">
+  <programme channel="ch0000000000100002181" start="20261222194000 +0700" stop="20261222220500 +0700">
     <title>Youth League: AEK Athens U19 vs Real Madrid U19</title>
     <desc>Matchday 4 of theYouth League Real Madrid face AEK Atenas Training Center Stadium.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261222220000 +0700" stop="20261223001500 +0700">
+  <programme channel="ch0000000000100002181" start="20261222220500 +0700" stop="20261223002000 +0700">
     <title>Liga 26/27: Real Madrid vs Real Club Celta</title>
     <desc>Matchday 13 of Liga. Real Madrid host Celta in the Estadio Bernabéu.</desc>
   </programme>
-  <programme channel="ch0000000000100002181" start="20261223001500 +0700" stop="20261223023000 +0700">
+  <programme channel="ch0000000000100002181" start="20261223002000 +0700" stop="20261223023000 +0700">
     <title>Champions League 26/27: Arsenal vs Real Madrid</title>
     <desc>Matchday 6 of the Champions League Real Madrid face Arsenal in Emirates Stadium.</desc>
   </programme>
@@ -45280,8 +45285,8 @@
     <desc>A weekly magazine programme on the biggest and best football club in the world.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261224060000 +0700" stop="20261224081500 +0700">
-    <title>TBC: Liga 26/27: Deportivo vs Real Madrid</title>
-    <desc>TBC: Matchday 17 of Liga. Real Madrid face Deportivo in the Abanca Riazor Stadium.</desc>
+    <title>Liga 26/27: Deportivo vs Real Madrid</title>
+    <desc>Matchday 17 of Liga. Real Madrid face Deportivo in the Abanca Riazor Stadium.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261224081500 +0700" stop="20261224083000 +0700">
     <title>Real Madrid News</title>
@@ -45320,8 +45325,8 @@
     <desc>Matchday 10 of Liga. Real Madrid face Barcelona in the Spotify Camp Nou Stadium.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261224231500 +0700" stop="20261225012500 +0700">
-    <title>Champions League 26/27: Real Madrid vs PSV Eindhoven</title>
-    <desc>Matchday 5 of the Champions League. Real Madrid host PSV Eindhoven in the Estadio Bernabéu.</desc>
+    <title>Copa del Rey 26/27: Real Ávila vs Real Madrid</title>
+    <desc>Real Madrid face Real Ávila in the Adolfo Suárez Stadium.</desc>
   </programme>
   <programme channel="ch0000000000100002191" start="20261220230000 +0700" stop="20261221000000 +0700">
     <title lang="th">รีรัน: เส้นทางสู่ซุปเปอร์โบลว์ 2025</title>
@@ -46017,6 +46022,41 @@
     <title lang="th">รีรัน: High Tops: Best of October/November</title>
     <title lang="en">RERUN: High Tops: Best of October/November</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002402" start="20261220000000 +0700" stop="20261221000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NBA, Basketball</category>
+  </programme>
+  <programme channel="ch0000000000100002402" start="20261221000000 +0700" stop="20261222000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NBA, Basketball</category>
+  </programme>
+  <programme channel="ch0000000000100002402" start="20261222000000 +0700" stop="20261223000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NBA, Basketball</category>
+  </programme>
+  <programme channel="ch0000000000100002402" start="20261223000000 +0700" stop="20261223103000 +0700">
+    <title lang="th">เริ่มเวลา 10.30 น. ดัลลัส แมฟเวอริกส์ พบ โกลเดน สเตท วอริเออร์ส</title>
+    <title lang="en">Start 10.30AM: DAL vs GSW</title>
+    <category>NBA, Basketball</category>
+  </programme>
+  <programme channel="ch0000000000100002402" start="20261223103000 +0700" stop="20261223133000 +0700">
+    <title lang="th">LIVE: ดัลลัส แมฟเวอริกส์ พบ โกลเดน สเตท วอริเออร์ส</title>
+    <title lang="en">LIVE: Dallas Mavericks vs Golden State Warriors</title>
+    <category>NBA, Basketball</category>
+  </programme>
+  <programme channel="ch0000000000100002402" start="20261223133000 +0700" stop="20261224000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NBA, Basketball</category>
+  </programme>
+  <programme channel="ch0000000000100002402" start="20261224000000 +0700" stop="20261225000000 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>NBA, Basketball</category>
   </programme>
   <programme channel="ch0000000000100002511" start="20261220233000 +0700" stop="20261221000000 +0700">
     <title lang="th">เดอะ เมมโมเรียล ทัวร์นาเมนต์ พรีเซนเต็ด บาย เวิร์กเดย์ ไฮไลต์ รอบสุดท้าย</title>
