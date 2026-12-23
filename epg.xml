@@ -410,6 +410,11 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
   </channel>
+  <channel id="ch0000000000100002091">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
+  </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
     <display-name lang="en">ETV</display-name>
@@ -9691,8 +9696,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261223003000 +0700" stop="20261223010000 +0700">
-    <title>Newscast</title>
-    <desc>Lighthearted discussion of the day's news.</desc>
+    <title>Tech Now</title>
+    <desc>Laura Cress explores how Grand Theft Auto became a global gaming phenomenon and Alasdair Keane heads behind the scenes of the Pokรฉmon World Championships in San Francisco.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261223010000 +0700" stop="20261223013000 +0700">
@@ -9702,7 +9707,7 @@
   </programme>
   <programme channel="ch0000000000100001151" start="20261223013000 +0700" stop="20261223020000 +0700">
     <title>The Media Show</title>
-    <desc>A globaltopical weekly show that lifts the hood on the entertainment and news business. The Media Show explores the companies and personalities who command our attention.</desc>
+    <desc>The government's plans for BBC fundingthe implications for households and possible alternatives to a universal charge.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261223020000 +0700" stop="20261223023000 +0700">
@@ -9941,8 +9946,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261223223000 +0700" stop="20261223230000 +0700">
-    <title>Newsnight</title>
-    <desc>Insights and global interviews on the crucial news stories of the day.</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261223230000 +0700" stop="20261224000000 +0700">
@@ -9956,8 +9961,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224003000 +0700" stop="20261224010000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Interview: Navi Pillay</title>
+    <desc>Lucy Hockings speaks to Navi Pillaywinner of the 2026 Nobel Peace Prize.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224010000 +0700" stop="20261224013000 +0700">
@@ -9966,8 +9971,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224013000 +0700" stop="20261224020000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224020000 +0700" stop="20261224023000 +0700">
@@ -9976,8 +9981,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224023000 +0700" stop="20261224030000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Climate Question</title>
+    <desc>The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224030000 +0700" stop="20261224033000 +0700">
@@ -9986,8 +9991,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224033000 +0700" stop="20261224040000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Elbridge Colby: The Interview</title>
+    <desc>Sumi Somaskanda speaks with Elbridge ColbyUS Under Secretary of Defense for Policy</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224040000 +0700" stop="20261224043000 +0700">
@@ -9996,8 +10001,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224043000 +0700" stop="20261224050000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News looks back at some of the biggest stories of the year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224050000 +0700" stop="20261224053000 +0700">
@@ -10006,8 +10011,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224053000 +0700" stop="20261224060000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News remembers some of those who have left us this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224060000 +0700" stop="20261224063000 +0700">
@@ -10016,8 +10021,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224063000 +0700" stop="20261224070000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Climate Question</title>
+    <desc>The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224070000 +0700" stop="20261224073000 +0700">
@@ -10026,8 +10031,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224073000 +0700" stop="20261224080000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Road to Hope with Fergal Keane</title>
+    <desc>The BBC's Fergal Keane has spent forty years witnessing the worst that humanity can do - genocidewar</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224080000 +0700" stop="20261224083000 +0700">
@@ -10036,8 +10041,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224083000 +0700" stop="20261224090000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News reflects on significant events for the royal family this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224090000 +0700" stop="20261224093000 +0700">
@@ -10046,8 +10051,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224093000 +0700" stop="20261224100000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224100000 +0700" stop="20261224103000 +0700">
@@ -10056,8 +10061,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224103000 +0700" stop="20261224110000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Climate Question</title>
+    <desc>The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224110000 +0700" stop="20261224113000 +0700">
@@ -10066,8 +10071,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224113000 +0700" stop="20261224120000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News remembers some of those who have left us this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224120000 +0700" stop="20261224123000 +0700">
@@ -10086,8 +10091,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224133000 +0700" stop="20261224140000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News looks back at some of the biggest stories of the year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224140000 +0700" stop="20261224143000 +0700">
@@ -10096,8 +10101,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224143000 +0700" stop="20261224150000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Interview: Navi Pillay</title>
+    <desc>Lucy Hockings speaks to Navi Pillaywinner of the 2026 Nobel Peace Prize.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224150000 +0700" stop="20261224153000 +0700">
@@ -10106,8 +10111,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224153000 +0700" stop="20261224160000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Road to Hope with Fergal Keane</title>
+    <desc>The BBC's Fergal Keane has spent forty years witnessing the worst that humanity can do - genocidewar</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224160000 +0700" stop="20261224163000 +0700">
@@ -10116,8 +10121,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224163000 +0700" stop="20261224170000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News remembers some of those who have left us this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224170000 +0700" stop="20261224173000 +0700">
@@ -10136,8 +10141,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224183000 +0700" stop="20261224190000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News reflects on significant events for the royal family this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224190000 +0700" stop="20261224193000 +0700">
@@ -10146,8 +10151,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224193000 +0700" stop="20261224200000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News looks back at some of the biggest stories of the year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224200000 +0700" stop="20261224203000 +0700">
@@ -10156,8 +10161,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224203000 +0700" stop="20261224210000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The President's Path</title>
+    <desc>A look back at the first six months of 2026 as President Trump continues his second term in office.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224210000 +0700" stop="20261224213000 +0700">
@@ -10176,8 +10181,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224223000 +0700" stop="20261224230000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>The Climate Question</title>
+    <desc>The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224230000 +0700" stop="20261224233000 +0700">
@@ -10186,8 +10191,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261224233000 +0700" stop="20261225000000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225000000 +0700" stop="20261225003000 +0700">
@@ -10196,8 +10201,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225003000 +0700" stop="20261225010000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>John Simpson - 60 Years at the BBC</title>
+    <desc>John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225010000 +0700" stop="20261225013000 +0700">
@@ -10206,8 +10211,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225013000 +0700" stop="20261225020000 +0700">
-    <title>Tech Now</title>
-    <desc>Tech Now explores the latest innovation and technology shaping our lives. Bringing you the inside track on global trends and advancements happening in the tech space today.</desc>
+    <title>Review 2026</title>
+    <desc>BBC News remembers some of those who have left us this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225020000 +0700" stop="20261225023000 +0700">
@@ -10216,8 +10221,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225023000 +0700" stop="20261225030000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225030000 +0700" stop="20261225033000 +0700">
@@ -10226,8 +10231,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225033000 +0700" stop="20261225040000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Why The World Loved Dolly</title>
+    <desc>Dolly Parton's death sparked a huge outpouring of love - we look at why she meant so much to so many.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225040000 +0700" stop="20261225043000 +0700">
@@ -10236,8 +10241,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225043000 +0700" stop="20261225050000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News reflects on significant events for the royal family this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225050000 +0700" stop="20261225053000 +0700">
@@ -10246,8 +10251,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225053000 +0700" stop="20261225060000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>John Simpson - 60 Years at the BBC</title>
+    <desc>John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225060000 +0700" stop="20261225063000 +0700">
@@ -10256,8 +10261,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225063000 +0700" stop="20261225070000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225070000 +0700" stop="20261225073000 +0700">
@@ -10266,8 +10271,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225073000 +0700" stop="20261225080000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Why The World Loved Dolly</title>
+    <desc>Dolly Parton's death sparked a huge outpouring of love - we look at why she meant so much to so many.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225080000 +0700" stop="20261225083000 +0700">
@@ -10276,8 +10281,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225083000 +0700" stop="20261225090000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News looks back at some of the biggest stories of the year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225090000 +0700" stop="20261225093000 +0700">
@@ -10286,8 +10291,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225093000 +0700" stop="20261225100000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News remembers some of those who have left us this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225100000 +0700" stop="20261225103000 +0700">
@@ -10296,8 +10301,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225103000 +0700" stop="20261225110000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225110000 +0700" stop="20261225113000 +0700">
@@ -10306,8 +10311,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225113000 +0700" stop="20261225120000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Why The World Loved Dolly</title>
+    <desc>Dolly Parton's death sparked a huge outpouring of love - we look at why she meant so much to so many.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225120000 +0700" stop="20261225123000 +0700">
@@ -10326,8 +10331,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225133000 +0700" stop="20261225140000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News reflects on significant events for the royal family this year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225140000 +0700" stop="20261225143000 +0700">
@@ -10336,8 +10341,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225143000 +0700" stop="20261225150000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>John Simpson - 60 Years at the BBC</title>
+    <desc>John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225150000 +0700" stop="20261225151000 +0700">
@@ -10351,8 +10356,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225153000 +0700" stop="20261225160000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Why The World Loved Dolly</title>
+    <desc>Dolly Parton's death sparked a huge outpouring of love - we look at why she meant so much to so many.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225160000 +0700" stop="20261225161000 +0700">
@@ -10366,8 +10371,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225163000 +0700" stop="20261225170000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Talking Movies</title>
+    <desc>Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of Artificial Intelligence and increased studio consolidation.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225170000 +0700" stop="20261225173000 +0700">
@@ -10380,14 +10385,19 @@
     <desc>The biggest African and international stories from the BBC.</desc>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001151" start="20261225180000 +0700" stop="20261225183000 +0700">
+  <programme channel="ch0000000000100001151" start="20261225180000 +0700" stop="20261225181000 +0700">
+    <title>The King's Christmas Broadcast</title>
+    <desc>HM King Charles III delivers his annual Christmas message to the nation and the Commonwealth.</desc>
+    <category>News</category>
+  </programme>
+  <programme channel="ch0000000000100001151" start="20261225181000 +0700" stop="20261225183000 +0700">
     <title>BBC News</title>
     <desc>The latest news from the BBC.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225183000 +0700" stop="20261225190000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>Review 2026</title>
+    <desc>BBC News looks back at some of the biggest stories of the year.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225190000 +0700" stop="20261225193000 +0700">
@@ -10396,8 +10406,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225193000 +0700" stop="20261225200000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>AI Decoded</title>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligenceand explores what might lie ahead.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225200000 +0700" stop="20261225203000 +0700">
@@ -10406,18 +10416,18 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225203000 +0700" stop="20261225210000 +0700">
-    <title>TBA</title>
-    <desc>TBA</desc>
+    <title>John Simpson - 60 Years at the BBC</title>
+    <desc>John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times.</desc>
     <category>News</category>
   </programme>
-  <programme channel="ch0000000000100001151" start="20261225210000 +0700" stop="20261225212000 +0700">
-    <title>BBC News</title>
-    <desc>The latest news from the BBC.</desc>
-    <category>News</category>
-  </programme>
-  <programme channel="ch0000000000100001151" start="20261225212000 +0700" stop="20261225213000 +0700">
+  <programme channel="ch0000000000100001151" start="20261225210000 +0700" stop="20261225211000 +0700">
     <title>The King's Christmas Broadcast</title>
     <desc>HM King Charles III delivers his annual Christmas message to the nation and the Commonwealth.</desc>
+    <category>News</category>
+  </programme>
+  <programme channel="ch0000000000100001151" start="20261225211000 +0700" stop="20261225213000 +0700">
+    <title>BBC News</title>
+    <desc>The latest news from the BBC.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225213000 +0700" stop="20261225220000 +0700">
@@ -10431,8 +10441,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225223000 +0700" stop="20261225230000 +0700">
-    <title>Talking Business</title>
-    <desc>Examining the business stories and economic trends that are re-shaping our world.</desc>
+    <title>Talking Movies</title>
+    <desc>Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of Artificial Intelligence and increased studio consolidation.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001151" start="20261225230000 +0700" stop="20261225233000 +0700">
@@ -10442,7 +10452,7 @@
   </programme>
   <programme channel="ch0000000000100001151" start="20261225233000 +0700" stop="20261226000000 +0700">
     <title>The President's Path</title>
-    <desc>Join Caitrรญona Perry and Sumi Somaskanda for a dynamic weekly discussion on the US presidency.</desc>
+    <desc>A look back at the first six months of 2026 as President Trump continues his second term in office.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001161" start="20261222000000 +0700" stop="20261222003500 +0700">
@@ -30130,8 +30140,8 @@
     <desc>Political scientist Vali Nasr argues that U.S. President Trump's policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261223000000 +0700" stop="20261223003000 +0700">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261223003000 +0700" stop="20261223010000 +0700">
     <title>Inside Story</title>
@@ -44376,6 +44386,36 @@
     <title lang="th">รีรัน: เมืองทอง ยูไนเต็ด พบ เกษตรศาสตร์ เอฟซี</title>
     <title lang="en">RERUN: Muangthong United vs Kasetsart FC</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261222000000 +0700" stop="20261222235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261223000000 +0700" stop="20261223183000 +0700">
+    <title lang="th">เริ่มเวลา 18:30 สุโขทัย พบ บีจี ปทุม (T1 - สัปดาห์ที่ 14)</title>
+    <title lang="en">Kick Off 18:30 Sukhothai vs BG Pathum (T1 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261223183000 +0700" stop="20261223203000 +0700">
+    <title lang="th">LIVE: สุโขทัย พบ บีจี ปทุม (T1 - สัปดาห์ที่ 14)</title>
+    <title lang="en">LIVE: Sukhothai vs BG Pathum (T1 - Matchday 14)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261223203000 +0700" stop="20261223235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261224000000 +0700" stop="20261224235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261225000000 +0700" stop="20261225235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
   </programme>
   <programme channel="ch0000000000100002171" start="20261221234500 +0700" stop="20261222000000 +0700">
     <title>Top 20 League goals under Sir Alex</title>
