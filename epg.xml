@@ -45383,9 +45383,59 @@
     <title lang="en">RERUN: Houston Texans at Philadelphia Eagles</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002191" start="20261225233000 +0700" stop="20261226023000 +0700">
-    <title lang="th">เอ็นเอฟแอล ฟิลม์ วีค 5</title>
-    <title lang="en">NFL Films Week 5</title>
+  <programme channel="ch0000000000100002191" start="20261225233000 +0700" stop="20261226002500 +0700">
+    <title lang="th">เอ็นเอฟแอล ฟิลม์ วีค 3</title>
+    <title lang="en">NFL Films Week 3</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226002500 +0700" stop="20261226013000 +0700">
+    <title lang="th">รีรัน: เอ็นเอฟแอล ฟิลม์ วีค 4</title>
+    <title lang="en">RERUN: NFL Films Week 4</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226013000 +0700" stop="20261226030000 +0700">
+    <title lang="th">รีรัน: เอ็นเอฟแอล ฟิลม์ วีค 5</title>
+    <title lang="en">RERUN: NFL Films Week 5</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226030000 +0700" stop="20261226040000 +0700">
+    <title lang="th">รีรัน: เส้นทางสู่ซุปเปอร์โบลว์ 2025</title>
+    <title lang="en">RERUN: Road To The Super Bowl 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226040000 +0700" stop="20261226050500 +0700">
+    <title lang="th">รีรัน: เส้นทางสู่อินเตอร์เนชันนอล รอบเพลย์ออฟ 2025</title>
+    <title lang="en">RERUN: International Road To The Playoffs 2025</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226050500 +0700" stop="20261226081000 +0700">
+    <title lang="th">รีรัน: ซานฟรานซิสโก โฟร์ตี้ไนเนอร์ส พบ ลอสแอนเจลิส ชาร์จเจอร์ส</title>
+    <title lang="en">RERUN: San Francisco 49ers at Los Angeles Chargers</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226081000 +0700" stop="20261226120000 +0700">
+    <title lang="th">LIVE: ลอสแอนเจลิส แรมส์ พบ ซีแอตเทิล ซีฮอกส์</title>
+    <title lang="en">LIVE: Los Angeles Rams at Seattle Seahawks</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226120000 +0700" stop="20261226150500 +0700">
+    <title lang="th">รีรัน: ฮิวสตัน เท็กซันส์ พบ ฟิลาเดลเฟีย อีเกิลส์</title>
+    <title lang="en">RERUN: Houston Texans at Philadelphia Eagles</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226150500 +0700" stop="20261226181000 +0700">
+    <title lang="th">รีรัน: ซินซินเนติ เบงกอลส์ พบ แคโรไลนา แพนเทอร์ส</title>
+    <title lang="en">RERUN: Cincinnati Bengals at Carolina Panthers</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226181000 +0700" stop="20261226211500 +0700">
+    <title lang="th">รีรัน: ลอสแอนเจลิส แรมส์ พบ ซีแอตเทิล ซีฮอกส์</title>
+    <title lang="en">RERUN: Los Angeles Rams at Seattle Seahawks</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002191" start="20261226211500 +0700" stop="20261227002000 +0700">
+    <title lang="th">รีรัน: นิวอิงแลนด์ แพทริออตส์ พบ แคนซัสซิตี ชีฟส์</title>
+    <title lang="en">RERUN: New England Patriots at Kansas City Chiefs</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002261" start="20261222220000 +0700" stop="20261223010000 +0700">
@@ -45511,6 +45561,46 @@
   <programme channel="ch0000000000100002261" start="20261225220000 +0700" stop="20261226010000 +0700">
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (22 มิถุนายน 2026)</title>
     <title lang="en">RERUN: Rajadamnern Knockout (22 June 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226010000 +0700" stop="20261226035000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (25 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (25 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226035000 +0700" stop="20261226080000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (26 มิถุนายน 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (26 June 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226080000 +0700" stop="20261226105000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (25 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (25 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226105000 +0700" stop="20261226150000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (30 มิถุนายน 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (30 June 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226150000 +0700" stop="20261226175000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (25 ธันวาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (25 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226175000 +0700" stop="20261226191000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (03 กรกฎาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (03 July 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226191000 +0700" stop="20261226230000 +0700">
+    <title lang="th">LIVE: มวยราชดำเนิน เวิลด์ ซีรีส์ (26 ธันวาคม 2026)</title>
+    <title lang="en">LIVE: Rajadamnern World Series (26 December 2026)</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002261" start="20261226230000 +0700" stop="20261227010000 +0700">
+    <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (06 กรกฎาคม 2026)</title>
+    <title lang="en">RERUN: Rajadamnern Knockout (06 July 2026)</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002401" start="20261222233000 +0700" stop="20261223000000 +0700">
@@ -47737,6 +47827,441 @@
   <programme channel="ch0000000000100002528" start="20261225053000 +0700" stop="20261225100000 +0700">
     <title lang="th">รีรัน: โอเพ่น ดิ อิตาเลีย รอบสุดท้าย</title>
     <title lang="en">RERUN: Open d'Italia Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225100000 +0700" stop="20261225102000 +0700">
+    <title lang="th">ดูไบ อินวิเตชันแนล ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Dubai Invitational Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225102000 +0700" stop="20261225104000 +0700">
+    <title lang="th">ฮีโร่ ดูไบ เดสเสิร์ต คลาสสิก ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Hero Dubai Desert Classic Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225104000 +0700" stop="20261225111000 +0700">
+    <title lang="th">บาห์เรน แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Bahrain Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225111000 +0700" stop="20261225113500 +0700">
+    <title lang="th">กาตาร์ มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Qatar Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225113500 +0700" stop="20261225120500 +0700">
+    <title lang="th">แมจิคัล เคนยา โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Magical Kenya Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225120500 +0700" stop="20261225123500 +0700">
+    <title lang="th">อินเวสเทค เซาท์ แอฟริกัน โอเพ่น แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Investec South African Open Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225123500 +0700" stop="20261225130000 +0700">
+    <title lang="th">โจเบิร์ก โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Joburg Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225130000 +0700" stop="20261225132500 +0700">
+    <title lang="th">ฮีโร่ อินเดียน โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Hero Indian Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225132500 +0700" stop="20261225135000 +0700">
+    <title lang="th">วอลโว่ ไชน่า โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Volvo China Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225135000 +0700" stop="20261225142000 +0700">
+    <title lang="th">เตอร์กิช แอร์ไลน์ส โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Turkish Airlines Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225142000 +0700" stop="20261225144500 +0700">
+    <title lang="th">เอสเตรยา ดัมม์ คาตาลุนญาแชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Estrella Damm Catalunya Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225144500 +0700" stop="20261225151500 +0700">
+    <title lang="th">ซูดาล โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Soudal Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225151500 +0700" stop="20261225154500 +0700">
+    <title lang="th">ออสเตรียน แอลไพน์ โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Austrian Alpine Open presented by Kitzbühel Tirol Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225154500 +0700" stop="20261225161000 +0700">
+    <title lang="th">โจเบิร์ก โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Joburg Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225161000 +0700" stop="20261225164000 +0700">
+    <title lang="th">บีเอ็มดับเบิลยู อินเตอร์เนชันแนล โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">BMW International Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225164000 +0700" stop="20261225170500 +0700">
+    <title lang="th">เจเนซิส สก็อตติช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">GENESIS SCOTTISH OPEN Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225170500 +0700" stop="20261225173000 +0700">
+    <title lang="th">เดนิช กอล์ฟ แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Danish Golf Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225173000 +0700" stop="20261225175500 +0700">
+    <title lang="th">เน็กโซแชมเปียนชิป ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Nexo Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225175500 +0700" stop="20261225182500 +0700">
+    <title lang="th">ฮัสควาร์นา บริติช มาสเตอร์ส จัดโดยเซอร์ นิค ฟัลโด ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Husqvarna British Masters hosted by Sir Nick Faldo Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225182500 +0700" stop="20261225185000 +0700">
+    <title lang="th">โอเมก้า ยูโรเปียน มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Omega European Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225185000 +0700" stop="20261225191000 +0700">
+    <title lang="th">แอมเจน ไอริช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Amgen Irish Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225191000 +0700" stop="20261225193500 +0700">
+    <title lang="th">บีเอ็มดับเบิลยู พีจีเอ แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">BMW PGA CHAMPIONSHIP Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225193500 +0700" stop="20261225200500 +0700">
+    <title lang="th">เฟดเอ็กซ์ โอเพ่น เดอ ฟรองซ์ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">FedEx Open de France Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225200500 +0700" stop="20261225203500 +0700">
+    <title lang="th">อัลเฟรด ดันฮิลล์ ลิงก์ส แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Alfred Dunhill Links Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225203500 +0700" stop="20261225205500 +0700">
+    <title lang="th">โอเพ่น เด เอสปันญา ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Open de Espana presented by Madrid Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225205500 +0700" stop="20261225212000 +0700">
+    <title lang="th">ดีพี เวิลด์ อินเดีย แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">DP World India Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225212000 +0700" stop="20261225215000 +0700">
+    <title lang="th">เจเนซิส แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Genesis Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225215000 +0700" stop="20261225222000 +0700">
+    <title lang="th">อาบูดาบี เอชเอสบีซี แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">ABU DHABI HSBC CHAMPIONSHIP Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225222000 +0700" stop="20261225224500 +0700">
+    <title lang="th">โอเมก้า ยูโรเปียน มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Omega European Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225224500 +0700" stop="20261225230500 +0700">
+    <title lang="th">แอมเจน ไอริช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Amgen Irish Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225230500 +0700" stop="20261225233500 +0700">
+    <title lang="th">เฟดเอ็กซ์ โอเพ่น เดอ ฟรองซ์ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">FedEx Open de France Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261225233500 +0700" stop="20261226000500 +0700">
+    <title lang="th">อัลเฟรด ดันฮิลล์ ลิงก์ส แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Alfred Dunhill Links Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226000500 +0700" stop="20261226002500 +0700">
+    <title lang="th">ดูไบ อินวิเตชันแนล ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Dubai Invitational Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226002500 +0700" stop="20261226004500 +0700">
+    <title lang="th">ฮีโร่ ดูไบ เดสเสิร์ต คลาสสิก ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Hero Dubai Desert Classic Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226004500 +0700" stop="20261226011500 +0700">
+    <title lang="th">บาห์เรน แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Bahrain Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226011500 +0700" stop="20261226014000 +0700">
+    <title lang="th">กาตาร์ มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Qatar Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226014000 +0700" stop="20261226021000 +0700">
+    <title lang="th">แมจิคัล เคนยา โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Magical Kenya Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226021000 +0700" stop="20261226024000 +0700">
+    <title lang="th">อินเวสเทค เซาท์ แอฟริกัน โอเพ่น แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Investec South African Open Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226024000 +0700" stop="20261226030500 +0700">
+    <title lang="th">โจเบิร์ก โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Joburg Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226030500 +0700" stop="20261226033000 +0700">
+    <title lang="th">ฮีโร่ อินเดียน โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Hero Indian Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226033000 +0700" stop="20261226035500 +0700">
+    <title lang="th">วอลโว่ ไชน่า โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Volvo China Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226035500 +0700" stop="20261226042500 +0700">
+    <title lang="th">เตอร์กิช แอร์ไลน์ส โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Turkish Airlines Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226042500 +0700" stop="20261226045000 +0700">
+    <title lang="th">เอสเตรยา ดัมม์ คาตาลุนญาแชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Estrella Damm Catalunya Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226045000 +0700" stop="20261226052000 +0700">
+    <title lang="th">ซูดาล โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Soudal Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226052000 +0700" stop="20261226055000 +0700">
+    <title lang="th">ออสเตรียน แอลไพน์ โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Austrian Alpine Open presented by Kitzbühel Tirol Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226055000 +0700" stop="20261226061500 +0700">
+    <title lang="th">โจเบิร์ก โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Joburg Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226061500 +0700" stop="20261226064500 +0700">
+    <title lang="th">บีเอ็มดับเบิลยู อินเตอร์เนชันแนล โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">BMW International Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226064500 +0700" stop="20261226071000 +0700">
+    <title lang="th">เจเนซิส สก็อตติช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">GENESIS SCOTTISH OPEN Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226071000 +0700" stop="20261226073500 +0700">
+    <title lang="th">เดนิช กอล์ฟ แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Danish Golf Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226073500 +0700" stop="20261226080000 +0700">
+    <title lang="th">เน็กโซแชมเปียนชิป ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Nexo Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226080000 +0700" stop="20261226083000 +0700">
+    <title lang="th">ฮัสควาร์นา บริติช มาสเตอร์ส จัดโดยเซอร์ นิค ฟัลโด ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Husqvarna British Masters hosted by Sir Nick Faldo Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226083000 +0700" stop="20261226085500 +0700">
+    <title lang="th">โอเมก้า ยูโรเปียน มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Omega European Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226085500 +0700" stop="20261226091500 +0700">
+    <title lang="th">แอมเจน ไอริช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Amgen Irish Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226091500 +0700" stop="20261226094000 +0700">
+    <title lang="th">บีเอ็มดับเบิลยู พีจีเอ แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">BMW PGA CHAMPIONSHIP Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226094000 +0700" stop="20261226101000 +0700">
+    <title lang="th">เฟดเอ็กซ์ โอเพ่น เดอ ฟรองซ์ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">FedEx Open de France Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226101000 +0700" stop="20261226104000 +0700">
+    <title lang="th">อัลเฟรด ดันฮิลล์ ลิงก์ส แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Alfred Dunhill Links Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226104000 +0700" stop="20261226110000 +0700">
+    <title lang="th">โอเพ่น เด เอสปันญา ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Open de Espana presented by Madrid Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226110000 +0700" stop="20261226112500 +0700">
+    <title lang="th">ดีพี เวิลด์ อินเดีย แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">DP World India Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226112500 +0700" stop="20261226115500 +0700">
+    <title lang="th">เจเนซิส แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Genesis Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226115500 +0700" stop="20261226122500 +0700">
+    <title lang="th">อาบูดาบี เอชเอสบีซี แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">ABU DHABI HSBC CHAMPIONSHIP Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226122500 +0700" stop="20261226125000 +0700">
+    <title lang="th">โอเมก้า ยูโรเปียน มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Omega European Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226125000 +0700" stop="20261226131000 +0700">
+    <title lang="th">แอมเจน ไอริช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Amgen Irish Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226131000 +0700" stop="20261226134000 +0700">
+    <title lang="th">เฟดเอ็กซ์ โอเพ่น เดอ ฟรองซ์ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">FedEx Open de France Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226134000 +0700" stop="20261226141000 +0700">
+    <title lang="th">อัลเฟรด ดันฮิลล์ ลิงก์ส แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Alfred Dunhill Links Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226141000 +0700" stop="20261226143000 +0700">
+    <title lang="th">ดูไบ อินวิเตชันแนล ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Dubai Invitational Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226143000 +0700" stop="20261226145000 +0700">
+    <title lang="th">ฮีโร่ ดูไบ เดสเสิร์ต คลาสสิก ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Hero Dubai Desert Classic Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226145000 +0700" stop="20261226152000 +0700">
+    <title lang="th">บาห์เรน แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Bahrain Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226152000 +0700" stop="20261226154500 +0700">
+    <title lang="th">กาตาร์ มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Qatar Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226154500 +0700" stop="20261226161500 +0700">
+    <title lang="th">แมจิคัล เคนยา โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Magical Kenya Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226161500 +0700" stop="20261226164500 +0700">
+    <title lang="th">อินเวสเทค เซาท์ แอฟริกัน โอเพ่น แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Investec South African Open Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226164500 +0700" stop="20261226171000 +0700">
+    <title lang="th">โจเบิร์ก โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Joburg Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226171000 +0700" stop="20261226173500 +0700">
+    <title lang="th">ฮีโร่ อินเดียน โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Hero Indian Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226173500 +0700" stop="20261226180000 +0700">
+    <title lang="th">วอลโว่ ไชน่า โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Volvo China Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226180000 +0700" stop="20261226183000 +0700">
+    <title lang="th">เตอร์กิช แอร์ไลน์ส โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Turkish Airlines Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226183000 +0700" stop="20261226185500 +0700">
+    <title lang="th">เอสเตรยา ดัมม์ คาตาลุนญาแชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Estrella Damm Catalunya Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226185500 +0700" stop="20261226192500 +0700">
+    <title lang="th">ซูดาล โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Soudal Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226192500 +0700" stop="20261226195500 +0700">
+    <title lang="th">ออสเตรียน แอลไพน์ โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Austrian Alpine Open presented by Kitzbühel Tirol Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226195500 +0700" stop="20261226202000 +0700">
+    <title lang="th">โจเบิร์ก โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Joburg Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226202000 +0700" stop="20261226205000 +0700">
+    <title lang="th">บีเอ็มดับเบิลยู อินเตอร์เนชันแนล โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">BMW International Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226205000 +0700" stop="20261226211500 +0700">
+    <title lang="th">เจเนซิส สก็อตติช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">GENESIS SCOTTISH OPEN Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226211500 +0700" stop="20261226214000 +0700">
+    <title lang="th">เดนิช กอล์ฟ แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Danish Golf Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226214000 +0700" stop="20261226220500 +0700">
+    <title lang="th">เน็กโซแชมเปียนชิป ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Nexo Championship Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226220500 +0700" stop="20261226223500 +0700">
+    <title lang="th">ฮัสควาร์นา บริติช มาสเตอร์ส จัดโดยเซอร์ นิค ฟัลโด ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Husqvarna British Masters hosted by Sir Nick Faldo Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226223500 +0700" stop="20261226230000 +0700">
+    <title lang="th">โอเมก้า ยูโรเปียน มาสเตอร์ส ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Omega European Masters Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226230000 +0700" stop="20261226232000 +0700">
+    <title lang="th">แอมเจน ไอริช โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">Amgen Irish Open Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226232000 +0700" stop="20261226234500 +0700">
+    <title lang="th">บีเอ็มดับเบิลยู พีจีเอ แชมเปียนชิพ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">BMW PGA CHAMPIONSHIP Highlights Final</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002528" start="20261226234500 +0700" stop="20261227001500 +0700">
+    <title lang="th">เฟดเอ็กซ์ โอเพ่น เดอ ฟรองซ์ ไฮไลต์ รอบสุดท้าย</title>
+    <title lang="en">FedEx Open de France Highlights Final</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002530" start="20261222220000 +0700" stop="20261223000000 +0700">
