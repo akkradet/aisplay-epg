@@ -410,6 +410,11 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
   </channel>
+  <channel id="ch0000000000100002094">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 656</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 656</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116093239088603.png"/>
+  </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
     <display-name lang="en">ETV</display-name>
@@ -21950,11 +21955,11 @@
     <title>Wars and Disasters: Algeria: A Nuclear Scar Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226050000 +0700" stop="20261226051300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226050000 +0700" stop="20261226051100 +0700">
     <title>Wars and Disasters: Algeria: A Nuclear Scar Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226051300 +0700" stop="20261226053000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226051100 +0700" stop="20261226053000 +0700">
     <title>Wars and Disasters: Algeria: A Nuclear Scar Part 4</title>
     <category>Documentary</category>
   </programme>
@@ -21982,52 +21987,52 @@
     <title>Curious Tofurious: North Ossetia Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226073000 +0700" stop="20261226074300 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226074300 +0700" stop="20261226080000 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226080000 +0700" stop="20261226081400 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226081400 +0700" stop="20261226083000 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226083000 +0700" stop="20261226084300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226084300 +0700" stop="20261226090000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226090000 +0700" stop="20261226091300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226091300 +0700" stop="20261226093000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226093000 +0700" stop="20261226094200 +0700">
+  <programme channel="ch0000000000100001190" start="20261226073000 +0700" stop="20261226074200 +0700">
     <title>My Life, My Way: Family Tales: The More The Merrier Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226094200 +0700" stop="20261226100000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226074200 +0700" stop="20261226080000 +0700">
     <title>My Life, My Way: Family Tales: The More The Merrier Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226100000 +0700" stop="20261226101200 +0700">
+  <programme channel="ch0000000000100001190" start="20261226080000 +0700" stop="20261226081200 +0700">
     <title>My Life, My Way: Family Tales: The More The Merrier Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226101200 +0700" stop="20261226103000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226081200 +0700" stop="20261226083000 +0700">
     <title>My Life, My Way: Family Tales: The More The Merrier Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226083000 +0700" stop="20261226084300 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226084300 +0700" stop="20261226090000 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226090000 +0700" stop="20261226091100 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226091100 +0700" stop="20261226093000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226093000 +0700" stop="20261226094000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226094000 +0700" stop="20261226100000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226100000 +0700" stop="20261226101400 +0700">
+    <title>My Life, My Way: Ecuador: Invisible War Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226101400 +0700" stop="20261226103000 +0700">
+    <title>My Life, My Way: Ecuador: Invisible War Part 2</title>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001190" start="20261226103000 +0700" stop="20261226104200 +0700">
@@ -22062,203 +22067,203 @@
     <title>Historical Files: Return To Egypt Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226123000 +0700" stop="20261226124100 +0700">
-    <title>The Case: Gandhi's Footsteps Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226124100 +0700" stop="20261226130000 +0700">
-    <title>The Case: Gandhi's Footsteps Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226130000 +0700" stop="20261226131200 +0700">
-    <title>The Case: Gandhi's Footsteps Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226131200 +0700" stop="20261226133000 +0700">
-    <title>The Case: Gandhi's Footsteps Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226133000 +0700" stop="20261226134300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226123000 +0700" stop="20261226124300 +0700">
     <title>Wars and Disasters: Rocking For The Smo Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226134300 +0700" stop="20261226140000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226124300 +0700" stop="20261226130000 +0700">
     <title>Wars and Disasters: Rocking For The Smo Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226140000 +0700" stop="20261226141300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226130000 +0700" stop="20261226131300 +0700">
     <title>Out Of Cycle: Jungle M.d. Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226141300 +0700" stop="20261226143000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226131300 +0700" stop="20261226133000 +0700">
     <title>Out Of Cycle: Jungle M.d. Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226143000 +0700" stop="20261226144300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226133000 +0700" stop="20261226134300 +0700">
     <title>Wars and Disasters: Algeria: A Nuclear Scar Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226144300 +0700" stop="20261226150000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226134300 +0700" stop="20261226140000 +0700">
     <title>Wars and Disasters: Algeria: A Nuclear Scar Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226150000 +0700" stop="20261226151300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226140000 +0700" stop="20261226141100 +0700">
     <title>Wars and Disasters: Algeria: A Nuclear Scar Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226151300 +0700" stop="20261226153000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226141100 +0700" stop="20261226143000 +0700">
     <title>Wars and Disasters: Algeria: A Nuclear Scar Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226153000 +0700" stop="20261226154100 +0700">
+  <programme channel="ch0000000000100001190" start="20261226143000 +0700" stop="20261226144100 +0700">
     <title>My Life, My Way: I Am John Kopiski, A Russian Farmer Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226154100 +0700" stop="20261226160000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226144100 +0700" stop="20261226150000 +0700">
     <title>My Life, My Way: I Am John Kopiski, A Russian Farmer Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226160000 +0700" stop="20261226161300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226161300 +0700" stop="20261226163000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226163000 +0700" stop="20261226164300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226164300 +0700" stop="20261226170000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226170000 +0700" stop="20261226171300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226150000 +0700" stop="20261226151300 +0700">
     <title>Daily Bread: Rt: 20 Years Of Questioning More Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226171300 +0700" stop="20261226173000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226151300 +0700" stop="20261226153000 +0700">
     <title>Daily Bread: Rt: 20 Years Of Questioning More Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226173000 +0700" stop="20261226174300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226153000 +0700" stop="20261226154300 +0700">
     <title>Daily Bread: Rt: 20 Years Of Questioning More Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226174300 +0700" stop="20261226180000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226154300 +0700" stop="20261226160000 +0700">
     <title>Daily Bread: Rt: 20 Years Of Questioning More Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226180000 +0700" stop="20261226181400 +0700">
+  <programme channel="ch0000000000100001190" start="20261226160000 +0700" stop="20261226161400 +0700">
     <title>Daily Bread: Rt: 20 Years Of Questioning More Part 5</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226181400 +0700" stop="20261226183000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226161400 +0700" stop="20261226163000 +0700">
     <title>Daily Bread: Rt: 20 Years Of Questioning More Part 6</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226183000 +0700" stop="20261226190000 +0700">
-    <title>Curious Tofurious: North Ossetia Part 1</title>
+  <programme channel="ch0000000000100001190" start="20261226163000 +0700" stop="20261226164300 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226190000 +0700" stop="20261226193000 +0700">
-    <title>Curious Tofurious: North Ossetia Part 2</title>
+  <programme channel="ch0000000000100001190" start="20261226164300 +0700" stop="20261226170000 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261226193000 +0700" stop="20261226194400 +0700">
-    <title>My Life, My Way: Ecuador: Invisible War Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226194400 +0700" stop="20261226200000 +0700">
-    <title>My Life, My Way: Ecuador: Invisible War Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226200000 +0700" stop="20261226201200 +0700">
-    <title>Meeting With Nature: The Dodo Code: Revival Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226201200 +0700" stop="20261226203000 +0700">
-    <title>Meeting With Nature: The Dodo Code: Revival Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226203000 +0700" stop="20261226204300 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226204300 +0700" stop="20261226210000 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226210000 +0700" stop="20261226211400 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226211400 +0700" stop="20261226213000 +0700">
-    <title>Art Lounge: Russian Craft: handmade History Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226213000 +0700" stop="20261226214300 +0700">
-    <title>Daily Bread: Kremlinmobile Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226214300 +0700" stop="20261226220000 +0700">
-    <title>Daily Bread: Kremlinmobile Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226220000 +0700" stop="20261226221300 +0700">
-    <title>Wars and Disasters: Operation 'Pipeline' Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226221300 +0700" stop="20261226223000 +0700">
-    <title>Wars and Disasters: Operation 'Pipeline' Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226223000 +0700" stop="20261226224400 +0700">
-    <title>Historical Files: Return To Egypt Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226224400 +0700" stop="20261226230000 +0700">
-    <title>Historical Files: Return To Egypt Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226230000 +0700" stop="20261226231300 +0700">
-    <title>Wars and Disasters: Rocking For The Smo Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226231300 +0700" stop="20261226233000 +0700">
-    <title>Wars and Disasters: Rocking For The Smo Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226233000 +0700" stop="20261226234100 +0700">
-    <title>The Case: Gandhi's Footsteps Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261226234100 +0700" stop="20261227000000 +0700">
-    <title>The Case: Gandhi's Footsteps Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227000000 +0700" stop="20261227001200 +0700">
-    <title>The Case: Gandhi's Footsteps Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227001200 +0700" stop="20261227003000 +0700">
-    <title>The Case: Gandhi's Footsteps Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227003000 +0700" stop="20261227004300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226170000 +0700" stop="20261226171100 +0700">
     <title>Wars and Disasters: Come Back To Start Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227004300 +0700" stop="20261227010000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226171100 +0700" stop="20261226173000 +0700">
     <title>Wars and Disasters: Come Back To Start Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227010000 +0700" stop="20261227011300 +0700">
+  <programme channel="ch0000000000100001190" start="20261226173000 +0700" stop="20261226174000 +0700">
     <title>Wars and Disasters: Come Back To Start Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227011300 +0700" stop="20261227013000 +0700">
+  <programme channel="ch0000000000100001190" start="20261226174000 +0700" stop="20261226180000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226180000 +0700" stop="20261226183000 +0700">
+    <title>Curious Tofurious: North Ossetia Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226183000 +0700" stop="20261226190000 +0700">
+    <title>Curious Tofurious: North Ossetia Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226190000 +0700" stop="20261226191400 +0700">
+    <title>My Life, My Way: Ecuador: Invisible War Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226191400 +0700" stop="20261226193000 +0700">
+    <title>My Life, My Way: Ecuador: Invisible War Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226193000 +0700" stop="20261226194200 +0700">
+    <title>Meeting With Nature: The Dodo Code: Revival Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226194200 +0700" stop="20261226200000 +0700">
+    <title>Meeting With Nature: The Dodo Code: Revival Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226200000 +0700" stop="20261226201300 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226201300 +0700" stop="20261226203000 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226203000 +0700" stop="20261226204400 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226204400 +0700" stop="20261226210000 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226210000 +0700" stop="20261226211300 +0700">
+    <title>Daily Bread: Kremlinmobile Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226211300 +0700" stop="20261226213000 +0700">
+    <title>Daily Bread: Kremlinmobile Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226213000 +0700" stop="20261226214300 +0700">
+    <title>Wars and Disasters: Operation 'Pipeline' Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226214300 +0700" stop="20261226220000 +0700">
+    <title>Wars and Disasters: Operation 'Pipeline' Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226220000 +0700" stop="20261226221400 +0700">
+    <title>Historical Files: Return To Egypt Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226221400 +0700" stop="20261226223000 +0700">
+    <title>Historical Files: Return To Egypt Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226223000 +0700" stop="20261226224300 +0700">
+    <title>Wars and Disasters: Rocking For The Smo Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226224300 +0700" stop="20261226230000 +0700">
+    <title>Wars and Disasters: Rocking For The Smo Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226230000 +0700" stop="20261226231100 +0700">
+    <title>The Case: Gandhi's Footsteps Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226231100 +0700" stop="20261226233000 +0700">
+    <title>The Case: Gandhi's Footsteps Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226233000 +0700" stop="20261226234200 +0700">
+    <title>The Case: Gandhi's Footsteps Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261226234200 +0700" stop="20261227000000 +0700">
+    <title>The Case: Gandhi's Footsteps Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227000000 +0700" stop="20261227001300 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227001300 +0700" stop="20261227003000 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227003000 +0700" stop="20261227004100 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227004100 +0700" stop="20261227010000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227010000 +0700" stop="20261227011000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227011000 +0700" stop="20261227013000 +0700">
     <title>Wars and Disasters: Come Back To Start Part 4</title>
     <category>Documentary</category>
   </programme>
@@ -22303,307 +22308,315 @@
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001190" start="20261227040000 +0700" stop="20261227041300 +0700">
-    <title>Daily Bread: Kremlinmobile Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227041300 +0700" stop="20261227043000 +0700">
-    <title>Daily Bread: Kremlinmobile Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227043000 +0700" stop="20261227044200 +0700">
-    <title>Wars and Disasters: Operaton "Bucha" Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227044200 +0700" stop="20261227050000 +0700">
-    <title>Wars and Disasters: Operaton "Bucha" Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227050000 +0700" stop="20261227051300 +0700">
     <title>Art Lounge: Russian Craft: handmade History Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227051300 +0700" stop="20261227053000 +0700">
+  <programme channel="ch0000000000100001190" start="20261227041300 +0700" stop="20261227043000 +0700">
     <title>Art Lounge: Russian Craft: handmade History Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227053000 +0700" stop="20261227054400 +0700">
+  <programme channel="ch0000000000100001190" start="20261227043000 +0700" stop="20261227044400 +0700">
     <title>Art Lounge: Russian Craft: handmade History Part 3</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227054400 +0700" stop="20261227060000 +0700">
+  <programme channel="ch0000000000100001190" start="20261227044400 +0700" stop="20261227050000 +0700">
     <title>Art Lounge: Russian Craft: handmade History Part 4</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227060000 +0700" stop="20261227061400 +0700">
-    <title>Historical Files: Return To Egypt Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227061400 +0700" stop="20261227063000 +0700">
-    <title>Historical Files: Return To Egypt Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227063000 +0700" stop="20261227064100 +0700">
-    <title>People's Problems: Congo: Cycle Of Life Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227064100 +0700" stop="20261227070000 +0700">
-    <title>People's Problems: Congo: Cycle Of Life Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227070000 +0700" stop="20261227071100 +0700">
-    <title>The Case: Gandhi's Footsteps Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227071100 +0700" stop="20261227073000 +0700">
-    <title>The Case: Gandhi's Footsteps Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227073000 +0700" stop="20261227074200 +0700">
-    <title>The Case: Gandhi's Footsteps Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227074200 +0700" stop="20261227080000 +0700">
-    <title>The Case: Gandhi's Footsteps Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227080000 +0700" stop="20261227081300 +0700">
-    <title>Wars and Disasters: Rocking For The Smo Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227081300 +0700" stop="20261227083000 +0700">
-    <title>Wars and Disasters: Rocking For The Smo Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227083000 +0700" stop="20261227084300 +0700">
-    <title>Historical Files: Algeria: A Nuclear Scar Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227084300 +0700" stop="20261227090000 +0700">
-    <title>Historical Files: Algeria: A Nuclear Scar Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227090000 +0700" stop="20261227091300 +0700">
-    <title>Historical Files: Algeria: A Nuclear Scar Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227091300 +0700" stop="20261227093000 +0700">
-    <title>Historical Files: Algeria: A Nuclear Scar Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227093000 +0700" stop="20261227094300 +0700">
-    <title>Out Of Cycle: Jungle M.d. Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227094300 +0700" stop="20261227100000 +0700">
-    <title>Out Of Cycle: Jungle M.d. Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227100000 +0700" stop="20261227101400 +0700">
+  <programme channel="ch0000000000100001190" start="20261227050000 +0700" stop="20261227051400 +0700">
     <title>My Life, My Way: Ecuador: Invisible War Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227101400 +0700" stop="20261227103000 +0700">
+  <programme channel="ch0000000000100001190" start="20261227051400 +0700" stop="20261227053000 +0700">
     <title>My Life, My Way: Ecuador: Invisible War Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227103000 +0700" stop="20261227104300 +0700">
-    <title>Meeting With Nature: Freed To Be Wild Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227104300 +0700" stop="20261227110000 +0700">
-    <title>Meeting With Nature: Freed To Be Wild Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227110000 +0700" stop="20261227111300 +0700">
-    <title>Meeting With Nature: Freed To Be Wild Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227111300 +0700" stop="20261227113000 +0700">
-    <title>Meeting With Nature: Freed To Be Wild Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227113000 +0700" stop="20261227114300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227114300 +0700" stop="20261227120000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227120000 +0700" stop="20261227121300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227121300 +0700" stop="20261227123000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227123000 +0700" stop="20261227130000 +0700">
-    <title>Curious Tofurious: North Ossetia Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227130000 +0700" stop="20261227133000 +0700">
-    <title>Curious Tofurious: North Ossetia Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227133000 +0700" stop="20261227134100 +0700">
-    <title>My Life, My Way: I Am John Kopiski, A Russian Farmer Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227134100 +0700" stop="20261227140000 +0700">
-    <title>My Life, My Way: I Am John Kopiski, A Russian Farmer Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227140000 +0700" stop="20261227141200 +0700">
-    <title>Meeting With Nature: The Dodo Code: Revival Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227141200 +0700" stop="20261227143000 +0700">
-    <title>Meeting With Nature: The Dodo Code: Revival Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227143000 +0700" stop="20261227144400 +0700">
-    <title>Wars and Disasters: Tanks For Kidneys Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227144400 +0700" stop="20261227150000 +0700">
-    <title>Wars and Disasters: Tanks For Kidneys Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227150000 +0700" stop="20261227151400 +0700">
-    <title>Wars and Disasters: Tanks For Kidneys Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227151400 +0700" stop="20261227153000 +0700">
-    <title>Wars and Disasters: Tanks For Kidneys Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227153000 +0700" stop="20261227154300 +0700">
-    <title>Daily Bread: Kremlinmobile Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227154300 +0700" stop="20261227160000 +0700">
-    <title>Daily Bread: Kremlinmobile Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227160000 +0700" stop="20261227161300 +0700">
-    <title>Wars and Disasters: Operation 'Pipeline' Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227161300 +0700" stop="20261227163000 +0700">
-    <title>Wars and Disasters: Operation 'Pipeline' Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227163000 +0700" stop="20261227164400 +0700">
-    <title>Historical Files: Return To Egypt Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227164400 +0700" stop="20261227170000 +0700">
-    <title>Historical Files: Return To Egypt Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227170000 +0700" stop="20261227171300 +0700">
-    <title>Wars and Disasters: Rocking For The Smo Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227171300 +0700" stop="20261227173000 +0700">
-    <title>Wars and Disasters: Rocking For The Smo Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227173000 +0700" stop="20261227180000 +0700">
-    <title>Curious Tofurious: North Ossetia Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227180000 +0700" stop="20261227183000 +0700">
-    <title>Curious Tofurious: North Ossetia Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227183000 +0700" stop="20261227184300 +0700">
-    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227184300 +0700" stop="20261227190000 +0700">
-    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227190000 +0700" stop="20261227191300 +0700">
-    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227191300 +0700" stop="20261227193000 +0700">
-    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227193000 +0700" stop="20261227194400 +0700">
-    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 5</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227194400 +0700" stop="20261227200000 +0700">
-    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 6</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227200000 +0700" stop="20261227201300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227201300 +0700" stop="20261227203000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227203000 +0700" stop="20261227204300 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 3</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227204300 +0700" stop="20261227210000 +0700">
-    <title>Wars and Disasters: Come Back To Start Part 4</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227210000 +0700" stop="20261227211300 +0700">
-    <title>Out Of Cycle: Jungle M.d. Part 1</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227211300 +0700" stop="20261227213000 +0700">
-    <title>Out Of Cycle: Jungle M.d. Part 2</title>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ch0000000000100001190" start="20261227213000 +0700" stop="20261227214200 +0700">
+  <programme channel="ch0000000000100001190" start="20261227053000 +0700" stop="20261227054200 +0700">
     <title>Wars and Disasters: Operaton "Bucha" Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227214200 +0700" stop="20261227220000 +0700">
+  <programme channel="ch0000000000100001190" start="20261227054200 +0700" stop="20261227060000 +0700">
     <title>Wars and Disasters: Operaton "Bucha" Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227220000 +0700" stop="20261227221100 +0700">
-    <title>People's Problems: Congo: Cycle Of Life Part 1</title>
+  <programme channel="ch0000000000100001190" start="20261227060000 +0700" stop="20261227061300 +0700">
+    <title>Daily Bread: Kremlinmobile Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227221100 +0700" stop="20261227223000 +0700">
-    <title>People's Problems: Congo: Cycle Of Life Part 2</title>
+  <programme channel="ch0000000000100001190" start="20261227061300 +0700" stop="20261227063000 +0700">
+    <title>Daily Bread: Kremlinmobile Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227223000 +0700" stop="20261227224200 +0700">
-    <title>Meeting With Nature: The Dodo Code: Revival Part 1</title>
+  <programme channel="ch0000000000100001190" start="20261227063000 +0700" stop="20261227064300 +0700">
+    <title>Wars and Disasters: Operation 'Pipeline' Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227224200 +0700" stop="20261227230000 +0700">
-    <title>Meeting With Nature: The Dodo Code: Revival Part 2</title>
+  <programme channel="ch0000000000100001190" start="20261227064300 +0700" stop="20261227070000 +0700">
+    <title>Wars and Disasters: Operation 'Pipeline' Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227230000 +0700" stop="20261227231400 +0700">
+  <programme channel="ch0000000000100001190" start="20261227070000 +0700" stop="20261227071400 +0700">
+    <title>Historical Files: Return To Egypt Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227071400 +0700" stop="20261227073000 +0700">
+    <title>Historical Files: Return To Egypt Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227073000 +0700" stop="20261227074300 +0700">
+    <title>Wars and Disasters: Rocking For The Smo Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227074300 +0700" stop="20261227080000 +0700">
+    <title>Wars and Disasters: Rocking For The Smo Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227080000 +0700" stop="20261227081300 +0700">
+    <title>Out Of Cycle: Jungle M.d. Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227081300 +0700" stop="20261227083000 +0700">
+    <title>Out Of Cycle: Jungle M.d. Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227083000 +0700" stop="20261227084300 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227084300 +0700" stop="20261227090000 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227090000 +0700" stop="20261227091100 +0700">
+    <title>My Life, My Way: I Am John Kopiski, A Russian Farmer Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227091100 +0700" stop="20261227093000 +0700">
+    <title>My Life, My Way: I Am John Kopiski, A Russian Farmer Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227093000 +0700" stop="20261227094300 +0700">
+    <title>Wars and Disasters: Algeria: A Nuclear Scar Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227094300 +0700" stop="20261227100000 +0700">
+    <title>Wars and Disasters: Algeria: A Nuclear Scar Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227100000 +0700" stop="20261227101100 +0700">
+    <title>Wars and Disasters: Algeria: A Nuclear Scar Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227101100 +0700" stop="20261227103000 +0700">
+    <title>Wars and Disasters: Algeria: A Nuclear Scar Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227103000 +0700" stop="20261227104300 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227104300 +0700" stop="20261227110000 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227110000 +0700" stop="20261227111300 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227111300 +0700" stop="20261227113000 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227113000 +0700" stop="20261227114400 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 5</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227114400 +0700" stop="20261227120000 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 6</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227120000 +0700" stop="20261227121100 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227121100 +0700" stop="20261227123000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227123000 +0700" stop="20261227124000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227124000 +0700" stop="20261227130000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227130000 +0700" stop="20261227133000 +0700">
+    <title>Curious Tofurious: North Ossetia Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227133000 +0700" stop="20261227140000 +0700">
+    <title>Curious Tofurious: North Ossetia Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227140000 +0700" stop="20261227141400 +0700">
     <title>My Life, My Way: Ecuador: Invisible War Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227231400 +0700" stop="20261227233000 +0700">
+  <programme channel="ch0000000000100001190" start="20261227141400 +0700" stop="20261227143000 +0700">
     <title>My Life, My Way: Ecuador: Invisible War Part 2</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227233000 +0700" stop="20261227234300 +0700">
+  <programme channel="ch0000000000100001190" start="20261227143000 +0700" stop="20261227144200 +0700">
+    <title>Meeting With Nature: The Dodo Code: Revival Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227144200 +0700" stop="20261227150000 +0700">
+    <title>Meeting With Nature: The Dodo Code: Revival Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227150000 +0700" stop="20261227151300 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227151300 +0700" stop="20261227153000 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227153000 +0700" stop="20261227154400 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227154400 +0700" stop="20261227160000 +0700">
+    <title>Art Lounge: Russian Craft: handmade History Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227160000 +0700" stop="20261227161300 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227161300 +0700" stop="20261227163000 +0700">
+    <title>Wars and Disasters: Ukraine's Teen Terror Camps Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227163000 +0700" stop="20261227164300 +0700">
+    <title>Daily Bread: Kremlinmobile Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227164300 +0700" stop="20261227170000 +0700">
+    <title>Daily Bread: Kremlinmobile Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227170000 +0700" stop="20261227171300 +0700">
+    <title>Wars and Disasters: Operation 'Pipeline' Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227171300 +0700" stop="20261227173000 +0700">
+    <title>Wars and Disasters: Operation 'Pipeline' Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227173000 +0700" stop="20261227174400 +0700">
+    <title>Historical Files: Return To Egypt Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227174400 +0700" stop="20261227180000 +0700">
+    <title>Historical Files: Return To Egypt Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227180000 +0700" stop="20261227181300 +0700">
+    <title>Wars and Disasters: Rocking For The Smo Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227181300 +0700" stop="20261227183000 +0700">
+    <title>Wars and Disasters: Rocking For The Smo Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227183000 +0700" stop="20261227184100 +0700">
+    <title>The Case: Gandhi's Footsteps Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227184100 +0700" stop="20261227190000 +0700">
+    <title>The Case: Gandhi's Footsteps Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227190000 +0700" stop="20261227191200 +0700">
+    <title>The Case: Gandhi's Footsteps Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227191200 +0700" stop="20261227193000 +0700">
+    <title>The Case: Gandhi's Footsteps Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227193000 +0700" stop="20261227194100 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227194100 +0700" stop="20261227200000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227200000 +0700" stop="20261227201000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227201000 +0700" stop="20261227203000 +0700">
+    <title>Wars and Disasters: Come Back To Start Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227203000 +0700" stop="20261227204100 +0700">
+    <title>People's Problems: Congo: Cycle Of Life Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227204100 +0700" stop="20261227210000 +0700">
+    <title>People's Problems: Congo: Cycle Of Life Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227210000 +0700" stop="20261227211200 +0700">
+    <title>Wars and Disasters: Operaton "Bucha" Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227211200 +0700" stop="20261227213000 +0700">
+    <title>Wars and Disasters: Operaton "Bucha" Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227213000 +0700" stop="20261227214300 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 1</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227214300 +0700" stop="20261227220000 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227220000 +0700" stop="20261227221300 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227221300 +0700" stop="20261227223000 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 4</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227223000 +0700" stop="20261227224400 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 5</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227224400 +0700" stop="20261227230000 +0700">
+    <title>Daily Bread: Rt: 20 Years Of Questioning More Part 6</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227230000 +0700" stop="20261227231300 +0700">
     <title>Meeting With Nature: Freed To Be Wild Part 1</title>
     <category>Documentary</category>
   </programme>
-  <programme channel="ch0000000000100001190" start="20261227234300 +0700" stop="20261228000000 +0700">
+  <programme channel="ch0000000000100001190" start="20261227231300 +0700" stop="20261227233000 +0700">
     <title>Meeting With Nature: Freed To Be Wild Part 2</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227233000 +0700" stop="20261227234300 +0700">
+    <title>Meeting With Nature: Freed To Be Wild Part 3</title>
+    <category>Documentary</category>
+  </programme>
+  <programme channel="ch0000000000100001190" start="20261227234300 +0700" stop="20261228000000 +0700">
+    <title>Meeting With Nature: Freed To Be Wild Part 4</title>
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001191" start="20261223233600 +0700" stop="20261224000000 +0700">
@@ -35981,6 +35994,18 @@
     <desc>GENERAL</desc>
     <category>Entertainment</category>
   </programme>
+  <programme channel="ch0000000000100001358" start="20261227220000 +0700" stop="20261227223000 +0700">
+    <title>Countryside Escape Ep.9</title>
+    <category>Infotainment</category>
+  </programme>
+  <programme channel="ch0000000000100001358" start="20261227223000 +0700" stop="20261227230000 +0700">
+    <title>Countryside Escape Ep.10</title>
+    <category>Infotainment</category>
+  </programme>
+  <programme channel="ch0000000000100001358" start="20261227230000 +0700" stop="20261228000000 +0700">
+    <title>Gugak The Music Of Korea Ep.152</title>
+    <category>Entertainment</category>
+  </programme>
   <programme channel="ch0000000000100001360" start="20261223231500 +0700" stop="20261224000000 +0700">
     <title>อัศจรรย์บันลือโลก</title>
     <desc>อัศจรรย์บันลือโลก</desc>
@@ -37795,20 +37820,20 @@
     <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Crystal Palace v Manchester City.</desc>
     <category>Football</category>
   </programme>
-  <programme channel="ch0000000000100001772" start="20261227010500 +0700" stop="20261227044000 +0700">
+  <programme channel="ch0000000000100001772" start="20261227010500 +0700" stop="20261227013500 +0700">
+    <title>WTPL Season2 H/L: WTPL Karachi v Faisalabad H/L</title>
+    <desc>WTPL Season 2 Highlights features highlights from a 7-match cricket tournament with four Pakistani city teams.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme channel="ch0000000000100001772" start="20261227013500 +0700" stop="20261227051000 +0700">
     <title>WBWC '26 Gr. Rockford: Canada v Australia</title>
     <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
     <category>Baseball</category>
   </programme>
-  <programme channel="ch0000000000100001772" start="20261227044000 +0700" stop="20261227064000 +0700">
+  <programme channel="ch0000000000100001772" start="20261227051000 +0700" stop="20261227071000 +0700">
     <title>Frauen Bundesliga '26/27: Wolfsburg v Bayern Munich</title>
     <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Wolfsburg v Bayern Munich.</desc>
     <category>Football</category>
-  </programme>
-  <programme channel="ch0000000000100001772" start="20261227064000 +0700" stop="20261227071000 +0700">
-    <title>Titan World Series '26: Titan Desert Morocco '26</title>
-    <desc>The Titan Desert Morocco '26 returns riders to the raw beauty and brutality of the Moroccan Sahara and Atlas Mountains for six days of endurance, navigation and survival.</desc>
-    <category>Mountain Biking</category>
   </programme>
   <programme channel="ch0000000000100001772" start="20261227071000 +0700" stop="20261227091000 +0700">
     <title>WSWC '27 Gr. C: Mexico v Netherlands</title>
@@ -44518,6 +44543,126 @@
     <title lang="en">RERUN: Lamphun Warriors vs Ratchaburi FC</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002041" start="20261226000000 +0700" stop="20261226020000 +0700">
+    <title lang="th">รีรัน: พีที สตูล เอฟซี พบ ชัยนาท ฮอร์นบิล</title>
+    <title lang="en">RERUN: PT Satun FC vs Chainat Hornbill FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226020000 +0700" stop="20261226040000 +0700">
+    <title lang="th">รีรัน: อุตรดิตถ์ เอฟซี พบ พลังกาญจน์ เอฟซี</title>
+    <title lang="en">RERUN: Uttaradit FC vs Kanchanaburi Power FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226040000 +0700" stop="20261226060000 +0700">
+    <title lang="th">รีรัน: เมืองทอง ยูไนเต็ด พบ เกษตรศาสตร์ เอฟซี</title>
+    <title lang="en">RERUN: Muangthong United vs Kasetsart FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226060000 +0700" stop="20261226080000 +0700">
+    <title lang="th">รีรัน: ชัยนาท ฮอร์นบิล พบ โปลิศ เทโร เอฟซี</title>
+    <title lang="en">RERUN: Chainat Hornbill FC vs Police Tero FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226080000 +0700" stop="20261226100000 +0700">
+    <title lang="th">รีรัน: อุทัยธานี เอฟซี พบ บุรีรัมย์ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Uthai Thani FC vs Buriram United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226100000 +0700" stop="20261226120000 +0700">
+    <title lang="th">รีรัน: ปัตตานี เอฟซี พบ ชลบุรี เอฟซี</title>
+    <title lang="en">RERUN: Pattani FC vs Chonburi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226120000 +0700" stop="20261226140000 +0700">
+    <title lang="th">รีรัน: ลำพูน วอริเออร์ พบ ราชบุรี เอฟซี</title>
+    <title lang="en">RERUN: Lamphun Warriors vs Ratchaburi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226140000 +0700" stop="20261226160000 +0700">
+    <title lang="th">รีรัน: ชัยนาท ฮอร์นบิล พบ โปลิศ เทโร เอฟซี</title>
+    <title lang="en">RERUN: Chainat Hornbill FC vs Police Tero FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226160000 +0700" stop="20261226183000 +0700">
+    <title lang="th">รีรัน: ม. เกษมบัณฑิต เอฟซี พบ โปลิศ เทโร เอฟซี</title>
+    <title lang="en">RERUN: Kasembundit University FC vs Police Tero FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226183000 +0700" stop="20261226210000 +0700">
+    <title lang="th">LIVE: การท่าเรือ เอฟซี พบ อุทัยธานี เอฟซี</title>
+    <title lang="en">LIVE: Port FC vs Uthai Thani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226210000 +0700" stop="20261226230000 +0700">
+    <title lang="th">รีรัน: ลำพูน วอริเออร์ พบ ราชบุรี เอฟซี</title>
+    <title lang="en">RERUN: Lamphun Warriors vs Ratchaburi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261226230000 +0700" stop="20261227000000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 14</title>
+    <title lang="en">Highlight of the Week Thai League - Matchday 14</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227000000 +0700" stop="20261227020000 +0700">
+    <title lang="th">รีรัน: จันทบุรี เอฟซี พบ นครราชสีมา มาสด้า เอฟซี</title>
+    <title lang="en">RERUN: Chanthaburi FC vs Nakhon Ratchasima Mazda FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227020000 +0700" stop="20261227040000 +0700">
+    <title lang="th">รีรัน: โปลิศ เทโร เอฟซี พบ แพร่ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Police Tero FC vs Phrae United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227040000 +0700" stop="20261227060000 +0700">
+    <title lang="th">รีรัน: พีที สตูล เอฟซี พบ ชัยนาท ฮอร์นบิล</title>
+    <title lang="en">RERUN: PT Satun FC vs Chainat Hornbill FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227060000 +0700" stop="20261227080000 +0700">
+    <title lang="th">รีรัน: อุตรดิตถ์ เอฟซี พบ พลังกาญจน์ เอฟซี</title>
+    <title lang="en">RERUN: Uttaradit FC vs Kanchanaburi Power FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227080000 +0700" stop="20261227100000 +0700">
+    <title lang="th">รีรัน: บุรีรัมย์ ยูไนเต็ด พบ ทรู แบงค็อก ยูไนเต็ด</title>
+    <title lang="en">RERUN: Buriram United vs True Bangkok United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227100000 +0700" stop="20261227120000 +0700">
+    <title lang="th">รีรัน: ขอนแก่น ยูไนเต็ด พบ ศรีสะเกษ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Khon Kaen United vs Sisaket United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227120000 +0700" stop="20261227140000 +0700">
+    <title lang="th">รีรัน: นครปฐม ยูไนเต็ด พบ อยุธยา ยูไนเต็ด</title>
+    <title lang="en">RERUN: Nakhon Pathom United vs Ayutthaya United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227140000 +0700" stop="20261227160000 +0700">
+    <title lang="th">รีรัน: พีที ประจวบ เอฟซี พบ อยุธยา ยูไนเต็ด</title>
+    <title lang="en">RERUN: PT Prachuap FC vs Ayutthaya United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227160000 +0700" stop="20261227183000 +0700">
+    <title lang="th">รีรัน: สงขลา เอฟซี พบ ปัตตานี เอฟซี</title>
+    <title lang="en">RERUN: Songkhla FC vs Pattani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227183000 +0700" stop="20261227210000 +0700">
+    <title lang="th">LIVE: บีจี ปทุม ยูไนเต็ด พบ ลำพูน วอริเออร์</title>
+    <title lang="en">LIVE: BG Pathum United vs Lamphun Warriors</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227210000 +0700" stop="20261227220000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 14</title>
+    <title lang="en">Highlight of the Week Thai League - Matchday 14</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261227220000 +0700" stop="20261228000000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ ระยอง เอฟซี</title>
+    <title lang="en">RERUN: Singha Chiangrai United vs Rayong FC</title>
+    <category>Sport</category>
+  </programme>
   <programme channel="ch0000000000100002052" start="20261223220000 +0700" stop="20261224000000 +0700">
     <title lang="th">รีรัน: ทรู แบงค็อก ยูไนเต็ด พบ สิงห์ เชียงราย ยูไนเต็ด</title>
     <title lang="en">RERUN: True Bangkok United vs Singha Chiangrai United</title>
@@ -44642,6 +44787,186 @@
     <title lang="th">รีรัน: เมืองทอง ยูไนเต็ด พบ เกษตรศาสตร์ เอฟซี</title>
     <title lang="en">RERUN: Muangthong United vs Kasetsart FC</title>
     <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226000000 +0700" stop="20261226020000 +0700">
+    <title lang="th">รีรัน: ร้อยเอ็ด พีบี ยูไนเต็ด พบ วิทยาลัยพิชญบัณฑิต</title>
+    <title lang="en">RERUN: Roi-Et PB United vs Pitchaya Bundit College</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226020000 +0700" stop="20261226040000 +0700">
+    <title lang="th">รีรัน: ชาติตระการ ซิตี้ พบ ปากน้ำโพ เอฟซี</title>
+    <title lang="en">RERUN: Chattrakan City vs Paknampho FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226040000 +0700" stop="20261226060000 +0700">
+    <title lang="th">รีรัน: อีสาน ไฟท์เตอร์ เอฟซี พบ อุดร-บ้านจั่น ยูไนเต็ด</title>
+    <title lang="en">RERUN: Esan Fighter FC vs Udon Banjan United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226060000 +0700" stop="20261226080000 +0700">
+    <title lang="th">รีรัน: สุรินทร์ ซิตี้ พบ ม. การจัดการและเทคโนโลยีอีสเทิร์น</title>
+    <title lang="en">RERUN: Surin City vs The Eastern University of Management and Technology</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226080000 +0700" stop="20261226100000 +0700">
+    <title lang="th">รีรัน: สโมสรฟุตบอลราชนาวี พบ สโมสรฟุตบอลกองเรือรบ</title>
+    <title lang="en">RERUN: Navy FC vs Fleet United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226100000 +0700" stop="20261226120000 +0700">
+    <title lang="th">รีรัน: เมืองทอง ยูไนเต็ด พบ เกษตรศาสตร์ เอฟซี</title>
+    <title lang="en">RERUN: Muangthong United vs Kasetsart FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226120000 +0700" stop="20261226140000 +0700">
+    <title lang="th">รีรัน: อุตรดิตถ์ เอฟซี พบ พลังกาญจน์ เอฟซี</title>
+    <title lang="en">RERUN: Uttaradit FC vs Kanchanaburi Power FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226140000 +0700" stop="20261226160000 +0700">
+    <title lang="th">รีรัน: ปัตตานี เอฟซี พบ ชลบุรี เอฟซี</title>
+    <title lang="en">RERUN: Pattani FC vs Chonburi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226160000 +0700" stop="20261226170000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก 2 - สัปดาห์ที่ 16</title>
+    <title lang="en">Highlight of the Week Thai League 2 - Matchday 16</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226170000 +0700" stop="20261226173000 +0700">
+    <title lang="th">รวมลูกยิงเท้าซ้าย ไทยลีก - พฤศจิกายน 26/27</title>
+    <title lang="en">LEFT FOOT ROCKET Thai League - November 26/27</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226173000 +0700" stop="20261226200000 +0700">
+    <title lang="th">LIVE: บุรีรัมย์ ยูไนเต็ด พบ ทรู แบงค็อก ยูไนเต็ด</title>
+    <title lang="en">LIVE: Buriram United vs True Bangkok United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226200000 +0700" stop="20261226220000 +0700">
+    <title lang="th">รีรัน: เมืองทอง ยูไนเต็ด พบ เกษตรศาสตร์ เอฟซี</title>
+    <title lang="en">RERUN: Muangthong United vs Kasetsart FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261226220000 +0700" stop="20261227000000 +0700">
+    <title lang="th">รีรัน: ชัยนาท ฮอร์นบิล พบ โปลิศ เทโร เอฟซี</title>
+    <title lang="en">RERUN: Chainat Hornbill FC vs Police Tero FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227000000 +0700" stop="20261227020000 +0700">
+    <title lang="th">รีรัน: จามจุรี ยูไนเต็ด พบ ทหารอากาศ เอฟซี</title>
+    <title lang="en">RERUN: Chamchuri United vs Royal Thai Air Force FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227020000 +0700" stop="20261227040000 +0700">
+    <title lang="th">รีรัน: สิงห์บุรี วอร์ริเออร์ พบ อยุธยา พีเค เอฟซี</title>
+    <title lang="en">RERUN: Singburi Warriors vs Ayutthaya PK FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227040000 +0700" stop="20261227060000 +0700">
+    <title lang="th">รีรัน: ม. นอร์ทกรุงเทพ พบ ม. ปทุมธานี</title>
+    <title lang="en">RERUN: North Bangkok University vs Pathumthani University</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227060000 +0700" stop="20261227080000 +0700">
+    <title lang="th">รีรัน: อัสสัมชัญ ยูไนเต็ด พบ สมุทรสาคร ซิตี้</title>
+    <title lang="en">RERUN: Assumption United vs Samutsakhon City</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227080000 +0700" stop="20261227100000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ซิตี้ พบ เขลางค์ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Singha Chiangrai City vs Khelang United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227100000 +0700" stop="20261227120000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ ระยอง เอฟซี</title>
+    <title lang="en">RERUN: Singha Chiangrai United vs Rayong FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227120000 +0700" stop="20261227140000 +0700">
+    <title lang="th">รีรัน: แพร่ ยูไนเต็ด พบ เชียงใหม่ ยูไนเต็ด</title>
+    <title lang="en">RERUN: Phrae United vs Chiangmai United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227140000 +0700" stop="20261227160000 +0700">
+    <title lang="th">รีรัน: พลังกาญจน์ เอฟซี พบ หนองบัว พิชญ เอฟซี</title>
+    <title lang="en">RERUN: Kanchanaburi Power FC vs Nongbua Pitchaya FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227160000 +0700" stop="20261227170000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก 2 - สัปดาห์ที่ 16</title>
+    <title lang="en">Highlight of the Week Thai League 2 - Matchday 16</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227170000 +0700" stop="20261227173000 +0700">
+    <title lang="th">รวมช็อตยิงเท้าขวาสุดทรงพลัง ไทยลีก - พฤศจิกายน 26/27</title>
+    <title lang="en">RIGHT FOOT CANNON Thai League - November 26/27</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227173000 +0700" stop="20261227200000 +0700">
+    <title lang="th">LIVE: ชลบุรี เอฟซี พบ สุโขทัย เอฟซี</title>
+    <title lang="en">LIVE: Chonburi FC vs Sukhothai FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227200000 +0700" stop="20261227220000 +0700">
+    <title lang="th">รีรัน: เมืองทอง ยูไนเต็ด พบ จันทบุรี เอฟซี</title>
+    <title lang="en">RERUN: Muangthong United vs Chanthaburi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261227220000 +0700" stop="20261228000000 +0700">
+    <title lang="th">รีรัน: เมืองเลย ยูไนเต็ด พบ มหาสารคาม ซีซี เอฟซี</title>
+    <title lang="en">RERUN: Muang Loei United vs Mahasarakham CC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261224000000 +0700" stop="20261224235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261225000000 +0700" stop="20261225190000 +0700">
+    <title lang="th">เริ่มเวลา 19:00 ชัยนาท ฮอร์นบิล พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 17)</title>
+    <title lang="en">Kick Off 19:00 Chainat Hornbill vs Police Tero (T2 - Matchday 17)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261225190000 +0700" stop="20261225210000 +0700">
+    <title lang="th">LIVE: ชัยนาท ฮอร์นบิล พบ โปลิศ เทโร (T2 - สัปดาห์ที่ 17)</title>
+    <title lang="en">LIVE: Chainat Hornbill vs Police Tero (T2 - Matchday 17)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261225210000 +0700" stop="20261225235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261226000000 +0700" stop="20261226180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 แพร่ พบ เชียงใหม่ ยูไนเต็ด (T2 - สัปดาห์ที่ 17)</title>
+    <title lang="en">Kick Off 18:00 Phrae vs Chiangmai United (T2 - Matchday 17)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261226180000 +0700" stop="20261226200000 +0700">
+    <title lang="th">LIVE: แพร่ พบ เชียงใหม่ ยูไนเต็ด (T2 - สัปดาห์ที่ 17)</title>
+    <title lang="en">LIVE: Phrae vs Chiangmai United (T2 - Matchday 17)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261226200000 +0700" stop="20261226235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261227000000 +0700" stop="20261227180000 +0700">
+    <title lang="th">เริ่มเวลา 18:00 ขอนแก่น ยูไนเต็ด พบ อุตรดิตถ์ (T2 - สัปดาห์ที่ 17)</title>
+    <title lang="en">Kick Off 18:00 Khonkaen United vs Uttaradit (T2 - Matchday 17)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261227180000 +0700" stop="20261227200000 +0700">
+    <title lang="th">LIVE: ขอนแก่น ยูไนเต็ด พบ อุตรดิตถ์ (T2 - สัปดาห์ที่ 17)</title>
+    <title lang="en">LIVE: Khonkaen United vs Uttaradit (T2 - Matchday 17)</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002094" start="20261227200000 +0700" stop="20261227235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
   </programme>
   <programme channel="ch0000000000100002171" start="20261223230000 +0700" stop="20261224010000 +0700">
     <title>PL Match: Arsenal (A) 26/27</title>
