@@ -360,11 +360,6 @@
     <display-name lang="en">PLAY SPORTS NFL 557</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
   </channel>
-  <channel id="ch0000000000100002252">
-    <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 558</display-name>
-    <display-name lang="en">PLAY SPORTS NFL 558</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116103111088651.png"/>
-  </channel>
   <channel id="ch0000000000100002511">
     <display-name lang="th">เพลย์สปอร์ต พีจีเอ ทัวร์ 561</display-name>
     <display-name lang="en">PLAY SPORTS PGA Tour 561</display-name>
@@ -413,7 +408,7 @@
   <channel id="ch0000000000100002041">
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 651</display-name>
     <display-name lang="en">PLAY SPORTS BALLTHAI 651</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116133807088672.png"/>
   </channel>
   <channel id="ch0000000000100002052">
     <display-name lang="th">เพลย์สปอร์ต บอลไทย 652</display-name>
@@ -25831,7 +25826,7 @@
   </programme>
   <programme channel="ch0000000000100001237" start="20261227053000 +0700" stop="20261227060000 +0700">
     <title>CNN Creators</title>
-    <desc>Live from Doha, Qatar, CNN Creators follows a team of digital-native storytellers as they navigate the stories that matter most, with a focus on tech, art, culture, sport, and social trends.</desc>
+    <desc>The CNN Creators reflect on their most swiped on stories of 2026.</desc>
     <category>Current Events,News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227060000 +0700" stop="20261227070000 +0700">
@@ -25840,9 +25835,9 @@
     <category>Current Events,News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227070000 +0700" stop="20261227080000 +0700">
-    <title>CNN Newsroom Saturday</title>
-    <desc>Updates of the latest news from around the world.</desc>
-    <category>Current Events,News</category>
+    <title>The Whole Story With Anderson Cooper: Artificial Intelligence: Past, Present, and Future</title>
+    <desc>John Berman explores the tension between AI's extraordinary promises and the risks of it advancing faster than our ability to control it.</desc>
+    <category>Current Events,Documentary,News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227080000 +0700" stop="20261227090000 +0700">
     <title>Smerconish</title>
@@ -25865,17 +25860,18 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227103000 +0700" stop="20261227110000 +0700">
-    <title>African Voices: Episode 240</title>
-    <desc>Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations. Hosted by Larry Madowo, this show is where Africa's brightest stars share their truths -- real, raw, and revealing.</desc>
+    <title>African Voices: Siba Mtongana, South African Celebrity Chef</title>
+    <desc>South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227110000 +0700" stop="20261227113000 +0700">
     <title>Generation Next: Angola</title>
+    <desc>With Angola poised to leapfrog ahead in the digital era, young entrepreneurs are dreaming big.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227113000 +0700" stop="20261227114500 +0700">
-    <title>Marketplace Africa: Episode 606</title>
-    <desc>Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <title>Marketplace Africa: Africa's Health Tech Boom; Darshan Chandaria</title>
+    <desc>Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227114500 +0700" stop="20261227120000 +0700">
@@ -25909,8 +25905,8 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227143000 +0700" stop="20261227144500 +0700">
-    <title>Marketplace Africa: Episode 606</title>
-    <desc>Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <title>Marketplace Africa: Africa's Health Tech Boom; Darshan Chandaria</title>
+    <desc>Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227144500 +0700" stop="20261227150000 +0700">
@@ -25940,6 +25936,7 @@
   </programme>
   <programme channel="ch0000000000100001237" start="20261227180000 +0700" stop="20261227183000 +0700">
     <title>Generation Next: Angola</title>
+    <desc>With Angola poised to leapfrog ahead in the digital era, young entrepreneurs are dreaming big.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227183000 +0700" stop="20261227190000 +0700">
@@ -25958,7 +25955,7 @@
     <category>Current Events,News,Talk Show</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261227210000 +0700" stop="20261227220000 +0700">
-    <title>State of the Union with Jake Tapper and Dana Bash: Episode 55</title>
+    <title>State of the Union with Jake Tapper and Dana Bash</title>
     <desc>Jake Tapper and Dana Bash bring together major newsmakers, analysts and experts to tackle pressing domestic issues and diplomacy on the global stage.</desc>
     <category>Current Events,News,Talk Show</category>
   </programme>
@@ -25983,13 +25980,13 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261228010000 +0700" stop="20261228013000 +0700">
-    <title>African Voices: Episode 240</title>
-    <desc>Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations. Hosted by Larry Madowo, this show is where Africa's brightest stars share their truths -- real, raw, and revealing.</desc>
+    <title>African Voices: Siba Mtongana, South African Celebrity Chef</title>
+    <desc>South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261228013000 +0700" stop="20261228014500 +0700">
-    <title>Marketplace Africa: Episode 606</title>
-    <desc>Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <title>Marketplace Africa: Africa's Health Tech Boom; Darshan Chandaria</title>
+    <desc>Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261228014500 +0700" stop="20261228020000 +0700">
@@ -26043,13 +26040,13 @@
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261228100000 +0700" stop="20261228103000 +0700">
-    <title>African Voices: Episode 240</title>
-    <desc>Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations. Hosted by Larry Madowo, this show is where Africa's brightest stars share their truths -- real, raw, and revealing.</desc>
+    <title>African Voices: Siba Mtongana, South African Celebrity Chef</title>
+    <desc>South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261228103000 +0700" stop="20261228104500 +0700">
-    <title>Marketplace Africa: Episode 606</title>
-    <desc>Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <title>Marketplace Africa: Africa's Health Tech Boom; Darshan Chandaria</title>
+    <desc>Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261228104500 +0700" stop="20261228110000 +0700">
@@ -26156,8 +26153,8 @@
     <category>News,Sports</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261229004500 +0700" stop="20261229010000 +0700">
-    <title>African Voices: Episode 240A</title>
-    <desc>Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations. Hosted by Larry Madowo, this show is where Africa's brightest stars share their truths -- real, raw, and revealing.</desc>
+    <title>African Voices: Siba Mtongana, South African Celebrity Chef</title>
+    <desc>South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261229010000 +0700" stop="20261229020000 +0700">
@@ -26308,8 +26305,8 @@
     <category>News,Sports</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261230004500 +0700" stop="20261230010000 +0700">
-    <title>African Voices: Episode 240B</title>
-    <desc>Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations. Hosted by Larry Madowo, this show is where Africa's brightest stars share their truths -- real, raw, and revealing.</desc>
+    <title>African Voices: Siba Mtongana, South African Celebrity Chef</title>
+    <desc>South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <category>News</category>
   </programme>
   <programme channel="ch0000000000100001237" start="20261230010000 +0700" stop="20261230020000 +0700">
@@ -45531,31 +45528,6 @@
     <category>NFL, American Football</category>
   </programme>
   <programme channel="ch0000000000100002251" start="20261230000000 +0700" stop="20261231000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261226000000 +0700" stop="20261227000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261227000000 +0700" stop="20261228000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261228000000 +0700" stop="20261229000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261229000000 +0700" stop="20261230000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NFL, American Football</category>
-  </programme>
-  <programme channel="ch0000000000100002252" start="20261230000000 +0700" stop="20261231000000 +0700">
     <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
     <title lang="en">No Broadcast</title>
     <category>NFL, American Football</category>
