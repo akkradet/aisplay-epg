@@ -30958,8 +30958,8 @@
     <desc>Bikini Atoll in the Marshall Islands has been destroyed by U.S. nuclear tests, condemning its residents to permanent exile and a fight for survival and justice.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261228200000 +0700" stop="20261228210000 +0700">
-    <title>NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261228210000 +0700" stop="20261228213000 +0700">
     <title>News Live</title>
@@ -30971,8 +30971,8 @@
     <category>Documentary</category>
   </programme>
   <programme channel="ch0000000000100001351" start="20261228220000 +0700" stop="20261228230000 +0700">
-    <title>NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261228230000 +0700" stop="20261228233000 +0700">
     <title>News Live</title>
@@ -30983,8 +30983,8 @@
     <desc>Ro Khanna joins Sreenivasan Jain on U.S. support for Israel, foreign policy failures, and Washington's global credibility.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261229000000 +0700" stop="20261229003000 +0700">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme channel="ch0000000000100001351" start="20261229003000 +0700" stop="20261229010000 +0700">
     <title>Inside Story</title>
@@ -45137,6 +45137,66 @@
     <title lang="en">RERUN: Ratchaburi FC vs Rasisalai United</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002041" start="20261231000000 +0700" stop="20261231020000 +0700">
+    <title lang="th">รีรัน: ศรีสะเกษ ยูไนเต็ด พบ สมุย ยูไนเต็ด</title>
+    <title lang="en">RERUN: Sisaket United vs Samui United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231020000 +0700" stop="20261231040000 +0700">
+    <title lang="th">รีรัน: ขอนแก่น ยูไนเต็ด พบ อุตรดิตถ์ เอฟซี</title>
+    <title lang="en">RERUN: Khon Kaen United vs Uttaradit FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231040000 +0700" stop="20261231060000 +0700">
+    <title lang="th">รีรัน: นครราชสีมา มาสด้า เอฟซี พบ พีที สตูล เอฟซี</title>
+    <title lang="en">RERUN: Nakhon Ratchasima Mazda FC vs PT Satun FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231060000 +0700" stop="20261231080000 +0700">
+    <title lang="th">รีรัน: สงขลา เอฟซี พบ เกษตรศาสตร์ เอฟซี</title>
+    <title lang="en">RERUN: Songkhla FC vs Kasetsart FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231080000 +0700" stop="20261231100000 +0700">
+    <title lang="th">รีรัน: พัทยา ยูไนเต็ด พบ นครปฐม ยูไนเต็ด</title>
+    <title lang="en">RERUN: Pattaya United vs Nakhon Pathom United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231100000 +0700" stop="20261231110000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 14</title>
+    <title lang="en">Highlight of the Week Thai League - Matchday 14</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231110000 +0700" stop="20261231130000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ การท่าเรือ เอฟซี</title>
+    <title lang="en">RERUN: Singha Chiangrai United vs Port FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231130000 +0700" stop="20261231150000 +0700">
+    <title lang="th">รีรัน: : บุรีรัมย์ ยูไนเต็ด พบ บีจี ปทุม ยูไนเต็ด</title>
+    <title lang="en">RERUN: : Buriram United vs BG Pathum United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231150000 +0700" stop="20261231170000 +0700">
+    <title lang="th">รีรัน: สงขลา เอฟซี พบ เกษตรศาสตร์ เอฟซี</title>
+    <title lang="en">RERUN: Songkhla FC vs Kasetsart FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231170000 +0700" stop="20261231190000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ การท่าเรือ เอฟซี</title>
+    <title lang="en">RERUN: Singha Chiangrai United vs Port FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231190000 +0700" stop="20261231220000 +0700">
+    <title lang="th">รีรัน: สงขลา เอฟซี พบ ปัตตานี เอฟซี</title>
+    <title lang="en">RERUN: Songkhla FC vs Pattani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002041" start="20261231220000 +0700" stop="20270101000000 +0700">
+    <title lang="th">รีรัน: บีจี ปทุม ยูไนเต็ด พบ ลำพูน วอริเออร์</title>
+    <title lang="en">RERUN: BG Pathum United vs Lamphun Warriors</title>
+    <category>Sport</category>
+  </programme>
   <programme channel="ch0000000000100002052" start="20261227220000 +0700" stop="20261228000000 +0700">
     <title lang="th">รีรัน: เมืองเลย ยูไนเต็ด พบ มหาสารคาม ซีซี เอฟซี</title>
     <title lang="en">RERUN: Muang Loei United vs Mahasarakham CC</title>
@@ -45335,6 +45395,71 @@
   <programme channel="ch0000000000100002052" start="20261230220000 +0700" stop="20261231000000 +0700">
     <title lang="th">รีรัน: เมืองเลย ยูไนเต็ด พบ มหาสารคาม ซีซี เอฟซี</title>
     <title lang="en">RERUN: Muang Loei United vs Mahasarakham CC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231000000 +0700" stop="20261231020000 +0700">
+    <title lang="th">รีรัน: ลพบุรี โพม่า เอฟซี พบ บางกะปิ เอฟซี</title>
+    <title lang="en">RERUN: Lopburi Poma FC vs Bangkapi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231020000 +0700" stop="20261231040000 +0700">
+    <title lang="th">รีรัน: พราม แบงค็อก พบ อ่างทอง เอฟซี</title>
+    <title lang="en">RERUN: Prime Bangkok vs Angthong FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231040000 +0700" stop="20261231060000 +0700">
+    <title lang="th">รีรัน: หัวหิน ซิตี้ พบ สมุทรสงคราม ซิตี้</title>
+    <title lang="en">RERUN: Huahin City vs Samutsongkhram City</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231060000 +0700" stop="20261231080000 +0700">
+    <title lang="th">รีรัน: สโมสรฟุตบอลราชประชา พบ สุพรรณบุรี เอฟซี</title>
+    <title lang="en">RERUN: Rajphacha vs Suphanburi FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231080000 +0700" stop="20261231100000 +0700">
+    <title lang="th">รีรัน: ทหารบก เอฟซี พบ ธนบุรี ยูไนเต็ด</title>
+    <title lang="en">RERUN: Royal Thai Army FC vs Thonburi United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231100000 +0700" stop="20261231120000 +0700">
+    <title lang="th">รีรัน: สงขลา เอฟซี พบ เกษตรศาสตร์ เอฟซี</title>
+    <title lang="en">RERUN: Songkhla FC vs Kasetsart FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231120000 +0700" stop="20261231140000 +0700">
+    <title lang="th">รีรัน: พัทยา ยูไนเต็ด พบ นครปฐม ยูไนเต็ด</title>
+    <title lang="en">RERUN: Pattaya United vs Nakhon Pathom United</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231140000 +0700" stop="20261231160000 +0700">
+    <title lang="th">รีรัน: สิงห์ เชียงราย ยูไนเต็ด พบ การท่าเรือ เอฟซี</title>
+    <title lang="en">RERUN: Singha Chiangrai United vs Port FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231160000 +0700" stop="20261231170000 +0700">
+    <title lang="th">ไฮไลต์ประจำสัปดาห์ ไทยลีก 2 - สัปดาห์ที่ 17</title>
+    <title lang="en">Highlight of the Week Thai League 2 - Matchday 17</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231170000 +0700" stop="20261231173000 +0700">
+    <title lang="th">เซฟประจำสัปดาห์ ไทยลีก - สัปดาห์ที่ 15</title>
+    <title lang="en">Saves of the Week Thai League - Matchday 15</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231173000 +0700" stop="20261231200000 +0700">
+    <title lang="th">รีรัน: สงขลา เอฟซี พบ ปัตตานี เอฟซี</title>
+    <title lang="en">RERUN: Songkhla FC vs Pattani FC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231200000 +0700" stop="20261231220000 +0700">
+    <title lang="th">รีรัน: เมืองเลย ยูไนเต็ด พบ มหาสารคาม ซีซี เอฟซี</title>
+    <title lang="en">RERUN: Muang Loei United vs Mahasarakham CC</title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="ch0000000000100002052" start="20261231220000 +0700" stop="20270101000000 +0700">
+    <title lang="th">รีรัน: ขอนแก่น ยูไนเต็ด พบ อุตรดิตถ์ เอฟซี</title>
+    <title lang="en">RERUN: Khon Kaen United vs Uttaradit FC</title>
     <category>Sport</category>
   </programme>
   <programme channel="ch0000000000100002171" start="20261227233000 +0700" stop="20261228013000 +0700">
@@ -46689,7 +46814,7 @@
     <title lang="en">LIVE: Petchyindee (31 December 2026)</title>
     <category>Sport</category>
   </programme>
-  <programme channel="ch0000000000100002261" start="20261231200000 +0700" stop="20261231230000 +0700">
+  <programme channel="ch0000000000100002261" start="20261231200000 +0700" stop="20270101010000 +0700">
     <title lang="th">รีรัน: มวยราชดำเนิน น็อกเอาต์ (28 สิงหาคม 2026)</title>
     <title lang="en">RERUN: Rajadamnern Knockout (28 AUG 2026)</title>
     <category>Sport</category>
