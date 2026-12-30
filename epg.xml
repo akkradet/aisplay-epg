@@ -345,11 +345,6 @@
     <display-name lang="en">PLAY SPORTS BASKETBALL 551</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116104324088609.png"/>
   </channel>
-  <channel id="ch0000000000100002402">
-    <display-name lang="th">เพลย์สปอร์ต บาสเกตบอล 552</display-name>
-    <display-name lang="en">PLAY SPORTS BASKETBALL 552</display-name>
-    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116104324088609.png"/>
-  </channel>
   <channel id="ch0000000000100002191">
     <display-name lang="th">เพลย์สปอร์ต เอ็นเอฟแอล 556</display-name>
     <display-name lang="en">PLAY SPORTS NFL 556</display-name>
@@ -46388,51 +46383,6 @@
     <title lang="th">รีรัน: NBA_Spot : Ray Allen</title>
     <title lang="en">RERUN: NBA_Spot : Ray Allen</title>
     <category>Sport</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261228000000 +0700" stop="20261229000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261229000000 +0700" stop="20261229103000 +0700">
-    <title lang="th">เริ่มเวลา 10.30 น. มินนิโซตา ทิมเบอร์วูล์ฟส์ พบ เดนเวอร์ นักเก็ตส์</title>
-    <title lang="en">Start 10.30AM: MIN vs DEN</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261229103000 +0700" stop="20261229133000 +0700">
-    <title lang="th">LIVE: มินนิโซตา ทิมเบอร์วูล์ฟส์ พบ เดนเวอร์ นักเก็ตส์</title>
-    <title lang="en">LIVE: Minnesota Timberwolves vs Denver Nuggets</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261229133000 +0700" stop="20261230000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261230000000 +0700" stop="20261230103000 +0700">
-    <title lang="th">เริ่มเวลา 10.30 น. ฮิวสตัน ร็อกเก็ตส์ พบ ลอสแอนเจลิส เลเกอร์ส</title>
-    <title lang="en">Start 10.30AM: HOU vs LAL</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261230103000 +0700" stop="20261230133000 +0700">
-    <title lang="th">LIVE: ฮิวสตัน ร็อกเก็ตส์ พบ ลอสแอนเจลิส เลเกอร์ส</title>
-    <title lang="en">LIVE: Houston Rockets vs Los Angeles Lakers</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261230133000 +0700" stop="20261231000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20261231000000 +0700" stop="20270101000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
-  </programme>
-  <programme channel="ch0000000000100002402" start="20270101000000 +0700" stop="20270102000000 +0700">
-    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
-    <title lang="en">No Broadcast</title>
-    <category>NBA, Basketball</category>
   </programme>
   <programme channel="ch0000000000100002511" start="20261228233000 +0700" stop="20261229000000 +0700">
     <title lang="th">อาร์บีซี แคนาเดียน โอเพ่น ไฮไลต์ รอบสุดท้าย</title>
