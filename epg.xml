@@ -415,6 +415,11 @@
     <display-name lang="en">PLAY SPORTS BALLTHAI 652</display-name>
     <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png"/>
   </channel>
+  <channel id="ch0000000000100002091">
+    <display-name lang="th">เพลย์สปอร์ต บอลไทย 653</display-name>
+    <display-name lang="en">PLAY SPORTS BALLTHAI 653</display-name>
+    <icon src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261208154211092694.png"/>
+  </channel>
   <channel id="ch0000000000100001281">
     <display-name lang="th">กศน. (อีทีวี)</display-name>
     <display-name lang="en">ETV</display-name>
@@ -44601,6 +44606,36 @@
     <title lang="en">RERUN: Phrae United vs Chiangmai United</title>
     <category>Sport</category>
   </programme>
+  <programme channel="ch0000000000100002091" start="20261229000000 +0700" stop="20261229235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261230000000 +0700" stop="20261230150000 +0700">
+    <title lang="th">เริ่มเวลา 15:00 อยุธยา พีเค พบ ราชบุรี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">Kick Off 15:00 Ayutthaya PK vs Ratchaburi (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261230150000 +0700" stop="20261230170000 +0700">
+    <title lang="th">LIVE: อยุธยา พีเค พบ ราชบุรี (Muangthai Cup - สัปดาห์ที่ )</title>
+    <title lang="en">LIVE: Ayutthaya PK vs Ratchaburi (Muangthai Cup - Matchday )</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261230170000 +0700" stop="20261230235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20261231000000 +0700" stop="20261231235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
+  <programme channel="ch0000000000100002091" start="20270101000000 +0700" stop="20270101235959 +0700">
+    <title lang="th">ไม่มีโปรแกรมถ่ายทอดสด</title>
+    <title lang="en">No Broadcast</title>
+    <category>Football</category>
+  </programme>
   <programme channel="ch0000000000100002171" start="20261228233000 +0700" stop="20261229000000 +0700">
     <title>U18s Highlights: Leicester City (H) 26/27</title>
     <desc>Highlights of the U18s game against Leicester City.</desc>
@@ -45379,7 +45414,7 @@
   </programme>
   <programme channel="ch0000000000100002181" start="20261230055500 +0700" stop="20261230080000 +0700">
     <title>Champions League 26/27: AEK Athens vs Real Madrid</title>
-    <desc>Matchday 4 of the Champions League Real Madrid face AEK Athens in ALLWYN Arena Stadium.</desc>
+    <desc>Matchday 4 of the Champions League Real Madrid face AEK Athens in  ALLWYN Arena Stadium.</desc>
   </programme>
   <programme channel="ch0000000000100002181" start="20261230080000 +0700" stop="20261230081500 +0700">
     <title>Real Madrid News</title>
