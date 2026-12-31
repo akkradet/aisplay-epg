@@ -43,9 +43,7 @@ Add either of these URL links directly to your IPTV player (such as Tivimate, IP
 | `ch0000000000100001091` | 103 | HBO Hits | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134739006530.png" height="30" alt="HBO Hits"> |
 | `ch0000000000100001092` | 104 | HBO Family | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134747006583.png" height="30" alt="HBO Family"> |
 | `ch0000000000100001071` | 105 | CINEMAX | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134649006712.png" height="30" alt="CINEMAX"> |
-| `ch0000000000100001081` | 106 | Asian Hits | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134635006505.png" height="30" alt="Asian Hits"> |
 | `ch0000000000100001062` | 107 | Warner TV | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716135125006722.png" height="30" alt="Warner TV"> |
-| `ch0000000000100001093` | 108 | MONO29 Plus | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716135043006586.png" height="30" alt="MONO29 Plus"> |
 | `ch0000000000100001073` | 109 | ROCK Action | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716135107006734.png" height="30" alt="ROCK Action"> |
 | `ch0000000000100001101` | 110 | ROCK ENTERTAINMENT | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261118164056006742.png" height="30" alt="ROCK ENTERTAINMENT"> |
 | `ch0000000000100001111` | 201 | Cartoon Network | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134513006646.png" height="30" alt="Cartoon Network"> |
@@ -57,7 +55,6 @@ Add either of these URL links directly to your IPTV player (such as Tivimate, IP
 | `ch0000000000100001191` | 301 | Food Network | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716132733006506.png" height="30" alt="Food Network"> |
 | `ch0000000000100001331` | 302 | Asian Food Network | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716132625006739.png" height="30" alt="Asian Food Network"> |
 | `ch0000000000100001192` | 303 | TLC | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260930120630006662.png" height="30" alt="TLC"> |
-| `ch0000000000100001183` | 304 | MONO29 Music Station | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250718132608006772.png" height="30" alt="MONO29 Music Station"> |
 | `ch0000000000100001184` | 305 | Khong Dee Thailand | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716132819006619.png" height="30" alt="Khong Dee Thailand"> |
 | `ch0000000000100001891` | 306 | Thainess | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133116006771.png" height="30" alt="Thainess"> |
 | `ch0000000000100001193` | 307 | TV5MONDE | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250718132739006740.png" height="30" alt="TV5MONDE"> |
@@ -103,5 +100,3 @@ Add either of these URL links directly to your IPTV player (such as Tivimate, IP
 | `ch0000000000100002052` | 652 | PLAY SPORTS BALLTHAI 652 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png" height="30" alt="PLAY SPORTS BALLTHAI 652"> |
 | `ch0000000000100002091` | 653 | PLAY SPORTS BALLTHAI 653 | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20261116092834088602.png" height="30" alt="PLAY SPORTS BALLTHAI 653"> |
 | `ch0000000000100001281` | 716 | ETV | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133256006672.png" height="30" alt="ETV"> |
-| `ch0000000000100001298` | 801 | LunthungTV | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133652006513.png" height="30" alt="LunthungTV"> |
-| `ch0000000000100001311` | 802 | MVTV | <img src="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133835006517.png" height="30" alt="MVTV"> |
