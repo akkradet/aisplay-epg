@@ -34041,9 +34041,16 @@
     <desc>NEWS</desc>
     <category>Entertainment</category>
   </programme>
-  <programme channel="ch0000000000100001358" start="20270103220000 +0700" stop="20270103235959 +0700">
-    <title>Arirang</title>
-    <desc>NEWS</desc>
+  <programme channel="ch0000000000100001358" start="20270103220000 +0700" stop="20270103223000 +0700">
+    <title>Premium Collection Ep.218</title>
+    <category>Infotainment</category>
+  </programme>
+  <programme channel="ch0000000000100001358" start="20270103223000 +0700" stop="20270103230000 +0700">
+    <title>Premium Collection Ep.85</title>
+    <category>Infotainment</category>
+  </programme>
+  <programme channel="ch0000000000100001358" start="20270103230000 +0700" stop="20270104000000 +0700">
+    <title>Gugak The Music Of Korea Ep.153</title>
     <category>Entertainment</category>
   </programme>
   <programme channel="ch0000000000100001360" start="20261230231500 +0700" stop="20261231000000 +0700">
